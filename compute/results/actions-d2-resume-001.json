@@ -6009,8 +6009,13 @@
       "a": 0.999000999000999,
       "retained_fraction": 0.9260497902501388,
       "w_eff": 0.010239762638888428
+    },
+    {
+      "a": 1.0,
+      "retained_fraction": 0.9260214521866386,
+      "w_eff": 0.010171451729133954
     }
   ],
-  "complete": false,
+  "complete": true,
   "scope": "Background identity only; not a growth or likelihood calculation."
 }
