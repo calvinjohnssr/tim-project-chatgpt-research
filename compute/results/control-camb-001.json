@@ -1,0 +1,15 @@
+{
+  "stage": "camb",
+  "scope": "LCDM numerical control; no observational likelihood or evidence",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "sympy": "1.14.0",
+    "camb": "1.6.5"
+  },
+  "core_tests": "passed",
+  "camb": {
+    "sigma8": 0.8227579780583719,
+    "H0": 67.4
+  }
+}
