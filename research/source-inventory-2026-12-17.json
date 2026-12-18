@@ -1,0 +1,1419 @@
+{
+  "source": "calvinjohnssr/tim-project",
+  "manifest_blob": "b924685f66aae20ce004050be79fba5888700ff4",
+  "counts": {
+    "total": 175,
+    "tim": 24,
+    "Muse": 151,
+    "by_area": {
+      "models": 16,
+      "reference": 54,
+      "reports": 66,
+      "runs": 15,
+      "tim-documents": 24
+    }
+  },
+  "scope": "Inventory only; no individual review implied.",
+  "files": [
+    {
+      "path": "ai/reports/friend-paper/computations.txt",
+      "author": "Muse",
+      "date": "2026-12-11",
+      "status": "operative",
+      "sha256": "88002836cba7de76a09be3ae85470192fd3e7c2099a3b7ce40e1363cb664e562",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper/repaired-model-v76.md",
+      "author": "Muse",
+      "date": "2026-12-11",
+      "status": "operative",
+      "sha256": "44e258b1c12542af7086d2e36ab1ea0b1582443dfe3fb1eaf101abdc0f96de4b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper/report.md",
+      "author": "Muse",
+      "date": "2026-12-11",
+      "status": "operative",
+      "sha256": "5ede76a63449f17350f8bf1b3fb1c478a85afded522a8320651f727d679a79b1",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper/superseded-v1/report.md",
+      "author": "Muse",
+      "date": "2026-12-11",
+      "status": "superseded",
+      "sha256": "cd52b2034920c84b2bfb8e4861da129ed4b4d51f20a513cfbf477220be0838ec",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-full.txt",
+      "author": "Tim",
+      "date": "2026-12-11",
+      "status": "superseded",
+      "sha256": "e1ebbe87c1e496030d14dfbe71855cc0c2c062c61e633615c4efd97784628b65",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v75-attachment.txt",
+      "author": "Tim",
+      "date": "2026-12-11",
+      "status": "superseded",
+      "sha256": "ef36ad2c84cc3cb20e65a4eef2a5df4e0f496859aab4373b18952a3a4e4fc5f8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v93/report.md",
+      "author": "Muse",
+      "date": "2026-12-12",
+      "status": "disregarded",
+      "sha256": "df4551782393ecce406745d1e2e8df6ba24bceea3e32fdd32a696d4dc6c6876d",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v93-from-html.txt",
+      "author": "Tim",
+      "date": "2026-12-14",
+      "status": "superseded",
+      "sha256": "a0ca2346a5ce3300a57d0ea3c1d5929da5256c7d04f3d42c7ab30608ae34046b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/expansion_test_results_v2.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "c1ac7aad41bba8254dc69fa91eb601a0a1a548405174faa4b4da27539335abdf",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/expansion_test_results.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "7c9cec3099735acd378655d178160d68d2988528a8bc1e8ef482ffeb31207081",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/expansion-algorithm-v1.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "667670a580b2842e57876a637628a27c7233c6cc0bda11a3523af5f84d8562b3",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/expansion-algorithm-v2.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "08e1c97d50972964392acb999a2d6d9b210b0190fee2cad558652950f1d353c4",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/friend-paper-unification/computations.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "de4ecdf3572df7baff5ffe0c35e33c07c5b7a7a5c70c4712506d7783e578629f",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/friend-paper-unification/model-computations-2-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "1193fffe6212c478d4d827ed6c67b3cb38a61d88391ddbd2d609c2ec54007b22",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/friend-paper-unification/model-computations-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "83b097cfb07d715568fc641fb50dd085a797d79d0b35c39860848a2b20bc3586",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/friend-paper-unification/model-from-the-project.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "b8bb50a51c30efd9ffc64fdc68ad981ce819905b7092e3f7fa56612c021774a6",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/friend-paper-unification/model-v2.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "679661bd210e87d8c9fa94d04cefea135eefe4c9e76be3edd5b6491a555cc1b8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/friend-paper-unification/unification-attempt.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "d3929a01f6e835cb548fdbc07b3627cde9553deab98d60a5189ef0cbd900514b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/astronomy-bh-quantum-collider-study.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "cb63d4587ed1221fde362c2b0020aa77e92fce17071f19581d747cf6a7b65fe6",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/astrophysics-astronomy-bh-phd.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "2bb3f500ba1369f0e5502156ab56f45eee744f7208f0a8fa41c5a290d7278d35",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/astrophysics-master-study.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "fe6d9774d7b591a1e4779da33e2bf18f129cf68b84099bcd650656ec37e92a4d",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/electromagnetism-masters-study.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "e90cb0842cc6a0c9ff3e14f737f2a7bca4e2ead24612f7feed77fcbf8ae3ea3f",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/electromagnetism-phd.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "5006fe50b1ad706e6dad452b1c3595859c47e9d144193776116381c17766a856",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/electrophysics-master-study.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "6564b3027c326eeacdaf9aeccb15e52ea0714a63aa8215cf380624f46d74457a",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/fluids-pressure-magnetism-phd.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "83bd15d0a049f033cacf7f893a836c57d255b443a37fb6092f22db6d0eeb6dfb",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/math-physics-master-study.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "9e73a15f673ff144da12896282d0c27ae1133807e6fd2baee8627ee01e769958",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/math-physics-phd.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "a08467868c4b65bdb14c88b4ffaca350e7cd3c25b59b39249a15a0115e4c55fa",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/missing-from-unified-field-theory.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "0bf27c33b0e657edeb1a8029da784df60467de5560c7a5c753535918f3a94568",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/quantum-colliders-phd.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "da5dc60991f038ba8d5ba0bcc5e2cece22138088be6317838f2f5ad6a29be322",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/unification-gaps-phd.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "reference",
+      "sha256": "c6d3373fd8ccc34195c0deb7104d997fd155f2b70ff8d49b46180b6a441947db",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/correction-furey-hughes-draft.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "working-draft",
+      "sha256": "20120b28ea64ce31fcbf093f0e75882fdc92fde59ba2c2691cd5b90dd0b64674",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-sm-proposal/computations.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "85dd4a8045212a4c9b5d7c1670a4cd674ba3b432fe4b635f4534a720afe558e2",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-sm-proposal/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "04be9cd2703b8da9b95c64be1f93edc07ccc192b8d0d27dd01d76de92738ddcb",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v110/computations.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "ab6b27aff7003b47714d749790dbe94f24ef786740bf417fc7ba572e3e18ea89",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v110/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "036e5cc9821f8e2993d6f6d015d7828f77bfc71c07d8312b20d8af96046d231a",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v110/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "403483d6d9c879c1248393eed34145848f7559205ddf50a6e58bc3cc2ea3e7ff",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v112/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "9e52ebe531f3c3014e1c6179d088d97944c5bfa8f6ff028d7c10c091f13f71ef",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v112/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "6aef9f0bf9f1d4cde9502dd987ae6501adf4e5feaa123c28202984fe09112096",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v113/audit-checks.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "7f1f9e631324fe6a8579a9c9ed0dcf9d61fb6f2699e654885474acd0cedb38ed",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v113/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "46162ff01916798e3eef1aa02f5b0c309897bbdc1a782233a7fbb30aac9f4206",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v113/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "96ac9e5268b8aa47589d2f7317aa33a8cd43c63f45f98c47f347e9b19aeae69d",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v114/audit-checks.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "0025e3e4d6852c136f2c5fc978d5aeec50eebd1386b10490a8583a607b285103",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v114/computations.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "de4ecdf3572df7baff5ffe0c35e33c07c5b7a7a5c70c4712506d7783e578629f",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v114/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "a0eaad1f8cb8bb71e23a516b46d423eb0dc4a0be9b5f164b2049c68293784ed5",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v114/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "0d744a09fb97d433cfac68fb192025a4bdacb26d66e9125734a8f73e81492e77",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/audit-checks.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "5545329c007bc7835ba91261076d480049a57cbe0f43dafa4248dfab47cb94ed",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/grid-fixed-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "e521baf187aa416c9f10c0a6731f17a97dd434066317182173bbb5457208d004",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "0546acfeb7ae1447d17cd4910992ae8ab8c0b863fae813eb2caa76f994deb513",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/solver-comparison.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "037f02f78e9c3bc58a1b198a9bf0afd0ff5ae4c99a9211378fceaaf593484852",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/verifier-fixed-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "bcf0ccb06cfde5443a3d9220b9d87c8c9cbbc1591c602bde192df188ee2dc8fb",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/verifier-output-verbatim.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "76c0ac0b82c32e4377c90a25943a86c26a4de7fd4d6a8910a8e7e1c727fae396",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v115/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "76c0ac0b82c32e4377c90a25943a86c26a4de7fd4d6a8910a8e7e1c727fae396",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v116/audit-checks.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "6ddea0a4a96371dd27435b395d1e50a58bd9abaafae043d9561164d195787b1b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v116/my-verbatim-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "ab343a77633938960fd9e839cfad68759cb45e8a30a4db4583aa7c4eede13106",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v116/report.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "39868fee6c6be8a986a1632b0caec7c8ae75e3d989e15313f0366b6cf0232130",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v116/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "ab343a77633938960fd9e839cfad68759cb45e8a30a4db4583aa7c4eede13106",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v93/computations-v103.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "8a9935cdc7380a20256a9da2d38d6dfc0ef8b8ab9a90ca315e2aee63c04e8d6e",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v93/computations.txt",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "ea763a2fc8cf9992b75e9f8615cb50b553f8650d0e6e9de18fc1952d38186fa7",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v93/report-v103.md",
+      "author": "Muse",
+      "date": "2026-12-15",
+      "status": "operative",
+      "sha256": "7e8e21082ac7090a7f403a635aa7bc46a6e0c08217f89ded825a23844c1de764",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v103-attachment.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "f1ff9531a85e5b7b4bfe384d1e20c8c95c82c1af3af97bf14cd7cc148f45b23b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v110-attachment.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "1fb3e001502497fd11f4cec3097d12cac56ce8890a0093eeba6187397a6bd93c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v112.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "7776c13ec36267939cd4f1b8d46d3844e234fbcd05cbb4a5f09d86a4c2d6c286",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v113.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "76f519bd209b4bc82d4cf7d6594e499952b7f46d9fa8ad3e29ef9c2735025892",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v114.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "a42580cb3d8ed94e2a1ee28d4e88413641dd205070a63a759859302aa344bb19",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v115.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "0c629ba45337c1a46d9f95c4921d83259d522b6c49ec3e50bc8877fab655813b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v116.txt",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "a5f6f87b1af91ceee6fc1ddd187555f3bb8f3e1605137fddf71cf821522c951b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper.md",
+      "author": "Tim",
+      "date": "2026-12-15",
+      "status": "superseded",
+      "sha256": "0c071fb51a96dbe1df8fe7c00b51d50661f54afff36a8cc1958e94f442be070f",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-01-computational-cosmology.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "d517697d8cccf9e6028a01ac179e73b89e741974409ea27da46d408ee15919e3",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-01-spectral-geometry-index-theory.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "31818684dd11c469eb597e38fa8d1945776a78929f1b49f978c50911a0c78d30",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-01-superfluidity-bec-media.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "46e19af70bed4898a39b24bebd764d61ec6b66f69a736d1f01f56eb4b52a13d0",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-02-fluids-plasmas-magnetism.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "58aa92c28cbf34713c179f9c0e6cc8bde1d4e856406e81d63b6d584f41a00002",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-02-geometry-gauge-anomalies.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "ea330dc331ee6ace6619db42c392fb5f0d1706b5d33c3e19e1306b0062673b14",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-02-observational-frontier.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "714526ebb0e914331d5a0451665d0c24f79243d7af5837d22c3ef7237ae304d8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-03-particle-model-building.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "89a01e6c7f665a412065141f103d8687bef717b4ec879a482731d9f2dd9a925b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-03-precision-tests.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "a23c9d9ee18b749be4f264587f2f6d36ce580fa30a7321c55111c14709763be6",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-03-qft-curved-spacetime-vacuum-energy.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "8d109ff3d0d9207001c5b9efd8044cdb632ab56b37487383cbde757ef0d0168e",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-04-dark-sector-taxonomy.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "b4b81246293a1827027f95a603fb3f950dccb827572eaaa6d24801a8a9f7d5ac",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-04-gr-modified-gravity-frontiers.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "c343815ceb763564c83a17cb03595a9ff1776f88fcde88ab435b90deafc1dfbb",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-04-statistical-method.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "e03559fc47d518e6891deb828ef3a25e1577b6d35b2c7e728011da09800d57a8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-05-analogue-gravity.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "adf36f1daa309a0e6542398ce0654b5d14fb5a8b7b677ef246e59ff2ac395176",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-05-bh-thermodynamics-information.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "2ddcaf06a2f749ee5b8992f344d05f1f0dbcafa51bda6df586200118106a8015",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-05-mond-relativistic-completions.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "b2081a780e3b923b6df71c26091ec952f311ff346820154013097c84bf65b224",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-06-early-universe-alternatives.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "e3c66d5f5ff7ab07cf906f5c0069e2e649b6ac635effbc7ab69047f25c72aaa4",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-06-mathematical-cosmology.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "48a5c0f39d2df0e1ff363b69735fc2f1eac58eb0710c94ba5f10a2fa6a8f93a1",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-06-simulation-method.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "9214ea7b51bcea1fa9c47ec76c08f0e9f76c988b4f081a568ca8522407bd47af",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-07-algebra-for-unification.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "efdc415f9dc176ce0190159a58d16b7733ac456f2225289e8b0970fd74ea76ea",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-07-birefringence-parity-violation.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "1d71d10d7d58a281c6589ffb15f34a8c315d22ea31e7cfeb7da020165872f4b8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-foundations-index.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "f9ce183454fdde88fb9317d92cfc98aeed679d124314b827508e76485ea91c8d",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-matter-index.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "e97c7d109b97c9d6f7d63c88c38dc323d2d4fab79599ca928be9609ae766d65a",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/academy/academy-method-index.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "961bd50ff398799209902df3ad56e9418d96e1157c0a74ae3a549ea977c618cb",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/nasa-cern-benchmark.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "0661d6fc2fb3408f79405a1c8429ca3e1f1205298785bf79d17da2b5c3ae8c13",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/deeper-pass-computations-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "598b30cd1330c28a2a6d31c299f4cd90c09bdb81ac2f7357904aa52170248830",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/deeper-pass.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "45fa020c060d10c71c584efdabc765bc88a053f20cb4a4584d917c64cc4bc76e",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-01-modified-gravity-scalar-tensor.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "49940d229184589c15e737d8c0d9eac207f262b7fc7c897df6da5dc21b15826c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-02-vector-aether-proca.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "56bc4f217b86c2f633b1f08682951a39200ff3f4668a735333e802c9991fa043",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-03-spectral-geometry-division-algebras.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "428d59d2836d41f77c4324bec7a31b9de350ff61cc4a1152dfa4d18ed5a67b9c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-04-unified-dark-sector-mond.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "58d5d70aeb1996e5fa8029d2b5c538b7b5a45861f872f92ae3d7a965b70fd504",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-05-pv-analogue-emergent.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "926aee85bb009988a61f034baa1b682dc1ac451071f83724af49d487f94b5556",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-06-particle-cosmology.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "e4eb99ff60269468f4ffffd335ae080795168f44b3d5b3e2275c3bf9ad851bdc",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-07-birefringence-parity.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "581e8ee49f324d02cf94ef5fc296f8e860a1cf72c4e19b163e37f3bd7acd12c4",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-08-computational-cosmology.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "554d1e554311100b129871df39ccc7c5f680e12c82cd381caea7aaeadccd8538",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-09-quantum-gravity-foundations.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "ee8f0d0b39272420cd45b5ca422342f18d99d544f97db90ca7398714b8a38a59",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-10-coupled-scalars-varying-constants.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "8a5b3a87ed2d62fcdb4287f17d5f79d6f25245889438fb2b447a28f0aae09d40",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/phd2-11-core-philosophy-mapping.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "f3a4f6ee435e22d5b0c7f25f06bf7aaf942623db913177424103ea56a3de18e0",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/sweep/sweep-index.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "reference",
+      "sha256": "266b77c277e6f9a8d20249902394da6231b80d0eac5d93a9e0de1769daafde95",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/fact-check-v21.3-report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "parallel-withdrawn",
+      "sha256": "d9fa5b2de37a92be71ce985986610f7c51f6049442ffa6607a206d14b4e6ffe5",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/fact-check-v23.1-report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "parallel-withdrawn",
+      "sha256": "93827f387bd2ddd92efaf0effb1c1ca31666cf23afcd9fc767be7b675dd80ff9",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-last/recompute-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "5b3d96a8135dff0f3498097d5e7baa89cf9239e568e15614fe2cef0f7efc5e28",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-last/report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "c613314f00c8acc0fe5d99ce6a879e1bdb1893548f69deaf788bf9744f31ac85",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/recompute-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "5dd1333bf966d6445f127989415cfdc7f1c85452f438ba4abbfcb2b4940cfa6c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/recompute-v2-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "19f404f8b1318cdce662c0293e507b357e4fa4b907041c0430a8e7d8668aedfa",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/recompute-v3-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "18749657d30540404d753f125ca31f78d55aa426e24d3f31af5b5c1d39e09f6e",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/repair-computations-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "c07846f20e3279ada89cfb427ec03cd2bf1e2d01b56be50895aa65285e141530",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/repaired-udo-eft.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "6165c5ce839ecc4dccb3b21934e0500429e165c6a14826f5b3ddf442001a952e",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/report-series-context.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "ee1102d81e0374e5de54169d539ede1dd669b5b1b0ad90fa0a4cee558ba1fa5b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/report-standalone.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "b0b6acfb90726b5a4f9963e8c317de418ecd6c2f9e3301cd1405b41b2310cc30",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/standalonev2.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "f11edacd0c1aa51c16d796509106ce4176b2585f7df815a569537cb8e692b62f",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/v3.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "a5f8944e52df782898e6ee3f6a18f72ca7dced1de43986bca6e0f22704d73902",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/v4-computations-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "dfa1793c18e0ba8e867a9d6a12dfb8584372c6f65949291f550160056f9ed0e3",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/v4-vs-current-models.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "933c096bb64609b2742c7bb2e5fe6be7c2899978c8435e69f264c5c7fb2a7cfa",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-neon/v4.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "7103aa8a7d2b59492902c2f4b575d17836afb4b8b98fcc698cbe407d1a54c1d3",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-revised-spec/recompute-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "0f1dfbd1e6c461dae630caf0e3dd9c5706be7a9fe19781315d82ea4d30f18b50",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-revised-spec/report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "c87e0e6d8fef1eb355cde68486bb97374804a491a5be4eb020dcb45077933dd4",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v124/audit-checks.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "40ed09442d679aa0a421bb3af2d7f94b8b7de764e657dbd845636b6beb36f3b8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v124/report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "59df2984d452ca2fbd61f46bdd1f37c3801118a315d93953e14abcb99e8b0a5b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v124/verifier-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "40ed09442d679aa0a421bb3af2d7f94b8b7de764e657dbd845636b6beb36f3b8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v213/recompute-output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "321b5eb9b4f737f2c609fd3738fd157d905c4aff3e51465ee917789b7e50e032",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v213/report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "92207c611ec5e67d0bbd2eeb9a6e329c731eac53cf814eaa2bbf6e7265ab6f22",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-v219/report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "parallel",
+      "sha256": "35b0e064791d2616503ab0e137469f94f3f0fd7e1ae76a040607f0909f803830",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/v19.5-fact-check-report.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "93da5828f92fb650ffcc8f33e143366892b7dc4c3c04d4733dfe1fde377797ab",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/v4-review/report-v4-review.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "parallel",
+      "sha256": "ef63bfd800057236c99909807908b8bd0e44c67001ef2f36d0bd04ef7251aac6",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/deltaQ-derivation.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "0b68587b674bf1f76263ad73460902e9084427b4dd5bd6e65d7ccd6ccd15a626",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/results/model-lcdm.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "e0d5d1fb1f4e14d524d9b83d9c6879bceff0cac998c7078a02f62d78869279b2",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/results/planck-leg.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "94728a9053e136d5a0e30f2955ee2bc32529ac15cbc9492e2c1a348443cbc2c3",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/verification_rerun_output.txt",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "8cb79484ae736f9245718cf7ed9268c0cc771143d7c757ef3f5ad8f345b7fa40",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/verification.md",
+      "author": "Muse",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "f8790cc3fcee44ff4196426aaf8ed670e143d3acc278bf0c1270f05251fdda58",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/core-philosophy.md",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "1a2866c5b6aa37ad4d0ced5c1b0e1e4141b4b97f8b9be50570a1d11d6f4210e8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/paper-v124.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "82f1b016012809edeb051953fa74e38293d32ecb2d5310cc1db8db35234b968c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/the-philosophy-2026-12-16.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "bc2942ee560362bd45678a139ac68c09655222f3e186ffc17e9b6e33ed4c3c93",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/UDO_EFT_v21_3_Master_Handbook.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "39d785f9c1696513fbc0fc04268daa5d40442c9b6593bd60a38611a877fb2b9d",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/UDO-EFT-Paper1-ParticlePhysics-CERN.tex",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "d2dc65e5735b5297495062e6d3e49bc48308da0becf4d7587311026ac589bb45",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/UDO-EFT-Paper2-GalacticAstrophysics.tex",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "fbcce0eb6c77f4a79cd73ce5c019eb285945158a1ee191f18453c9b39da8c74a",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/UDO-EFT-v19.5-Master-Handbook.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "a8ed4933d67c37e741d6a30e6aa798410ecffb1edf7ad8b8b0475d0c9eaf0c83",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/udo-eft-v21-9-mobile-abstract.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "superseded",
+      "sha256": "5017038992f6661b08ce9e14ae8f623229f23694505f5237a447a3b451df62c2",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/udo-eft-v23-1-groundwork-specification.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "dc3433be5dd53f10987b762272895d37bdc4d85ccc352cd1c579103aeb127c2a",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/udo-eft-v4-revised-specification.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "truncated",
+      "sha256": "20167ec12d95edb6bf00ba753629dbfd1980b2e52a5d3bc329f5101637981279",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/udo-eft-v4-technical-checklist.txt",
+      "author": "Tim",
+      "date": "2026-12-16",
+      "status": "operative",
+      "sha256": "2c62bc91bd4a0721ff12c3e7aecbf8ff9eda1bebffe3e67abcb4437bf5cbee9f",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/model-mf1.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "6fb47b6b9f495d98534a53a41836a620e4c49239b4b03356e5e7eb0ade40e65d",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/own-model-results/planck-leg-mf-logn5.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "1e1561a9dbd72ad34809da408306296212137fc8eb7f775d7f61e164e31d6a7b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/own-model-results/planck-leg-mf-logn6.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "1da618b9ec9a8015b97e492c5fcd2199313b070e18c0be64f9f8988cb020b9ca",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/own-model-results/planck-leg-mf.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "1da618b9ec9a8015b97e492c5fcd2199313b070e18c0be64f9f8988cb020b9ca",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/predictions-ledger.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "636bf8b7eb8f61a0a701e6c9b95c3185fd076eabc161e216329edc4976887915",
+      "review": "queued"
+    },
+    {
+      "path": "ai/models/roadmap-utilization.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "bd742244c5bddc7494d5a30010243744482cff2c271dd5356dc64b4029470c69",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/hydrophobic-condensate.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "09383be5fa7180e0bfb3bc0b762e1a7fa4415838f1435d3d89de4be1f7fef976",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/hydrophobicity-interfaces.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "b8b06d1dea42fa03a9b87c647aeebad239b787a3b3b1e88455fbef3ababdd450",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/own-model-sources.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "29fc23a8ddeb4c4b49cbaffabb76b7139665324cee6e895f615200c0e1c01f52",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reference/project-bible.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "7bdbcdc27e4d53078914462a38c35272eb326b6e7bf564505b1876180796c157",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/analysis-rhoa-table-snippet-2026-12-17.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "1d1f951412159a6bc7e89cb2469c6c34bc1ec37fab04a2cf0b27a8bc8814292c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/cdt-eft/report-rerun.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "e52487b4d9a2dd68d85920e773bd2ea6cae54c394f98c19a39b28148addfe07b",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/friend-paper-checklist/report.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "32e07d6f698fb54b2754ace988a1e74c901c325215fadabb2932cb95eb950df0",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/incoming-2026-12-17-1553/ANALYSIS.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "a8dcf6c8a854ab827bd42764904b50542823a66bf9886a4a74e890f22708cbe4",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/incoming-2026-12-17-1602/ANALYSIS.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "5d30eca9cf845a9687322f806609ed879b2ea466133fa1570c8ed766309bd781",
+      "review": "queued"
+    },
+    {
+      "path": "ai/reports/study-roadmap-2026-12-17.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "003bf9e10a85a936b732efa853ac1894a6f706c65632cc372b8fc97600ea2808",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/d3/design.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "356b9db25d354e49f383a8e9e0ff46fcfdfb6d3d0c387b129e3bfd7f0ad365f3",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/d3/predictions-ledger.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "d643dd922127065a5eb5e5baaa5a1d336a0f88cd5d4e2174c9a0ace873798eb8",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/d3/results/stageA-pilot.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "1888212839aeebbfd92330f2cbac44e4f941cd74bd6865acbc17d47be2502ea6",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/d3/results/stageB-progress.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "in-progress",
+      "sha256": "2959424b4d95f5bca00a9e4c8649d05dcedfc9cfce133f874ccd3a055965203a",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/report.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "f98d70b861370505d580ba190272650d9bf0d8e5878bb824479921ed54da93b2",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/results-by-stage.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "875100691ede61bd4714cf193184b5aeebd02838f3fdb0b07fc08b80afcd336c",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/results/model-cpl.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "ee09a2434bc39e345e00aaaaae91b4a6f6938c42cece17e3c786487f505a00dd",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/results/model-fwE.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "608bb90d0d2c188394511a347c6c9840b65a0f1cf3f7c860584e4605ef9e6606",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/results/model-fwM.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "e6438b7908876770f3e25c90f5c3191b1c6cdb977e21d84bd695199a79f28f78",
+      "review": "queued"
+    },
+    {
+      "path": "ai/runs/growth-run/verdict-memo.md",
+      "author": "Muse",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "f98d70b861370505d580ba190272650d9bf0d8e5878bb824479921ed54da93b2",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/code.c",
+      "author": "Tim",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "960fd2418e6d760d98bc0a70af150266c31552b4c0ff6da08388a9f683499036",
+      "review": "queued"
+    },
+    {
+      "path": "ai/tim-documents/udo-eft-philosophy-to-action-roadmap.txt",
+      "author": "Tim",
+      "date": "2026-12-17",
+      "status": "operative",
+      "sha256": "ee12a499042df9aa1862a5fa8dce282d129d95e773b0b42e95007c85d93e49b4",
+      "review": "queued"
+    }
+  ]
+}
