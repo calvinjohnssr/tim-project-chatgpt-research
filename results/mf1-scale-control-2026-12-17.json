@@ -1,0 +1,190 @@
+[
+  {
+    "n": null,
+    "cs2": 0,
+    "earlyBoost": 1,
+    "rows": [
+      {
+        "k_hMpc": 0.01,
+        "D": 0.7876904343339791,
+        "growthRelativeToLCDM": 1,
+        "sigma8ProxyAtSingleK": 0.811,
+        "fsigma8ProxyAtSingleK": 0.42731745684570954,
+        "relativeStepError": 3.6942108482032753e-13
+      },
+      {
+        "k_hMpc": 0.05,
+        "D": 0.7876904343339791,
+        "growthRelativeToLCDM": 1,
+        "sigma8ProxyAtSingleK": 0.811,
+        "fsigma8ProxyAtSingleK": 0.42731745684570954,
+        "relativeStepError": 3.6942108482032753e-13
+      },
+      {
+        "k_hMpc": 0.1,
+        "D": 0.7876904343339791,
+        "growthRelativeToLCDM": 1,
+        "sigma8ProxyAtSingleK": 0.811,
+        "fsigma8ProxyAtSingleK": 0.42731745684570954,
+        "relativeStepError": 3.6942108482032753e-13
+      },
+      {
+        "k_hMpc": 0.2,
+        "D": 0.7876904343339791,
+        "growthRelativeToLCDM": 1,
+        "sigma8ProxyAtSingleK": 0.811,
+        "fsigma8ProxyAtSingleK": 0.42731745684570954,
+        "relativeStepError": 3.6942108482032753e-13
+      },
+      {
+        "k_hMpc": 0.3,
+        "D": 0.7876904343339791,
+        "growthRelativeToLCDM": 1,
+        "sigma8ProxyAtSingleK": 0.811,
+        "fsigma8ProxyAtSingleK": 0.42731745684570954,
+        "relativeStepError": 3.6942108482032753e-13
+      }
+    ]
+  },
+  {
+    "n": 100000,
+    "cs2": 0.0000050000250001250005,
+    "earlyBoost": 1.0001044963446237,
+    "rows": [
+      {
+        "k_hMpc": 0.01,
+        "D": 0.7855463036465659,
+        "growthRelativeToLCDM": 0.9972779526144351,
+        "sigma8ProxyAtSingleK": 0.8087924195703069,
+        "fsigma8ProxyAtSingleK": 0.4248025946580465,
+        "relativeStepError": 3.683094413075985e-13
+      },
+      {
+        "k_hMpc": 0.05,
+        "D": 0.7348553625984262,
+        "growthRelativeToLCDM": 0.9329240658099055,
+        "sigma8ProxyAtSingleK": 0.7566014173718335,
+        "fsigma8ProxyAtSingleK": 0.36668171791469556,
+        "relativeStepError": 3.5564345488702507e-13
+      },
+      {
+        "k_hMpc": 0.1,
+        "D": 0.5945001740279142,
+        "growthRelativeToLCDM": 0.7547383440432227,
+        "sigma8ProxyAtSingleK": 0.6120927970190536,
+        "fsigma8ProxyAtSingleK": 0.21661692641383215,
+        "relativeStepError": 3.227022413726309e-13
+      },
+      {
+        "k_hMpc": 0.2,
+        "D": 0.24250034353951347,
+        "growthRelativeToLCDM": 0.30786249644450275,
+        "sigma8ProxyAtSingleK": 0.24967648461649175,
+        "fsigma8ProxyAtSingleK": -0.05327578593414511,
+        "relativeStepError": 9.591397697177751e-14
+      },
+      {
+        "k_hMpc": 0.3,
+        "D": 0.05943385824330905,
+        "growthRelativeToLCDM": 0.07545331979759605,
+        "sigma8ProxyAtSingleK": 0.061192642355850396,
+        "fsigma8ProxyAtSingleK": -0.03056509054933336,
+        "relativeStepError": 4.790246255119486e-13
+      }
+    ]
+  },
+  {
+    "n": 1000000,
+    "cs2": 5.00000250000125e-7,
+    "earlyBoost": 1.0000104490960966,
+    "rows": [
+      {
+        "k_hMpc": 0.01,
+        "D": 0.7874757898231852,
+        "growthRelativeToLCDM": 0.9997275014378264,
+        "sigma8ProxyAtSingleK": 0.8107790036660772,
+        "fsigma8ProxyAtSingleK": 0.42706555199317114,
+        "relativeStepError": 3.6684306329256043e-13
+      },
+      {
+        "k_hMpc": 0.05,
+        "D": 0.7822609579248129,
+        "growthRelativeToLCDM": 0.9931070936341164,
+        "sigma8ProxyAtSingleK": 0.8054098529372684,
+        "fsigma8ProxyAtSingleK": 0.42099243082560356,
+        "relativeStepError": 3.6872087105405395e-13
+      },
+      {
+        "k_hMpc": 0.1,
+        "D": 0.766159445684155,
+        "growthRelativeToLCDM": 0.9726656720567778,
+        "sigma8ProxyAtSingleK": 0.7888318600380468,
+        "fsigma8ProxyAtSingleK": 0.4023641126504182,
+        "relativeStepError": 3.6154438374981357e-13
+      },
+      {
+        "k_hMpc": 0.2,
+        "D": 0.7046271675131406,
+        "growthRelativeToLCDM": 0.8945483362495426,
+        "sigma8ProxyAtSingleK": 0.725478700698379,
+        "fsigma8ProxyAtSingleK": 0.33296604064963015,
+        "relativeStepError": 3.463207665890324e-13
+      },
+      {
+        "k_hMpc": 0.3,
+        "D": 0.6117036763659148,
+        "growthRelativeToLCDM": 0.7765787798135857,
+        "sigma8ProxyAtSingleK": 0.629805390428818,
+        "fsigma8ProxyAtSingleK": 0.23407445617574607,
+        "relativeStepError": 3.295983154289946e-13
+      }
+    ]
+  },
+  {
+    "n": 10000000,
+    "cs2": 5.0000002500000126e-8,
+    "earlyBoost": 1.0000010449042263,
+    "rows": [
+      {
+        "k_hMpc": 0.01,
+        "D": 0.787668967566939,
+        "growthRelativeToLCDM": 0.9999727472035912,
+        "sigma8ProxyAtSingleK": 0.8109778979821125,
+        "fsigma8ProxyAtSingleK": 0.42729226217036653,
+        "relativeStepError": 3.6604834183803264e-13
+      },
+      {
+        "k_hMpc": 0.05,
+        "D": 0.7871460024849676,
+        "growthRelativeToLCDM": 0.9993088251103723,
+        "sigma8ProxyAtSingleK": 0.810439457164512,
+        "fsigma8ProxyAtSingleK": 0.4266822798814855,
+        "relativeStepError": 3.68125110859214e-13
+      },
+      {
+        "k_hMpc": 0.1,
+        "D": 0.7855136999241483,
+        "growthRelativeToLCDM": 0.9972365610715188,
+        "sigma8ProxyAtSingleK": 0.8087588510290018,
+        "fsigma8ProxyAtSingleK": 0.424779623637599,
+        "relativeStepError": 3.7185815830721317e-13
+      },
+      {
+        "k_hMpc": 0.2,
+        "D": 0.7790141570442185,
+        "growthRelativeToLCDM": 0.9889851686505541,
+        "sigma8ProxyAtSingleK": 0.8020669717755994,
+        "fsigma8ProxyAtSingleK": 0.4172224153183396,
+        "relativeStepError": 3.6669472775683857e-13
+      },
+      {
+        "k_hMpc": 0.3,
+        "D": 0.7682864488177105,
+        "growthRelativeToLCDM": 0.9753659754257706,
+        "sigma8ProxyAtSingleK": 0.7910218060703,
+        "fsigma8ProxyAtSingleK": 0.40481547629794473,
+        "relativeStepError": 3.6675722197557687e-13
+      }
+    ]
+  }
+]
