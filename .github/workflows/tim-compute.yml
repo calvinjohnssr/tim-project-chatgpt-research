@@ -86,6 +86,15 @@ jobs:
           git add -- compute/results/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Record TIM scientific computation checkpoint'
-          git push origin HEAD:main
-          git fetch origin main
-          git merge-base --is-ancestor HEAD origin/main
+          # Other research commits may land during compute. Never force push.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              git fetch origin main
+              git merge-base --is-ancestor HEAD origin/main
+              exit 0
+            fi
+            git fetch origin main
+            # Abort on conflicts rather than overwrite another checkpoint.
+            git rebase origin/main || { git rebase --abort; exit 1; }
+          done
+          exit 1
