@@ -1,0 +1,37 @@
+name: TIM scientific compute
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - compute/queue.json
+      - compute/actions_worker.py
+      - .github/workflows/tim-compute.yml
+permissions:
+  contents: read
+concurrency:
+  group: tim-scientific-compute
+  cancel-in-progress: false
+jobs:
+  compute:
+    if: github.repository == 'calvinjohnssr/tim-project-chatgpt-research' && github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Calculate bounded batch
+        run: python3 compute/actions_worker.py
+      - name: Commit checkpoint
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- compute/results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record TIM scientific computation checkpoint'
+          git push origin HEAD:main
+          git fetch origin main
+          git merge-base --is-ancestor HEAD origin/main
