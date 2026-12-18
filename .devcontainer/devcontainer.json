@@ -1,0 +1,15 @@
+{
+  "name": "TIM Scientific Research",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.11-bookworm",
+  "hostRequirements": {
+    "cpus": 2
+  },
+  "postCreateCommand": "python -m venv /tmp/tim-science-venv && /tmp/tim-science-venv/bin/python -m pip install -r compute/requirements-core.txt && /tmp/tim-science-venv/bin/python -m pip check",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/tmp/tim-science-venv/bin/python"
+      }
+    }
+  }
+}
