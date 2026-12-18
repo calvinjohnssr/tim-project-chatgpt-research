@@ -17,7 +17,7 @@ concurrency:
 jobs:
   compute:
     if: github.repository == 'calvinjohnssr/tim-project-chatgpt-research' && github.event.repository.private == false && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       contents: write
@@ -53,6 +53,11 @@ jobs:
       - name: Calculate bounded batch
         if: steps.select.outputs.kind == 'd2_background'
         run: python3 compute/actions_worker.py
+      - name: Select Python 3.11
+        if: steps.select.outputs.kind == 'scientific_controls'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Install pinned scientific stack
         if: steps.select.outputs.kind == 'scientific_controls'
         env:
@@ -60,7 +65,7 @@ jobs:
         run: |
           python3 --version
           python3 -m venv .venv
-          .venv/bin/pip install -r compute/requirements-core.txt
+          .venv/bin/pip install --only-binary=:all: -r compute/requirements-core.txt
           if [ "$STAGE" != core ]; then .venv/bin/pip install -r compute/requirements-camb.txt; fi
           if [ "$STAGE" = class ] || [ "$STAGE" = cobaya ]; then .venv/bin/pip install -r compute/requirements-class.txt; fi
           if [ "$STAGE" = cobaya ]; then .venv/bin/pip install -r compute/requirements-cobaya.txt; fi
