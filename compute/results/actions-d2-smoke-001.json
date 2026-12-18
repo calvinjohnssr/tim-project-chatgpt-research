@@ -1,0 +1,33 @@
+{
+  "job": {
+    "id": "actions-d2-smoke-001",
+    "type": "d2_background",
+    "epsilon": 0.08,
+    "a_c": 0.676,
+    "a": [
+      0.3,
+      0.676,
+      1
+    ]
+  },
+  "input_sha256": "ce34151e3d9daccc5e0af4a367f6c0cb2a661ded63c97ca9931df365c76ea8fb",
+  "rows": [
+    {
+      "a": 0.3,
+      "retained_fraction": 0.9933270230794792,
+      "w_eff": 0.0064070078410654084
+    },
+    {
+      "a": 0.676,
+      "retained_fraction": 0.9506877159999234,
+      "w_eff": 0.029430355293715387
+    },
+    {
+      "a": 1.0,
+      "retained_fraction": 0.9260214521866386,
+      "w_eff": 0.010171451729133954
+    }
+  ],
+  "complete": true,
+  "scope": "Background identity only; not a growth or likelihood calculation."
+}
