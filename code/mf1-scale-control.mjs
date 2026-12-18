@@ -1,0 +1,6 @@
+const add=(y,k,s)=>y.map((v,i)=>v+s*k[i]);
+function rk(f,x,y,h){let a=f(x,y),b=f(x+h/2,add(y,a,h/2)),c=f(x+h/2,add(y,b,h/2)),d=f(x+h,add(y,c,h));return y.map((v,i)=>v+h*(a[i]+2*b[i]+2*c[i]+d[i])/6)}
+function integ(f,x,y,to,step){const n=Math.ceil(Math.abs(to-x)/step),h=(to-x)/n;for(let i=0;i<n;i++)y=rk(f,x+i*h,y,h);return y}
+function calc(n,k,z,step){const h=.674,Ob=.02236/h**2,Od=.12064/h**2,Ol=1-Ob-Od,w=n===null?0:1/(2*n-1),xi=Math.log(.01);const f=(x,[Db,Vb,Dd,Vd])=>{let a=Math.exp(x),b=Ob*a**(-3),d=Od*a**(-3*(1+w)),E=b+d+Ol,dlnH=-1.5*(b+(1+w)*d)/E,G=1.5*(b*Db+d*Dd)/E,pressure=w*(k*299792.458/(100*a))**2/E;return [Vb,-(2+dlnH)*Vb+G,Vd,-(2+dlnH-3*w)*Vd+(1+w)*G-pressure*Dd]};const a=1/(1+z),[Db,Vb,Dd,Vd]=integ(f,xi,[.01,.01,.01,.01],Math.log(a),step),b=Ob*a**(-3),d=Od*a**(-3*(1+w)),D=(b*Db+d*Dd)/(b+d),V=(b*Vb+d*Vd)/(b+d)-3*w*b*d/(b+d)**2*(Dd-Db);return {z,D,V,Db,Dd}}
+function run(){const base=calc(null,.1,0,.001).D;return [null,1e5,1e6,1e7].map(n=>({n,cs2:n===null?0:1/(2*n-1),earlyBoost:n===null?1:Math.exp(3*Math.log(1060)/(2*n-1)),rows:[.01,.05,.1,.2,.3].map(k=>{let a=calc(n,k,0,.001),b=calc(n,k,0,.002);return {k_hMpc:k,D:a.D,growthRelativeToLCDM:a.D/base,sigma8ProxyAtSingleK:.811*a.D/base,fsigma8ProxyAtSingleK:.811*a.V/base,relativeStepError:Math.abs(a.D-b.D)/a.D}})}))}
+console.log(JSON.stringify(run(),null,2));
