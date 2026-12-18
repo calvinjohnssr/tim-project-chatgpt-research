@@ -1,0 +1,11 @@
+{
+  "id": "d2-background-001",
+  "type": "d2_background",
+  "epsilon": 0.08,
+  "a_c": 0.676,
+  "a": [
+    0.3,
+    0.676,
+    1
+  ]
+}
