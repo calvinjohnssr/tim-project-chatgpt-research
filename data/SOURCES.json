@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "datasets": [
+    {
+      "id": "desi-dr2",
+      "release": "DR2 BAO 2025",
+      "source": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/",
+      "implementation": "https://github.com/CobayaSampler/bao_data",
+      "status": "pending pinned data and covariance review"
+    },
+    {
+      "id": "pantheon-plus",
+      "release": "Pantheon+ 2022",
+      "source": "https://github.com/PantheonPlusSH0ES/DataRelease",
+      "status": "pending pinned data and covariance review"
+    },
+    {
+      "id": "planck-2018",
+      "release": "PR3 2018",
+      "source": "https://lambda.gsfc.nasa.gov/product/planck/curr/planck_prod_irsa.html",
+      "status": "pending likelihood version and license review"
+    },
+    {
+      "id": "des",
+      "release": "to be selected",
+      "source": "https://www.darkenergysurvey.org/",
+      "status": "pending release selection"
+    }
+  ]
+}
