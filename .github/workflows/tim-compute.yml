@@ -79,6 +79,14 @@ jobs:
         run: |
           .venv/bin/python compute/science_controls.py "$STAGE"
           .venv/bin/pip freeze > "compute/results/control-$STAGE-001.freeze.txt"
+      - name: Run quality gate regression fixtures
+        if: steps.select.outputs.stage == 'cobaya'
+        run: python3 compute/test_quality_gate.py
+      - name: Validate scientific controls before publication
+        if: steps.select.outputs.stage != ''
+        env:
+          STAGE: ${{ steps.select.outputs.stage }}
+        run: python3 compute/quality_gate.py --through "$STAGE"
       - name: Commit checkpoint
         run: |
           git config user.name 'github-actions[bot]'
