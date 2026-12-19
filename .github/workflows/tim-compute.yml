@@ -39,6 +39,32 @@ jobs:
           git rev-parse HEAD:compute/queue.json
           git rev-parse HEAD:.github/workflows/tim-compute.yml
           test "$actual" = "$GITHUB_SHA" || { echo "Stale workflow event; refusing computation and publication"; exit 1; }
+      - name: Exercise isolated publication rejection
+        if: hashFiles('compute/results/control-cobaya-001.json') != ''
+        run: |
+          python3 - <<'PY'
+          import pathlib, shutil, subprocess, sys, tempfile
+          with tempfile.TemporaryDirectory() as tmp:
+              root = pathlib.Path(tmp)
+              shutil.copytree('compute/results', root / 'results')
+              target = root / 'results/control-cobaya-001.json'
+              if not target.exists():
+                  raise RuntimeError('Missing positive control fixture')
+              target.unlink()
+              gate = subprocess.run([sys.executable, 'compute/quality_gate.py',
+                                     '--root', tmp, '--through', 'cobaya'],
+                                    capture_output=True, text=True)
+              print(gate.stdout)
+              if gate.returncode != 1:
+                  raise RuntimeError('Negative gate did not reject missing result')
+              marker = root / 'publication-marker'
+              # Model the production success-only shell chain, without a push.
+              chain = subprocess.run(['bash', '-c', '"$1" "$2" --root "$3" --through cobaya && touch "$4"',
+                                      'fixture', sys.executable, 'compute/quality_gate.py', tmp, str(marker)])
+              if chain.returncode != 1 or marker.exists():
+                  raise RuntimeError('Publication rejection fixture failed')
+              print('Isolated failed-validation publication chain rejected')
+          PY
       - name: Select bounded calculation
         id: select
         run: |
