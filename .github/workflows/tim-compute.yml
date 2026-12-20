@@ -8,6 +8,8 @@ on:
     paths:
       - compute/queue.json
       - compute/actions_worker.py
+      - data/acquire.py
+      - data/test_acquire.py
       - .github/workflows/tim-compute.yml
 permissions:
   contents: read
@@ -39,6 +41,8 @@ jobs:
           git rev-parse HEAD:compute/queue.json
           git rev-parse HEAD:.github/workflows/tim-compute.yml
           test "$actual" = "$GITHUB_SHA" || { echo "Stale workflow event; refusing computation and publication"; exit 1; }
+      - name: Run offline observational acquisition fixtures
+        run: python3 -m unittest discover -s data -p test_acquire.py -v
       - name: Exercise isolated publication rejection
         if: hashFiles('compute/results/control-cobaya-001.json') != ''
         run: |
