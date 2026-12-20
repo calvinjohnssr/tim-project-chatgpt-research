@@ -1,0 +1,847 @@
+{
+  "status": "PARTIAL_NOT_READY_FOR_EXCHANGE",
+  "input_sha256": "7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+  "input": "previously hash-verified frozen site/data.json; retrieved again this turn",
+  "implementation": "function compute(d){\nconst cr=[[\"HOLDS\"],[\"PARTLY\"],[\"FAILS\"],[\"INPUT\"],[\"OPEN\"],[\"CLOSED\"],[\"NO STATEMENT\"]];\nconst pr=[[\"CONFIRMED\"],[\"CONSISTENT\"],[\"CONTRADICTED\",\"FAILED\",\"MOOT\",\"DROPPED\"],[\"COMPUTED\"],[\"UNSCORED\",\"REGISTERED\"]];\nfunction classify(a,rules){let counts={},records=[];for(const x of a){let s=x.status;if(typeof s!==\"string\")throw Error(\"invalid status \"+x.id);let hits=rules.filter(g=>g.some(k=>s.toUpperCase().includes(k))).map(g=>g[0]);let bucket=hits[0]??\"Other\";counts[bucket]=(counts[bucket]??0)+1;records.push({id:x.id,bucket,hits})}return {counts,records}}\nlet t=d.versions.filter(v=>v.tally&&typeof v.tally===\"object\"&&!Array.isArray(v.tally));let sum=k=>t.reduce((a,v)=>a+(v.tally[k]??0),0);\nreturn {A1:d.claims_ledger.length,A2:d.predictions_ledger.length,A3:d.document_counts.total,A4:{tim:d.document_counts.tim,claude:d.document_counts.claude??null,actual_author_keys:Object.keys(d.document_counts)},A5:d.ai_markdown_library.file_count,A6:d.code_space.files,A7:d.generated,A8:{state:d.d3_status.state,stage:d.d3_status.stage.split(\"(\")[0].trim().replace(/[-–—]+$/,\"\").trim()},B1:classify(d.claims_ledger,cr),B2:classify(d.predictions_ledger,pr),B3:d.versions.length,B4:sum(\"total\"),B5:{historical:sum(\"holds\"),correct:sum(\"hold\")},B6:sum(\"partly\"),B7:{historical:sum(\"fails\"),correct:sum(\"dont\")},B8:sum(\"cant\"),additional:{not_run:sum(\"not_run\"),split:sum(\"split\"),tallied:t.length},C4:{historical:\"1 of 5 models gated\",source:d.d3_status.detail.match(/\\d+ of \\d+ models gated/)?.[0]??null}}}",
+  "results": {
+    "A1": 73,
+    "A2": 31,
+    "A3": 98,
+    "A4": {
+      "tim": 34,
+      "claude": null,
+      "actual_author_keys": [
+        "total",
+        "tim",
+        "Muse",
+        "ai_files"
+      ]
+    },
+    "A5": 271,
+    "A6": 84,
+    "A7": "2026-12-20",
+    "A8": {
+      "state": "RUNNING",
+      "stage": "Stage C — ΛCDM base running"
+    },
+    "B1": {
+      "counts": {
+        "HOLDS": 23,
+        "OPEN": 2,
+        "FAILS": 32,
+        "INPUT": 4,
+        "PARTLY": 9,
+        "NO STATEMENT": 1,
+        "CLOSED": 2
+      },
+      "records": [
+        {
+          "id": "L-01",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-02",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-03",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-04",
+          "bucket": "OPEN",
+          "hits": [
+            "OPEN"
+          ]
+        },
+        {
+          "id": "L-05",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-06",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-07",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-08",
+          "bucket": "INPUT",
+          "hits": [
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-09",
+          "bucket": "INPUT",
+          "hits": [
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-10",
+          "bucket": "INPUT",
+          "hits": [
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-11",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-12",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-13",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-14",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "CLOSED"
+          ]
+        },
+        {
+          "id": "L-15",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-16",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-17",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-18",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-19",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-20",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-21",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-22",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-23",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-24",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-25",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT",
+            "CLOSED"
+          ]
+        },
+        {
+          "id": "L-26",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-27",
+          "bucket": "INPUT",
+          "hits": [
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-28",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-29",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-30",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-31",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-32",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-33",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-34",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "OPEN"
+          ]
+        },
+        {
+          "id": "L-35",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY",
+            "OPEN"
+          ]
+        },
+        {
+          "id": "L-36",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-37",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-38",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-39",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-40",
+          "bucket": "OPEN",
+          "hits": [
+            "OPEN",
+            "CLOSED"
+          ]
+        },
+        {
+          "id": "L-41",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-42",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-43",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-44",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-45",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-46",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-47",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-48",
+          "bucket": "NO STATEMENT",
+          "hits": [
+            "NO STATEMENT"
+          ]
+        },
+        {
+          "id": "L-49",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY"
+          ]
+        },
+        {
+          "id": "L-50",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY"
+          ]
+        },
+        {
+          "id": "L-51",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-52",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-53",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-54",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-55",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "CLOSED"
+          ]
+        },
+        {
+          "id": "L-56",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-57",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-58",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-59",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-60",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-61",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-62",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-63",
+          "bucket": "FAILS",
+          "hits": [
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-64",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-65",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-66",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS"
+          ]
+        },
+        {
+          "id": "L-67",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY",
+            "INPUT"
+          ]
+        },
+        {
+          "id": "L-68",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY"
+          ]
+        },
+        {
+          "id": "L-69",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY",
+            "FAILS"
+          ]
+        },
+        {
+          "id": "L-70",
+          "bucket": "PARTLY",
+          "hits": [
+            "PARTLY"
+          ]
+        },
+        {
+          "id": "L-71",
+          "bucket": "HOLDS",
+          "hits": [
+            "HOLDS",
+            "CLOSED"
+          ]
+        },
+        {
+          "id": "L-72",
+          "bucket": "CLOSED",
+          "hits": [
+            "CLOSED"
+          ]
+        },
+        {
+          "id": "L-73",
+          "bucket": "CLOSED",
+          "hits": [
+            "CLOSED"
+          ]
+        }
+      ]
+    },
+    "B2": {
+      "counts": {
+        "UNSCORED": 13,
+        "CONSISTENT": 8,
+        "CONTRADICTED": 6,
+        "Other": 1,
+        "CONFIRMED": 2,
+        "COMPUTED": 1
+      },
+      "records": [
+        {
+          "id": "P-01",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-02",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-03",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-04",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT",
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-05",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-06",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT"
+          ]
+        },
+        {
+          "id": "P-07",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT"
+          ]
+        },
+        {
+          "id": "P-08",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT"
+          ]
+        },
+        {
+          "id": "P-09",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-10",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-11",
+          "bucket": "CONTRADICTED",
+          "hits": [
+            "CONTRADICTED",
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-12",
+          "bucket": "CONTRADICTED",
+          "hits": [
+            "CONTRADICTED"
+          ]
+        },
+        {
+          "id": "P-13",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-14",
+          "bucket": "CONTRADICTED",
+          "hits": [
+            "CONTRADICTED"
+          ]
+        },
+        {
+          "id": "P-15",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-16",
+          "bucket": "Other",
+          "hits": []
+        },
+        {
+          "id": "P-17",
+          "bucket": "CONTRADICTED",
+          "hits": [
+            "CONTRADICTED"
+          ]
+        },
+        {
+          "id": "P-18",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-19",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT"
+          ]
+        },
+        {
+          "id": "P-20",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT"
+          ]
+        },
+        {
+          "id": "P-21",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-22",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT"
+          ]
+        },
+        {
+          "id": "P-23",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-24",
+          "bucket": "CONSISTENT",
+          "hits": [
+            "CONSISTENT",
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-25",
+          "bucket": "CONFIRMED",
+          "hits": [
+            "CONFIRMED",
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "P-26",
+          "bucket": "COMPUTED",
+          "hits": [
+            "COMPUTED"
+          ]
+        },
+        {
+          "id": "D3-P1",
+          "bucket": "CONFIRMED",
+          "hits": [
+            "CONFIRMED"
+          ]
+        },
+        {
+          "id": "D3-P2",
+          "bucket": "CONTRADICTED",
+          "hits": [
+            "CONTRADICTED"
+          ]
+        },
+        {
+          "id": "D3-P3",
+          "bucket": "CONTRADICTED",
+          "hits": [
+            "CONTRADICTED",
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "D3-P4",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        },
+        {
+          "id": "D3-P5",
+          "bucket": "UNSCORED",
+          "hits": [
+            "UNSCORED"
+          ]
+        }
+      ]
+    },
+    "B3": 51,
+    "B4": 779,
+    "B5": {
+      "historical": 0,
+      "correct": 219
+    },
+    "B6": 262,
+    "B7": {
+      "historical": 0,
+      "correct": 159
+    },
+    "B8": 137,
+    "additional": {
+      "not_run": 1,
+      "split": 1,
+      "tallied": 30
+    },
+    "C4": {
+      "historical": "1 of 5 models gated",
+      "source": "1 of 5 models gated"
+    }
+  },
+  "not_run": [
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "C1",
+    "C2",
+    "C3",
+    "C5",
+    "all 20 formal negative fixtures",
+    "historical and live rendered comparisons"
+  ],
+  "limitations": [
+    "supplemental provenance and MSG-0020 unavailable on attempted paths",
+    "A4 key discrepancy requires frozen build code check",
+    "C4 first narrative match is not a reliable current-state parser",
+    "no A logic or results inspected; disclosed values already known"
+  ]
+}
