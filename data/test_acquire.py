@@ -113,5 +113,59 @@ class AcquisitionTests(unittest.TestCase):
             self.run_fixture(b"bad")
         self.assertEqual(target.read_bytes(), b"prior")
 
+
+    def concurrent_fixture(self, payloads):
+        # Separate lock files and thread-local arguments; never patch argv
+        # independently in competing threads. Synchronize at first read.
+        import concurrent.futures
+        import threading
+        barrier = threading.Barrier(2, timeout=10)
+        local = threading.local()
+        locks = []
+        for i, payload in enumerate(payloads):
+            lock = dict(self.lock, sha256=hashlib.sha256(payload).hexdigest(),
+                        bytes=len(payload))
+            p = self.root / ("lock-%d.json" % i)
+            p.write_text(json.dumps(lock))
+            locks.append(p)
+
+        class Stream(io.BytesIO):
+            def read(self, *args):
+                if self.tell() == 0:
+                    barrier.wait()
+                return super().read(*args)
+
+        class Args:
+            def __getitem__(self, index):
+                return ("acquire.py", str(locks[local.index]), str(self_output))[index]
+
+        self_output = self.output
+        def worker(i):
+            local.index = i
+            try:
+                acquire.main()
+                return "ok"
+            except FileExistsError:
+                return "conflict"
+
+        with patch.object(acquire.sys, "argv", Args()), \\
+             patch.object(acquire.urllib.request, "build_opener") as opener:
+            opener.return_value.open.side_effect = lambda *a, **kw: Stream(payloads[local.index])
+            with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+                results = list(pool.map(worker, range(2)))
+        self.assertEqual(list(self.output.glob("*.partial")), [])
+        return results
+
+    def test_concurrent_identical(self):
+        self.assertEqual(self.concurrent_fixture([self.payload, self.payload]), ["ok", "ok"])
+        self.assertEqual((self.output / "fixture").read_bytes(), self.payload)
+
+    def test_concurrent_conflicting(self):
+        other = b"x" * len(self.payload)
+        results = self.concurrent_fixture([self.payload, other])
+        self.assertCountEqual(results, ["ok", "conflict"])
+        winner = [self.payload, other][results.index("ok")]
+        self.assertEqual((self.output / "fixture").read_bytes(), winner)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
