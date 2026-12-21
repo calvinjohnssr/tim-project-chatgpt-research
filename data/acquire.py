@@ -37,15 +37,20 @@ def main():
                 if count>n: raise ValueError("Oversize")
                 h.update(b); w.write(b)
         if count!=n or h.hexdigest()!=lock["sha256"]: raise ValueError("Integrity mismatch")
+        publication="created"
         try:
             os.link(temp,target)
         except FileExistsError:
+            publication="existing_verified"
             if target.is_symlink() or not target.is_file() or target.stat().st_size!=n:
                 raise
             with target.open("rb") as existing:
                 if hashlib.file_digest(existing,"sha256").hexdigest()!=lock["sha256"]:
                     raise
-        print(json.dumps({"status":"integrity verified","lock":lock}))
+        print(json.dumps({"status":"integrity verified","receipt_schema":1,
+                          "observed_sha256":h.hexdigest(),"observed_bytes":count,
+                          "source_revision":parts[3] if u.hostname=="raw.githubusercontent.com" else None,
+                          "publication":publication,"lock":lock}))
     finally:
         temp.unlink(missing_ok=True)
 if __name__=="__main__": main()
