@@ -1,0 +1,6 @@
+# Acquisition run 81 audit — 2026-12-21 CST
+
+Status: failed execution; source repair committed, runtime pending.
+Push run 50747486386, job 156596534542, Ubuntu 24.04. Event and checkout both d0ed97e7b8e9fe6a7d069edd43fadc461e1fa518e3b53f8a8523b23dddc6b1aa. Python 3.12 failed importing data/test_acquire.py line 151: SyntaxError: unexpected character after line continuation character. Two literal backslashes were emitted. No actual acquisition fixture executed; downstream quality and publication steps skipped. Logs: https://github.com/calvinjohnssr/tim-project-chatgpt-research/actions/runs/50747486386/job/156596534542
+
+Replaced malformed continuation with parenthesized context managers, supported by runner Python. Commit 40fa7189a7fb2d5e2e98d73dc33c16d384bfec056eca53b8b33461ffe92ca782; exact content read-back matched, blob 551e91c7c959522345880198cadda4eaa5a9afeb6722f7a743603028648dafd9. No runtime pass claimed. Queue control-cobaya-001 unchanged; result recovered, not observational. Five mandatory upstream files retrieved with unchanged identifiers; recovery, reassessment, checkpoint policy and run 78 audit retrieved. No upstream writes, no replacement job, no paid resources. Next: inspect repair push execution before advancing; provenance and covariance gates remain open. Full source reassessment and rendered site comparison not completed.
