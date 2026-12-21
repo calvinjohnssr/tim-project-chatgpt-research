@@ -27,6 +27,29 @@ class AcquisitionTests(unittest.TestCase):
             opener.return_value.open.return_value = io.BytesIO(self.payload if payload is None else payload)
             acquire.main()
 
+    def test_receipt_created_and_existing(self):
+        from contextlib import redirect_stdout
+        for disposition in ("created", "existing_verified"):
+            out = io.StringIO()
+            with redirect_stdout(out):
+                self.run_fixture()
+            receipt = json.loads(out.getvalue())
+            self.assertEqual(receipt, {
+                "status": "integrity verified", "receipt_schema": 1,
+                "observed_sha256": hashlib.sha256(self.payload).hexdigest(),
+                "observed_bytes": len(self.payload),
+                "source_revision": "a" * 40,
+                "publication": disposition, "lock": self.lock,
+            })
+
+    def test_failed_acquisition_no_receipt(self):
+        from contextlib import redirect_stdout
+        out = io.StringIO()
+        with redirect_stdout(out), self.assertRaises(ValueError):
+            self.run_fixture(b"bad")
+        self.assertEqual(out.getvalue(), "")
+        self.assertFalse((self.output / "fixture").exists())
+
     def test_malformed_raw_url(self):
         self.lock["url"] = "https://raw.githubusercontent.com/example"
         with self.assertRaises(ValueError):
