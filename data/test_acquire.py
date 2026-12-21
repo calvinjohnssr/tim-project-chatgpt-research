@@ -148,8 +148,10 @@ class AcquisitionTests(unittest.TestCase):
             except FileExistsError:
                 return "conflict"
 
-        with patch.object(acquire.sys, "argv", Args()), \\
-             patch.object(acquire.urllib.request, "build_opener") as opener:
+        with (
+            patch.object(acquire.sys, "argv", Args()),
+            patch.object(acquire.urllib.request, "build_opener") as opener,
+        ):
             opener.return_value.open.side_effect = lambda *a, **kw: Stream(payloads[local.index])
             with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
                 results = list(pool.map(worker, range(2)))
