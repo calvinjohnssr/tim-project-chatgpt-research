@@ -1,0 +1,6 @@
+# Acquisition run 75 audit — 2026-12-20 22:02 CST
+
+Status: corrected cleanup regression execution passed; comprehensive acceptance open.
+Official connector retrieved run 50718432562 (75), job 156504864034, conclusion success. Actual logs show Ubuntu 24.04 and matching event/checkout 83957b956062134f38b57ec09144757a63fcdac18c6ccaaec58a0e99a4ae36ec. At 03:03:26 UTC Dec 21 all ten acquisition tests passed in 0.012 s, including corrected bad-hash, truncated and oversized cleanup assertions. Quality tests 2/2 in 0.668 s; isolated failed-validation publication rejected. Solver steps skipped. Evidence: https://github.com/calvinjohnssr/tim-project-chatgpt-research/actions/runs/50718432562/job/156504864034
+
+Current test blob f882033f73d3ad0f7c03354eb0279737035a8fe7227140e75e4cbb973bf5b855; acquisition blob f2a55c59b38829c34fde12953089e6d3b9eb0a0949cc5e5a7116674db61a2f49. Remaining: mutation/negative cleanup fixture, redirect and concurrent fixtures, provenance receipts. Queue remains control-cobaya-001; no new job submitted. No observational fit. Mandatory five upstream blobs unchanged from prior report; recovery and policies retrieved. Full chronological audit and rendered site verification not performed. External reference: https://doi.org/10.1103/tr6y-kpc6; BAO-only scope https://cobaya.readthedocs.io/en/latest/likelihood_bao.html. No upstream writes.
