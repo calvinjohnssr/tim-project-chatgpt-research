@@ -57,17 +57,17 @@ class AcquisitionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_fixture()
         self.assertFalse((self.output / "fixture").exists())
-        self.assertFalse((self.output / "fixture.partial").exists())
+        self.assertEqual(list(self.output.glob("*.partial")), [])
 
     def test_truncated(self):
         with self.assertRaises(ValueError):
             self.run_fixture(self.payload[:-1])
-        self.assertFalse((self.output / "fixture.partial").exists())
+        self.assertEqual(list(self.output.glob("*.partial")), [])
 
     def test_oversized(self):
         with self.assertRaises(ValueError):
             self.run_fixture(self.payload+b"x")
-        self.assertFalse((self.output / "fixture.partial").exists())
+        self.assertEqual(list(self.output.glob("*.partial")), [])
 
     def test_mutable_ref(self):
         self.lock["url"] = "https://raw.githubusercontent.com/example/data/main/file"
