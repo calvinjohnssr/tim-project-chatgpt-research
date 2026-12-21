@@ -27,6 +27,27 @@ class AcquisitionTests(unittest.TestCase):
             opener.return_value.open.return_value = io.BytesIO(self.payload if payload is None else payload)
             acquire.main()
 
+    def test_malformed_raw_url(self):
+        self.lock["url"] = "https://raw.githubusercontent.com/example"
+        with self.assertRaises(ValueError):
+            self.run_fixture()
+
+    def test_success_preserves_different_existing(self):
+        self.output.mkdir()
+        target = self.output / "fixture"
+        target.write_bytes(b"prior")
+        with self.assertRaises(FileExistsError):
+            self.run_fixture()
+        self.assertEqual(target.read_bytes(), b"prior")
+
+    def test_identical_existing_is_idempotent(self):
+        self.run_fixture()
+        target = self.output / "fixture"
+        before = target.stat().st_ino
+        self.run_fixture()
+        self.assertEqual(target.stat().st_ino, before)
+        self.assertEqual(target.read_bytes(), self.payload)
+
     def test_valid(self):
         self.run_fixture()
         self.assertEqual((self.output / "fixture").read_bytes(), self.payload)
