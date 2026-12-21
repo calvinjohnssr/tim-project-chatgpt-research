@@ -52,6 +52,32 @@ class AcquisitionTests(unittest.TestCase):
         self.run_fixture()
         self.assertEqual((self.output / "fixture").read_bytes(), self.payload)
 
+    def test_cleanup_mutation_detected(self):
+        # Deliberately suppress unlink for acquisition partials only.
+        original_unlink = pathlib.Path.unlink
+        def skip_partial(path, *args, **kwargs):
+            if path.suffix == ".partial":
+                return None
+            return original_unlink(path, *args, **kwargs)
+        with patch.object(pathlib.Path, "unlink", skip_partial):
+            with self.assertRaises(AssertionError):
+                self.test_bad_hash()
+        leftovers = list(self.output.glob("*.partial"))
+        self.assertEqual(len(leftovers), 1)
+        self.assertFalse((self.output / "fixture").exists())
+
+    def test_redirect_handler_rejects(self):
+        self.run_fixture()
+        # Capture the actual handler supplied by main, not a substitute.
+        lockfile = self.root / "lock.json"
+        with patch.object(acquire.sys, "argv", ["acquire.py", str(lockfile), str(self.output)]), \
+             patch.object(acquire.urllib.request, "build_opener") as opener:
+            opener.return_value.open.return_value = io.BytesIO(self.payload)
+            acquire.main()
+            handler = opener.call_args.args[0]()
+            with self.assertRaisesRegex(ValueError, "Redirect requires review"):
+                handler.redirect_request(None, None, 302, "Found", {}, "https://example.org/file")
+
     def test_bad_hash(self):
         self.lock["sha256"] = "0"*64
         with self.assertRaises(ValueError):
