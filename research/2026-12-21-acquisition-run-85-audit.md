@@ -1,0 +1,8 @@
+# Acquisition run 85 audit — 2026-12-21
+
+Status: partial provenance runtime acceptance; dedicated assertions pending.
+Official connector retrieved push run 50786541098, job 156725947205, success. Event and checkout both 732ad4d4a6ff8fc38ed9571506b8a76208eb35d9b18873a7d6cecc96ab1af1bc. Logs at 11:04 UTC: 14 acquisition tests passed in 0.017 s; 2 quality tests passed in 0.471 s; isolated failed-validation publication rejected. Synthetic receipts report schema 1, 21 bytes, pinned synthetic revision and both created/existing_verified dispositions. The normal fixture hash reported is f7ff81dbff0b6ba673d64960a8c81eb37512afef63eb60c423cbe83af275e69d. Existing tests do not assert receipt fields or absence of successful receipts on failure; printed evidence is not full acceptance. No new scientific computation; queue remains control-cobaya-001, result numerical only. Next: capture stdout and assert exact receipt fields for creation/idempotence and empty output on failed acquisition; durable receipt storage and execution identity remain open.
+
+Logs: https://github.com/calvinjohnssr/tim-project-chatgpt-research/actions/runs/50786541098/job/156725947205
+
+Five mandatory upstream files and governance files retrieved; unchanged introductory blob IDs. Cloudflare rendered retrieval failed. Full chronological audit and independent SHA-256 recomputation incomplete. No upstream writes or new jobs. External DESI provenance confirmation: https://help.desi.lbl.gov/index.php?qa=182&qa_1=provenance-external-cobaya-likelihood-public-cosmology-chains ; covariance ordering and BAO-only scope: https://cobaya.readthedocs.io/en/latest/likelihood_bao.html .
