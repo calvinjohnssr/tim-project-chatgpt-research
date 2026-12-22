@@ -1,0 +1,66 @@
+name: TIM independent second-hardening live surface check
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/tim-second-hardening-live-check.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'calvinjohnssr/tim-project-chatgpt-research' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Capture read-only public response evidence
+        run: |
+          python3 - <<'PY'
+          import hashlib, http.client, json, pathlib, datetime, ssl, urllib.parse, re, sys
+          out=pathlib.Path('evidence');out.mkdir()
+          pin='d521f7b8e0ac39e660c79b5049356cfe200ad6b6'
+          roots={'cf':'https://tim-project.pages.dev/','gh':'https://calvinjohnssr.github.io/tim-project/'}
+          expected={'index.html':'499682ea23782c763da1c1870f6ef65ec2ef95fd12a52fe8d9d9db18510b8374','dashboard.html':'6db3e53b4a377102b8c5102466cbc20a6e7701d4a90d50e22e0f3de748dd3ade','ai.html':'61d3fd1887317e590eabef84e4b73972a72fdb16a7bd1d5cd67404dbae4400d1','publication-manifest.json':'9edc1724ff8caacf87e360824f825e942ab5e018ed3dacc8e44269e58a16f5c1'}
+          now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
+          def get(url):
+            requested=url;history=[]
+            for _ in range(5):
+              u=urllib.parse.urlsplit(url)
+              assert u.scheme=='https' and u.hostname in ('tim-project.pages.dev','calvinjohnssr.github.io') and u.port is None and not u.username and not u.password and not u.query and not u.fragment
+              assert u.hostname!='calvinjohnssr.github.io' or u.path.startswith('/tim-project/')
+              c=http.client.HTTPSConnection(u.hostname,timeout=12,context=ssl.create_default_context())
+              try:
+                c.request('GET',u.path,headers={'Accept-Encoding':'identity','User-Agent':'TIM-independent-public-verifier/1'})
+                r=c.getresponse();headers=r.getheaders();status=r.status;body=r.read(5000001);assert len(body)<=5000000
+              finally:c.close()
+              history.append({'url':url,'status':status,'headers':headers,'utc':now()})
+              if status in (301,302,303,307,308):
+                url=urllib.parse.urljoin(url,next(v for k,v in headers if k.lower()=='location'));continue
+              return body,{'requested_url':requested,'final_url':url,'history':history,'status':status,'headers':headers,'bytes':len(body),'sha256':hashlib.sha256(body).hexdigest()}
+            raise ValueError('redirect limit')
+          rows=[]
+          for host,base in roots.items():
+            for name in ['index.html','dashboard.html','ai.html','publication-manifest.json','.last-update.json']:
+              d=out/host/name;d.mkdir(parents=True)
+              row={'host':host,'name':name}
+              try:
+                b,m=get(base+('' if name=='index.html' else name));(d/'body.bin').write_bytes(b);(d/'metadata.json').write_text(json.dumps(m,indent=2))
+                row.update(status=m['status'],bytes=len(b),sha256=m['sha256'],expected_sha256=expected.get(name),equal=m['sha256']==expected.get(name))
+                h={k.lower():v for k,v in m['headers']}
+                row.update(x_frame_options=h.get('x-frame-options'),csp=h.get('content-security-policy'))
+                if name.endswith('.html'):
+                  s=b.decode('utf8');row.update(canonical=re.findall(r'<link[^>]+rel="canonical"[^>]*>',s),snapshot=s.count('847c362bec65'),gated=s.count('1 of 5 models gated'),legacy=s.count('legacy provenance'))
+                if name=='.last-update.json' and m['status']==200:
+                  j=json.loads(b);row['watermark']={k:j.get(k) for k in ['last_run','last_run_utc','last_pass','github_commit','cloudflare_deployment']}
+              except Exception as e:row['error']=str(e)
+              rows.append(row)
+          (out/'summary.json').write_text(json.dumps({'pin':pin,'python':sys.version,'rows':rows},indent=2)+'\n')
+          print(json.dumps(rows,indent=2))
+          PY
+      - name: Return evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: tim-second-hardening-live-check
+          path: evidence/
+          retention-days: 30
+          if-no-files-found: error
