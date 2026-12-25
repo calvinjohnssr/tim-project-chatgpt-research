@@ -1,0 +1,922 @@
+{
+  "retrieved_at_utc": "2026-12-25T22:52:50.730933+00:00",
+  "source_commit": "598ba788bb72b911e32d40fc9690b2380d6cf24f",
+  "files": 60,
+  "total_bytes": 12333635,
+  "git_blob_pass": 60,
+  "manifest_sha256": "5c5573f9782bb7261fdc6ce6a7e1ebc9e89c4080da80a1886fb40d6bcef98641",
+  "manifest_expected": "5c5573f9782bb7261fdc6ce6a7e1ebc9e89c4080da80a1886fb40d6bcef98641",
+  "manifest_entries": 59,
+  "manifest_pass": 59,
+  "hosts": [
+    {
+      "url": "https://tim-project.pages.dev/ai/runs/d3/review-pack-2026-12-25/MANIFEST.sha256",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://calvinjohnssr.github.io/tim-project/ai/runs/d3/review-pack-2026-12-25/MANIFEST.sha256",
+      "status": 200,
+      "bytes": 5540,
+      "sha256": "5c5573f9782bb7261fdc6ce6a7e1ebc9e89c4080da80a1886fb40d6bcef98641",
+      "matches": true
+    }
+  ],
+  "files_detail": [
+    {
+      "path": "INDEX.md",
+      "bytes": 6582,
+      "sha256": "25499fd0e75e2e41f359246a68a3a16ce596d5bd5d96d4b2e69df4263c40b5a0",
+      "git_blob": "f8eb64e53416a5460bdc75b3970b276799c58a02",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/INDEX.md",
+      "verified": true
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 5540,
+      "sha256": "5c5573f9782bb7261fdc6ce6a7e1ebc9e89c4080da80a1886fb40d6bcef98641",
+      "git_blob": "cd2737d2b38ce985c1bfa6ee36ab6a15b2ea1185",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/MANIFEST.sha256",
+      "verified": true
+    },
+    {
+      "path": "checkpoints/bucket-status-record.json",
+      "bytes": 9832,
+      "sha256": "0c1f0bd4ed9daca6f7be7ce624ae19267d2a41ee215d954c8cf40472815fe414",
+      "git_blob": "b50043cd71c63044cc28a695e19cb5f186d7787c",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/checkpoints/bucket-status-record.json",
+      "verified": true
+    },
+    {
+      "path": "checkpoints/completed-stageC-inventory.txt",
+      "bytes": 768,
+      "sha256": "20e5328b175be98b7a968c179535e86026645884d01e57970d660d2b74111330",
+      "git_blob": "8e2b3e9f923fff70859d085b046e8a03f7ca247b",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/checkpoints/completed-stageC-inventory.txt",
+      "verified": true
+    },
+    {
+      "path": "first-run/chain.log.first-run",
+      "bytes": 33098,
+      "sha256": "1b4a94dfab5634688f1770c85749588dc9aa8fe2760c18843482c4eda5f954c2",
+      "git_blob": "8f10e6ccd93d47c4239c69029dcf459320ae35ee",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/chain.log.first-run",
+      "verified": true
+    },
+    {
+      "path": "first-run/chain_main.log.first-run",
+      "bytes": 29922,
+      "sha256": "ab6cec94debfe1f3e4f3d24f84b91a4ff2b1a9846a297ce75566ff9d84e7cf1c",
+      "git_blob": "ba7fb56b6e26e537f2c00eb772a69ae1b3067943",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/chain_main.log.first-run",
+      "verified": true
+    },
+    {
+      "path": "first-run/emu_cpl.log",
+      "bytes": 81530,
+      "sha256": "aa4377e4cac833252a95a015d31e665381d45ea42c5659e29308de0b68cc8ab0",
+      "git_blob": "1d775703fcba63168f693792a7231d54101b1b71",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/emu_cpl.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/emu_fwE.log",
+      "bytes": 35280,
+      "sha256": "a292b80cfbd39f3eb96f8a79d5aef2340d31a57fb36785f20b666d79728fe437",
+      "git_blob": "f1c3ebc45def6c4a78b84ce5fedff00de4fad069",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/emu_fwE.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/emu_fwM.log",
+      "bytes": 4935,
+      "sha256": "e07f5b391c802f33576aedf59fd9960eb13b24e219703568d405b4b4b5f3e9d5",
+      "git_blob": "cc16d8a8289b92c1f8c20735bafdd9885b170e21",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/emu_fwM.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/gen_cpl.log",
+      "bytes": 77140,
+      "sha256": "d95d897a8c07d53d80c0b4149fda7a218e35ea835940243d7f1fd24f6b0f2cad",
+      "git_blob": "1183a28df0194a68a91d7eb0ae9268241bd4da46",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/gen_cpl.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/gen_fwE.log",
+      "bytes": 34160,
+      "sha256": "69834c948ac3e45eb891d01fa70314067b25efc224429bfc0152ba1cb69ac105",
+      "git_blob": "4fde3980b402f5171745bc9c0c1f2fdd56f857d6",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/gen_fwE.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/gen_fwM.log",
+      "bytes": 4270,
+      "sha256": "4f3c4cd0d3771a76bd40a1e3fb6a78f937a1a630c400658f739a0cf633ae0043",
+      "git_blob": "af238dbb7b4023dcc23d71ba01ba33ca32fb33a8",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/gen_fwM.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/scout_cpl.json",
+      "bytes": 3941,
+      "sha256": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "git_blob": "9107ddfce8cfccf5b649391e20c19974c25d9ade",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/scout_cpl.json",
+      "verified": true
+    },
+    {
+      "path": "first-run/scout_cpl.log",
+      "bytes": 28253,
+      "sha256": "33069efaf52d5fdcd9245bd1436b9bf14e17269e84b18fab59ed78bac60e7be7",
+      "git_blob": "6b380a23a631701aaf2b41b41e25bb3dbae1a0fe",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/scout_cpl.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/scout_fwE.json",
+      "bytes": 5849,
+      "sha256": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "git_blob": "99c4fcb92b4b4f0a0c3805388b91103bc3d4a6a9",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/scout_fwE.json",
+      "verified": true
+    },
+    {
+      "path": "first-run/scout_fwE.log",
+      "bytes": 127586,
+      "sha256": "9049c236ba90568caf820c64b701bc3dac5582b16dcdb9de4dad3cb55ec42d34",
+      "git_blob": "d7961cff764a6d8deae5e582730ed65e64e41cd9",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/scout_fwE.log",
+      "verified": true
+    },
+    {
+      "path": "first-run/scout_fwM.json",
+      "bytes": 5906,
+      "sha256": "df82eefd21971d8b5bfab05fd64a695c2d411ae9d54acd16274b2736c08daac5",
+      "git_blob": "07285a8cc11dd480bb1ee28c6e9e01da90fd2bcc",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/scout_fwM.json",
+      "verified": true
+    },
+    {
+      "path": "first-run/scout_fwM.log",
+      "bytes": 111547,
+      "sha256": "6d387ecff76706638df7ad60a94ed1c7e3e1c266058b8a54e98b4abd5f585a95",
+      "git_blob": "5a65b78787e6b7f9e3f6098a285cb7b9a69c4339",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/first-run/scout_fwM.log",
+      "verified": true
+    },
+    {
+      "path": "gates/emu_cpl.json",
+      "bytes": 663,
+      "sha256": "f9f53f84b0834635f86883286aafaa107f20a9216417d8c940e4b346b95affac",
+      "git_blob": "36a9e653c5a3f01ba65ee2a696b59442d57b53a6",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/emu_cpl.json",
+      "verified": true
+    },
+    {
+      "path": "gates/emu_cpl_lltrue_va.npy",
+      "bytes": 2176,
+      "sha256": "e7e3b71b5e7af540e00911c8d5bf6dcd9ce0a61bb6cd7b558d47f337e459aa82",
+      "git_blob": "1a453112260cae4a497b9522fd8821dc2eed4e8d",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/emu_cpl_lltrue_va.npy",
+      "verified": true
+    },
+    {
+      "path": "gates/emu_fwE.json",
+      "bytes": 666,
+      "sha256": "c608ecf0e17bd61774b9a8c72df8b6304903be2f3a5b8a04bea9c15d98a3428c",
+      "git_blob": "ef17b03f5a48409644f881cc9fe495caad8eac7a",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/emu_fwE.json",
+      "verified": true
+    },
+    {
+      "path": "gates/emu_fwE_lltrue_va.npy",
+      "bytes": 2176,
+      "sha256": "b574042cc27719abddeb8d68cb89bed8cb1f1a0fd47410e63c6307a1db1d1320",
+      "git_blob": "0b4c1b70dc485c197e0454fc5c9db9e077d3a951",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/emu_fwE_lltrue_va.npy",
+      "verified": true
+    },
+    {
+      "path": "gates/emu_fwM.json",
+      "bytes": 661,
+      "sha256": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+      "git_blob": "ad782b994fa627afc4f154a7495a81ecdffcdfa2",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/emu_fwM.json",
+      "verified": true
+    },
+    {
+      "path": "gates/emu_fwM_lltrue_va.npy",
+      "bytes": 2176,
+      "sha256": "b52ba841bb3d39f85a2167d738041be0a928695e95e727f53cda46caf807f59f",
+      "git_blob": "f2b4d80f88674c206ace58631f920bc8561ff332",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/emu_fwM_lltrue_va.npy",
+      "verified": true
+    },
+    {
+      "path": "gates/plik_xcheck_cpl.json",
+      "bytes": 471,
+      "sha256": "321d1aa605076623d7003c382461d3b5a329b2fabdbd921033aec155d71be66e",
+      "git_blob": "669f0845606b4a18bfa7573951c057cd0ee675bb",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/gates/plik_xcheck_cpl.json",
+      "verified": true
+    },
+    {
+      "path": "logs/chain.log",
+      "bytes": 35149,
+      "sha256": "db74f68a9e15591ae2746854b5ad04ce59988509e8795bd4824babe6da405309",
+      "git_blob": "3d4b4173f008fe8182090df103b4ed86933afc33",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/chain.log",
+      "verified": true
+    },
+    {
+      "path": "logs/d3-s3-sync.log",
+      "bytes": 9599,
+      "sha256": "49fea86958080c7297241ba38a12b9eec72c1900575f43936c6353756b18f42f",
+      "git_blob": "aad717c8ba2f6ac2d97ea1e2348f6f5aa51beaa1",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/d3-s3-sync.log",
+      "verified": true
+    },
+    {
+      "path": "logs/d3-s3-sync.sh",
+      "bytes": 433,
+      "sha256": "f6c2c7a303ffcea8cccf230293272eb81086263e9d61e3cbf78f53deed51cfd4",
+      "git_blob": "6d12a543bda642c6920abe6a9ca08c66ddf2bacd",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/d3-s3-sync.sh",
+      "verified": true
+    },
+    {
+      "path": "logs/emu_cpl.log",
+      "bytes": 84011,
+      "sha256": "90507cb00297056fe6e0fff8c39c46b82e032649fe8c10a5ebfb9d4bbc39515d",
+      "git_blob": "996e366b1ecae09cfe84bc4097d8a6a6dd63e87a",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/emu_cpl.log",
+      "verified": true
+    },
+    {
+      "path": "logs/emu_fwE.log",
+      "bytes": 41490,
+      "sha256": "264129fcef053b53ad5c8cb440b77df61d845e3a10594a92464710a93b1becc5",
+      "git_blob": "fafc733b587bb788b1c34e8b02c799864e8bdf72",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/emu_fwE.log",
+      "verified": true
+    },
+    {
+      "path": "logs/emu_fwM.log",
+      "bytes": 11150,
+      "sha256": "626ec18186bceffd764ea9a39141c87d1cb583f00b66dfb6379e5d4b2c988f8b",
+      "git_blob": "7bc21309f5cbd66a2032882acc2b9d48d8af2004",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/emu_fwM.log",
+      "verified": true
+    },
+    {
+      "path": "logs/gen_cpl.log",
+      "bytes": 80294,
+      "sha256": "7b61f9269e9eb167a0de17d653a59e1448a14f83f321b9dbdd080033d75c0b59",
+      "git_blob": "9ea9f0bfe1df20627ab60c19c9b65eab1e467e2c",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/gen_cpl.log",
+      "verified": true
+    },
+    {
+      "path": "logs/gen_fwE.log",
+      "bytes": 45455,
+      "sha256": "fffc3584d8fcd76e2f216d1302a9fb7c7477c51882e57a3138e50dc851aecc77",
+      "git_blob": "6da47b0c7e5cf0581287fc652e06f1ad2d337ffe",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/gen_fwE.log",
+      "verified": true
+    },
+    {
+      "path": "logs/gen_fwM.log",
+      "bytes": 15266,
+      "sha256": "27046ab1dccebe119310d6fbfd4ae66b8c5763eb180d41a34e60ebf07d248725",
+      "git_blob": "8c5cc77dc8bee04d9b40db4ad052e3a709f73752",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/gen_fwM.log",
+      "verified": true
+    },
+    {
+      "path": "logs/rerun_main.log",
+      "bytes": 2051,
+      "sha256": "1d379efefca3942058b10a41dbda88e011628ead96959ef68d07420e286b3014",
+      "git_blob": "ea06b37abb7fa64a58f9e5a9cbaf757b9c61b5c9",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/rerun_main.log",
+      "verified": true
+    },
+    {
+      "path": "logs/stageC_cpl.log",
+      "bytes": 9526,
+      "sha256": "fc310eb8691f11a649e6361b7d947a1eb1eb11339421ca59cf2ffaaf48f788b4",
+      "git_blob": "9cdee94de13f6537e019b38eac33f5266f37b45b",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/logs/stageC_cpl.log",
+      "verified": true
+    },
+    {
+      "path": "reviews/rerun-report-2026-12-25.md",
+      "bytes": 14405,
+      "sha256": "c4ba49985a1de8d44f75195aec24506581a061ed028102e800a6900c301180ef",
+      "git_blob": "6c458c04d67b00020304e964337088d7849cac75",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/reviews/rerun-report-2026-12-25.md",
+      "verified": true
+    },
+    {
+      "path": "reviews/rerun-review-MUSE.md",
+      "bytes": 15136,
+      "sha256": "e6ea060b790191a14e3f6b485578a996cbc6ae34c7848c7e164a79ae05d50e1d",
+      "git_blob": "385d3409a2043e9de3ef6c19512b63b5fde0102e",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/reviews/rerun-review-MUSE.md",
+      "verified": true
+    },
+    {
+      "path": "reviews/rerun-review-reconciliation.md",
+      "bytes": 11123,
+      "sha256": "70d42de3a7434d934f675d51b47cc86696226f287d1916f0b18ebabfd2267c4a",
+      "git_blob": "7ac226c96e8e72b03ff6c34d2ba836554ada0c5f",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/reviews/rerun-review-reconciliation.md",
+      "verified": true
+    },
+    {
+      "path": "scouts/scout-investigation-NOTES.md",
+      "bytes": 6132,
+      "sha256": "21a09070f3462e64dcdbf474efded0230116a1af5b73e1344af079d2ae2804ab",
+      "git_blob": "5339ac4a8e714acbee40e7dabe43202cfe9a74c9",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/scouts/scout-investigation-NOTES.md",
+      "verified": true
+    },
+    {
+      "path": "scouts/scout_cpl.json",
+      "bytes": 3941,
+      "sha256": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "git_blob": "9107ddfce8cfccf5b649391e20c19974c25d9ade",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/scouts/scout_cpl.json",
+      "verified": true
+    },
+    {
+      "path": "scouts/scout_fwE.json",
+      "bytes": 5849,
+      "sha256": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "git_blob": "99c4fcb92b4b4f0a0c3805388b91103bc3d4a6a9",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/scouts/scout_fwE.json",
+      "verified": true
+    },
+    {
+      "path": "scouts/scout_fwM.json",
+      "bytes": 5856,
+      "sha256": "48dc4795a04cb7887392876ab838f7df23a9259ced1808abb9589b2c877f9f68",
+      "git_blob": "1edb77aa91025ea9e97ca9af60adf585193ffd1a",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/scouts/scout_fwM.json",
+      "verified": true
+    },
+    {
+      "path": "source/migrate_rerun.py",
+      "bytes": 14075,
+      "sha256": "bb894bc6726642be42d00e5c2d62d9beed997e53b9b251ea211599e9290bbb2e",
+      "git_blob": "b66640e306c80f6cd14b11ba85d09ce0d6e5d86a",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/source/migrate_rerun.py",
+      "verified": true
+    },
+    {
+      "path": "source/scout-published-earlier.py",
+      "bytes": 5918,
+      "sha256": "4fe1d9ce6c6379b611e6b57277ac09475fa9541e36f37bbb7c904216f3a32077",
+      "git_blob": "2372d2fc4750e93f8555197bc2aaa30de5c99582",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/source/scout-published-earlier.py",
+      "verified": true
+    },
+    {
+      "path": "source/scout.py",
+      "bytes": 7768,
+      "sha256": "bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4",
+      "git_blob": "c9a237eddd944d8dcb40f97a2c07b3d678f794ef",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/source/scout.py",
+      "verified": true
+    },
+    {
+      "path": "source/scout.py.pre-eigfloor",
+      "bytes": 6542,
+      "sha256": "29a545214bfc7e277c77ec894f3d3e4047593fc238f5a37964bcf028fe102619",
+      "git_blob": "14df09319deb99e775d7cb09d9aa6f462c7ccdb9",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/source/scout.py.pre-eigfloor",
+      "verified": true
+    },
+    {
+      "path": "source/stageC.py",
+      "bytes": 7028,
+      "sha256": "2ca59b7cdcdbdaff552a564599ff055af0510e02d69db0ab3c2b299e1e535cf4",
+      "git_blob": "71d330ee99aa861a5cad18215d94bb99698cb1b2",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/source/stageC.py",
+      "verified": true
+    },
+    {
+      "path": "source/train_emu.py",
+      "bytes": 14543,
+      "sha256": "d1f2598e9484ce3055df7b20ae848ce8df3a81aab1d16a9529be11903e587922",
+      "git_blob": "abd51da2f188a017e7840d9cac1cf932c55f45fb",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/source/train_emu.py",
+      "verified": true
+    },
+    {
+      "path": "transition/TRANSITION.md",
+      "bytes": 4264,
+      "sha256": "871bfd6570e79bbf6ce5d390b50a29c556bf27499a7db50229453e84f71ecbd7",
+      "git_blob": "1c6ecfe33956a180afe84572365ecc6e2eb1cac3",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/TRANSITION.md",
+      "verified": true
+    },
+    {
+      "path": "transition/emu_cpl-input-manifest.json",
+      "bytes": 1346522,
+      "sha256": "1c8b372b51f081ec4600ae0717e3be693b710385c99bb6bf0776f6afe3e9d47e",
+      "git_blob": "3b7404b5a0237a1869cbf49f0a9fc535c4de3613",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/emu_cpl-input-manifest.json",
+      "verified": true
+    },
+    {
+      "path": "transition/emu_cpl.json.provenance.json",
+      "bytes": 3636,
+      "sha256": "cc25019c8a6630b9233b95bc2a3fb2c154aa4b006a03c91b7dcfccdbf10446c0",
+      "git_blob": "a78814a24918f62712543a72bf49f47195f06987",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/emu_cpl.json.provenance.json",
+      "verified": true
+    },
+    {
+      "path": "transition/emu_fwE-input-manifest.json",
+      "bytes": 4932361,
+      "sha256": "d13b60c3e78196f4cef4e45d19bfee3bdd43b29914960ec61a16a90d168041b0",
+      "git_blob": "ad7f13b96bab4298f326c5a5b030c92fc4d8d202",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/emu_fwE-input-manifest.json",
+      "verified": true
+    },
+    {
+      "path": "transition/emu_fwE.json.provenance.json",
+      "bytes": 3636,
+      "sha256": "87d0ef61c32362ce158a87558f1e08dc043416c895132f3cc848a2457fc4d0ca",
+      "git_blob": "972fbbb882d94d8ba1b3c5a2e790b300eff1a5b1",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/emu_fwE.json.provenance.json",
+      "verified": true
+    },
+    {
+      "path": "transition/emu_fwM-input-manifest.json",
+      "bytes": 4932524,
+      "sha256": "2bd5b18b7c8eabe5650a287a730a67927c90b75c4ad891f1e2660bbd159d9b72",
+      "git_blob": "5d31e7a18f7397029de3584b8878cbf5986c72d6",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/emu_fwM-input-manifest.json",
+      "verified": true
+    },
+    {
+      "path": "transition/emu_fwM.json.provenance.json",
+      "bytes": 3635,
+      "sha256": "b34e1b7dc021300d35cd52db68e9d62e5c128a03c9f1dc34b9aed60523b2fd91",
+      "git_blob": "2241dd1e872cf8d28d437811d0a3271e3278f4b5",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/emu_fwM.json.provenance.json",
+      "verified": true
+    },
+    {
+      "path": "transition/registry-after.json",
+      "bytes": 14800,
+      "sha256": "5f96417eb9abf0248edc279110743c17bde13f6f2d1dae892697d279c1c8aa6a",
+      "git_blob": "e0445297e85c42d162b38d37556c2b89f8eb00b3",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/registry-after.json",
+      "verified": true
+    },
+    {
+      "path": "transition/registry-before.json",
+      "bytes": 9892,
+      "sha256": "b2bd7480b7cc511ff4a46ef7731dba91f9424c778e3a62d3c52ec4781ac44a57",
+      "git_blob": "9ebfa1a2b9edc9c7279ce295c946d3d4cf06d8ee",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/registry-before.json",
+      "verified": true
+    },
+    {
+      "path": "transition/registry-diff.txt",
+      "bytes": 9173,
+      "sha256": "074ea6252b709c686b24bb754f541159a72be89ba480e45ec8942b659293ecac",
+      "git_blob": "d972b24c3363768025f0f21109b1b288468e8a0d",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/registry-diff.txt",
+      "verified": true
+    },
+    {
+      "path": "transition/run-record-diff.txt",
+      "bytes": 5324,
+      "sha256": "a5fb9fbd021d46803eaf12776f517293bff519b3d4b5fd8d7434551409d2bbcc",
+      "git_blob": "80adad3e4ec36eb978a1fbe28f0659d4b7333a0e",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/review-pack-2026-12-25/transition/run-record-diff.txt",
+      "verified": true
+    }
+  ],
+  "manifest_detail": [
+    {
+      "path": "./INDEX.md",
+      "expected": "25499fd0e75e2e41f359246a68a3a16ce596d5bd5d96d4b2e69df4263c40b5a0",
+      "observed": "25499fd0e75e2e41f359246a68a3a16ce596d5bd5d96d4b2e69df4263c40b5a0",
+      "matches": true
+    },
+    {
+      "path": "./checkpoints/bucket-status-record.json",
+      "expected": "0c1f0bd4ed9daca6f7be7ce624ae19267d2a41ee215d954c8cf40472815fe414",
+      "observed": "0c1f0bd4ed9daca6f7be7ce624ae19267d2a41ee215d954c8cf40472815fe414",
+      "matches": true
+    },
+    {
+      "path": "./checkpoints/completed-stageC-inventory.txt",
+      "expected": "20e5328b175be98b7a968c179535e86026645884d01e57970d660d2b74111330",
+      "observed": "20e5328b175be98b7a968c179535e86026645884d01e57970d660d2b74111330",
+      "matches": true
+    },
+    {
+      "path": "./first-run/chain.log.first-run",
+      "expected": "1b4a94dfab5634688f1770c85749588dc9aa8fe2760c18843482c4eda5f954c2",
+      "observed": "1b4a94dfab5634688f1770c85749588dc9aa8fe2760c18843482c4eda5f954c2",
+      "matches": true
+    },
+    {
+      "path": "./first-run/chain_main.log.first-run",
+      "expected": "ab6cec94debfe1f3e4f3d24f84b91a4ff2b1a9846a297ce75566ff9d84e7cf1c",
+      "observed": "ab6cec94debfe1f3e4f3d24f84b91a4ff2b1a9846a297ce75566ff9d84e7cf1c",
+      "matches": true
+    },
+    {
+      "path": "./first-run/emu_cpl.log",
+      "expected": "aa4377e4cac833252a95a015d31e665381d45ea42c5659e29308de0b68cc8ab0",
+      "observed": "aa4377e4cac833252a95a015d31e665381d45ea42c5659e29308de0b68cc8ab0",
+      "matches": true
+    },
+    {
+      "path": "./first-run/emu_fwE.log",
+      "expected": "a292b80cfbd39f3eb96f8a79d5aef2340d31a57fb36785f20b666d79728fe437",
+      "observed": "a292b80cfbd39f3eb96f8a79d5aef2340d31a57fb36785f20b666d79728fe437",
+      "matches": true
+    },
+    {
+      "path": "./first-run/emu_fwM.log",
+      "expected": "e07f5b391c802f33576aedf59fd9960eb13b24e219703568d405b4b4b5f3e9d5",
+      "observed": "e07f5b391c802f33576aedf59fd9960eb13b24e219703568d405b4b4b5f3e9d5",
+      "matches": true
+    },
+    {
+      "path": "./first-run/gen_cpl.log",
+      "expected": "d95d897a8c07d53d80c0b4149fda7a218e35ea835940243d7f1fd24f6b0f2cad",
+      "observed": "d95d897a8c07d53d80c0b4149fda7a218e35ea835940243d7f1fd24f6b0f2cad",
+      "matches": true
+    },
+    {
+      "path": "./first-run/gen_fwE.log",
+      "expected": "69834c948ac3e45eb891d01fa70314067b25efc224429bfc0152ba1cb69ac105",
+      "observed": "69834c948ac3e45eb891d01fa70314067b25efc224429bfc0152ba1cb69ac105",
+      "matches": true
+    },
+    {
+      "path": "./first-run/gen_fwM.log",
+      "expected": "4f3c4cd0d3771a76bd40a1e3fb6a78f937a1a630c400658f739a0cf633ae0043",
+      "observed": "4f3c4cd0d3771a76bd40a1e3fb6a78f937a1a630c400658f739a0cf633ae0043",
+      "matches": true
+    },
+    {
+      "path": "./first-run/scout_cpl.json",
+      "expected": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "observed": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "matches": true
+    },
+    {
+      "path": "./first-run/scout_cpl.log",
+      "expected": "33069efaf52d5fdcd9245bd1436b9bf14e17269e84b18fab59ed78bac60e7be7",
+      "observed": "33069efaf52d5fdcd9245bd1436b9bf14e17269e84b18fab59ed78bac60e7be7",
+      "matches": true
+    },
+    {
+      "path": "./first-run/scout_fwE.json",
+      "expected": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "observed": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "matches": true
+    },
+    {
+      "path": "./first-run/scout_fwE.log",
+      "expected": "9049c236ba90568caf820c64b701bc3dac5582b16dcdb9de4dad3cb55ec42d34",
+      "observed": "9049c236ba90568caf820c64b701bc3dac5582b16dcdb9de4dad3cb55ec42d34",
+      "matches": true
+    },
+    {
+      "path": "./first-run/scout_fwM.json",
+      "expected": "df82eefd21971d8b5bfab05fd64a695c2d411ae9d54acd16274b2736c08daac5",
+      "observed": "df82eefd21971d8b5bfab05fd64a695c2d411ae9d54acd16274b2736c08daac5",
+      "matches": true
+    },
+    {
+      "path": "./first-run/scout_fwM.log",
+      "expected": "6d387ecff76706638df7ad60a94ed1c7e3e1c266058b8a54e98b4abd5f585a95",
+      "observed": "6d387ecff76706638df7ad60a94ed1c7e3e1c266058b8a54e98b4abd5f585a95",
+      "matches": true
+    },
+    {
+      "path": "./gates/emu_cpl.json",
+      "expected": "f9f53f84b0834635f86883286aafaa107f20a9216417d8c940e4b346b95affac",
+      "observed": "f9f53f84b0834635f86883286aafaa107f20a9216417d8c940e4b346b95affac",
+      "matches": true
+    },
+    {
+      "path": "./gates/emu_cpl_lltrue_va.npy",
+      "expected": "e7e3b71b5e7af540e00911c8d5bf6dcd9ce0a61bb6cd7b558d47f337e459aa82",
+      "observed": "e7e3b71b5e7af540e00911c8d5bf6dcd9ce0a61bb6cd7b558d47f337e459aa82",
+      "matches": true
+    },
+    {
+      "path": "./gates/emu_fwE.json",
+      "expected": "c608ecf0e17bd61774b9a8c72df8b6304903be2f3a5b8a04bea9c15d98a3428c",
+      "observed": "c608ecf0e17bd61774b9a8c72df8b6304903be2f3a5b8a04bea9c15d98a3428c",
+      "matches": true
+    },
+    {
+      "path": "./gates/emu_fwE_lltrue_va.npy",
+      "expected": "b574042cc27719abddeb8d68cb89bed8cb1f1a0fd47410e63c6307a1db1d1320",
+      "observed": "b574042cc27719abddeb8d68cb89bed8cb1f1a0fd47410e63c6307a1db1d1320",
+      "matches": true
+    },
+    {
+      "path": "./gates/emu_fwM.json",
+      "expected": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+      "observed": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+      "matches": true
+    },
+    {
+      "path": "./gates/emu_fwM_lltrue_va.npy",
+      "expected": "b52ba841bb3d39f85a2167d738041be0a928695e95e727f53cda46caf807f59f",
+      "observed": "b52ba841bb3d39f85a2167d738041be0a928695e95e727f53cda46caf807f59f",
+      "matches": true
+    },
+    {
+      "path": "./gates/plik_xcheck_cpl.json",
+      "expected": "321d1aa605076623d7003c382461d3b5a329b2fabdbd921033aec155d71be66e",
+      "observed": "321d1aa605076623d7003c382461d3b5a329b2fabdbd921033aec155d71be66e",
+      "matches": true
+    },
+    {
+      "path": "./logs/chain.log",
+      "expected": "db74f68a9e15591ae2746854b5ad04ce59988509e8795bd4824babe6da405309",
+      "observed": "db74f68a9e15591ae2746854b5ad04ce59988509e8795bd4824babe6da405309",
+      "matches": true
+    },
+    {
+      "path": "./logs/d3-s3-sync.log",
+      "expected": "49fea86958080c7297241ba38a12b9eec72c1900575f43936c6353756b18f42f",
+      "observed": "49fea86958080c7297241ba38a12b9eec72c1900575f43936c6353756b18f42f",
+      "matches": true
+    },
+    {
+      "path": "./logs/d3-s3-sync.sh",
+      "expected": "f6c2c7a303ffcea8cccf230293272eb81086263e9d61e3cbf78f53deed51cfd4",
+      "observed": "f6c2c7a303ffcea8cccf230293272eb81086263e9d61e3cbf78f53deed51cfd4",
+      "matches": true
+    },
+    {
+      "path": "./logs/emu_cpl.log",
+      "expected": "90507cb00297056fe6e0fff8c39c46b82e032649fe8c10a5ebfb9d4bbc39515d",
+      "observed": "90507cb00297056fe6e0fff8c39c46b82e032649fe8c10a5ebfb9d4bbc39515d",
+      "matches": true
+    },
+    {
+      "path": "./logs/emu_fwE.log",
+      "expected": "264129fcef053b53ad5c8cb440b77df61d845e3a10594a92464710a93b1becc5",
+      "observed": "264129fcef053b53ad5c8cb440b77df61d845e3a10594a92464710a93b1becc5",
+      "matches": true
+    },
+    {
+      "path": "./logs/emu_fwM.log",
+      "expected": "626ec18186bceffd764ea9a39141c87d1cb583f00b66dfb6379e5d4b2c988f8b",
+      "observed": "626ec18186bceffd764ea9a39141c87d1cb583f00b66dfb6379e5d4b2c988f8b",
+      "matches": true
+    },
+    {
+      "path": "./logs/gen_cpl.log",
+      "expected": "7b61f9269e9eb167a0de17d653a59e1448a14f83f321b9dbdd080033d75c0b59",
+      "observed": "7b61f9269e9eb167a0de17d653a59e1448a14f83f321b9dbdd080033d75c0b59",
+      "matches": true
+    },
+    {
+      "path": "./logs/gen_fwE.log",
+      "expected": "fffc3584d8fcd76e2f216d1302a9fb7c7477c51882e57a3138e50dc851aecc77",
+      "observed": "fffc3584d8fcd76e2f216d1302a9fb7c7477c51882e57a3138e50dc851aecc77",
+      "matches": true
+    },
+    {
+      "path": "./logs/gen_fwM.log",
+      "expected": "27046ab1dccebe119310d6fbfd4ae66b8c5763eb180d41a34e60ebf07d248725",
+      "observed": "27046ab1dccebe119310d6fbfd4ae66b8c5763eb180d41a34e60ebf07d248725",
+      "matches": true
+    },
+    {
+      "path": "./logs/rerun_main.log",
+      "expected": "1d379efefca3942058b10a41dbda88e011628ead96959ef68d07420e286b3014",
+      "observed": "1d379efefca3942058b10a41dbda88e011628ead96959ef68d07420e286b3014",
+      "matches": true
+    },
+    {
+      "path": "./logs/stageC_cpl.log",
+      "expected": "fc310eb8691f11a649e6361b7d947a1eb1eb11339421ca59cf2ffaaf48f788b4",
+      "observed": "fc310eb8691f11a649e6361b7d947a1eb1eb11339421ca59cf2ffaaf48f788b4",
+      "matches": true
+    },
+    {
+      "path": "./reviews/rerun-report-2026-12-25.md",
+      "expected": "c4ba49985a1de8d44f75195aec24506581a061ed028102e800a6900c301180ef",
+      "observed": "c4ba49985a1de8d44f75195aec24506581a061ed028102e800a6900c301180ef",
+      "matches": true
+    },
+    {
+      "path": "./reviews/rerun-review-MUSE.md",
+      "expected": "e6ea060b790191a14e3f6b485578a996cbc6ae34c7848c7e164a79ae05d50e1d",
+      "observed": "e6ea060b790191a14e3f6b485578a996cbc6ae34c7848c7e164a79ae05d50e1d",
+      "matches": true
+    },
+    {
+      "path": "./reviews/rerun-review-reconciliation.md",
+      "expected": "70d42de3a7434d934f675d51b47cc86696226f287d1916f0b18ebabfd2267c4a",
+      "observed": "70d42de3a7434d934f675d51b47cc86696226f287d1916f0b18ebabfd2267c4a",
+      "matches": true
+    },
+    {
+      "path": "./scouts/scout-investigation-NOTES.md",
+      "expected": "21a09070f3462e64dcdbf474efded0230116a1af5b73e1344af079d2ae2804ab",
+      "observed": "21a09070f3462e64dcdbf474efded0230116a1af5b73e1344af079d2ae2804ab",
+      "matches": true
+    },
+    {
+      "path": "./scouts/scout_cpl.json",
+      "expected": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "observed": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "matches": true
+    },
+    {
+      "path": "./scouts/scout_fwE.json",
+      "expected": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "observed": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "matches": true
+    },
+    {
+      "path": "./scouts/scout_fwM.json",
+      "expected": "48dc4795a04cb7887392876ab838f7df23a9259ced1808abb9589b2c877f9f68",
+      "observed": "48dc4795a04cb7887392876ab838f7df23a9259ced1808abb9589b2c877f9f68",
+      "matches": true
+    },
+    {
+      "path": "./source/migrate_rerun.py",
+      "expected": "bb894bc6726642be42d00e5c2d62d9beed997e53b9b251ea211599e9290bbb2e",
+      "observed": "bb894bc6726642be42d00e5c2d62d9beed997e53b9b251ea211599e9290bbb2e",
+      "matches": true
+    },
+    {
+      "path": "./source/scout-published-earlier.py",
+      "expected": "4fe1d9ce6c6379b611e6b57277ac09475fa9541e36f37bbb7c904216f3a32077",
+      "observed": "4fe1d9ce6c6379b611e6b57277ac09475fa9541e36f37bbb7c904216f3a32077",
+      "matches": true
+    },
+    {
+      "path": "./source/scout.py",
+      "expected": "bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4",
+      "observed": "bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4",
+      "matches": true
+    },
+    {
+      "path": "./source/scout.py.pre-eigfloor",
+      "expected": "29a545214bfc7e277c77ec894f3d3e4047593fc238f5a37964bcf028fe102619",
+      "observed": "29a545214bfc7e277c77ec894f3d3e4047593fc238f5a37964bcf028fe102619",
+      "matches": true
+    },
+    {
+      "path": "./source/stageC.py",
+      "expected": "2ca59b7cdcdbdaff552a564599ff055af0510e02d69db0ab3c2b299e1e535cf4",
+      "observed": "2ca59b7cdcdbdaff552a564599ff055af0510e02d69db0ab3c2b299e1e535cf4",
+      "matches": true
+    },
+    {
+      "path": "./source/train_emu.py",
+      "expected": "d1f2598e9484ce3055df7b20ae848ce8df3a81aab1d16a9529be11903e587922",
+      "observed": "d1f2598e9484ce3055df7b20ae848ce8df3a81aab1d16a9529be11903e587922",
+      "matches": true
+    },
+    {
+      "path": "./transition/TRANSITION.md",
+      "expected": "871bfd6570e79bbf6ce5d390b50a29c556bf27499a7db50229453e84f71ecbd7",
+      "observed": "871bfd6570e79bbf6ce5d390b50a29c556bf27499a7db50229453e84f71ecbd7",
+      "matches": true
+    },
+    {
+      "path": "./transition/emu_cpl-input-manifest.json",
+      "expected": "1c8b372b51f081ec4600ae0717e3be693b710385c99bb6bf0776f6afe3e9d47e",
+      "observed": "1c8b372b51f081ec4600ae0717e3be693b710385c99bb6bf0776f6afe3e9d47e",
+      "matches": true
+    },
+    {
+      "path": "./transition/emu_cpl.json.provenance.json",
+      "expected": "cc25019c8a6630b9233b95bc2a3fb2c154aa4b006a03c91b7dcfccdbf10446c0",
+      "observed": "cc25019c8a6630b9233b95bc2a3fb2c154aa4b006a03c91b7dcfccdbf10446c0",
+      "matches": true
+    },
+    {
+      "path": "./transition/emu_fwE-input-manifest.json",
+      "expected": "d13b60c3e78196f4cef4e45d19bfee3bdd43b29914960ec61a16a90d168041b0",
+      "observed": "d13b60c3e78196f4cef4e45d19bfee3bdd43b29914960ec61a16a90d168041b0",
+      "matches": true
+    },
+    {
+      "path": "./transition/emu_fwE.json.provenance.json",
+      "expected": "87d0ef61c32362ce158a87558f1e08dc043416c895132f3cc848a2457fc4d0ca",
+      "observed": "87d0ef61c32362ce158a87558f1e08dc043416c895132f3cc848a2457fc4d0ca",
+      "matches": true
+    },
+    {
+      "path": "./transition/emu_fwM-input-manifest.json",
+      "expected": "2bd5b18b7c8eabe5650a287a730a67927c90b75c4ad891f1e2660bbd159d9b72",
+      "observed": "2bd5b18b7c8eabe5650a287a730a67927c90b75c4ad891f1e2660bbd159d9b72",
+      "matches": true
+    },
+    {
+      "path": "./transition/emu_fwM.json.provenance.json",
+      "expected": "b34e1b7dc021300d35cd52db68e9d62e5c128a03c9f1dc34b9aed60523b2fd91",
+      "observed": "b34e1b7dc021300d35cd52db68e9d62e5c128a03c9f1dc34b9aed60523b2fd91",
+      "matches": true
+    },
+    {
+      "path": "./transition/registry-after.json",
+      "expected": "5f96417eb9abf0248edc279110743c17bde13f6f2d1dae892697d279c1c8aa6a",
+      "observed": "5f96417eb9abf0248edc279110743c17bde13f6f2d1dae892697d279c1c8aa6a",
+      "matches": true
+    },
+    {
+      "path": "./transition/registry-before.json",
+      "expected": "b2bd7480b7cc511ff4a46ef7731dba91f9424c778e3a62d3c52ec4781ac44a57",
+      "observed": "b2bd7480b7cc511ff4a46ef7731dba91f9424c778e3a62d3c52ec4781ac44a57",
+      "matches": true
+    },
+    {
+      "path": "./transition/registry-diff.txt",
+      "expected": "074ea6252b709c686b24bb754f541159a72be89ba480e45ec8942b659293ecac",
+      "observed": "074ea6252b709c686b24bb754f541159a72be89ba480e45ec8942b659293ecac",
+      "matches": true
+    },
+    {
+      "path": "./transition/run-record-diff.txt",
+      "expected": "a5fb9fbd021d46803eaf12776f517293bff519b3d4b5fd8d7434551409d2bbcc",
+      "observed": "a5fb9fbd021d46803eaf12776f517293bff519b3d4b5fd8d7434551409d2bbcc",
+      "matches": true
+    }
+  ]
+}

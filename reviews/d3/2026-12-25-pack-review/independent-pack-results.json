@@ -1,0 +1,726 @@
+{
+  "scope": "Record integrity, independent arithmetic, logs and supplied arrays only; predicted likelihoods unavailable.",
+  "utc": "2026-12-25T22:57:10.397366+00:00",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  },
+  "source_commit": "598ba788bb72b911e32d40fc9690b2380d6cf24f",
+  "models": [
+    {
+      "model": "cpl",
+      "gate_file_sha256": "f9f53f84b0834635f86883286aafaa107f20a9216417d8c940e4b346b95affac",
+      "sidecar_sha256": "cc25019c8a6630b9233b95bc2a3fb2c154aa4b006a03c91b7dcfccdbf10446c0",
+      "gate_record": {
+        "model": "cpl",
+        "n_train": 8000,
+        "n_valid": 256,
+        "n_pca": 10,
+        "candidates": [
+          {
+            "name": "mlp",
+            "rms": 0.14313843961911812,
+            "mean": 0.014382073242648508,
+            "maxabs": 1.005279135399178,
+            "train_s": 86.24556922912598
+          },
+          {
+            "name": "rbf_local",
+            "rms": 0.05837053130958798,
+            "mean": 0.009533575259531135,
+            "maxabs": 0.4955073946165385,
+            "train_s": 1.0619263648986816
+          },
+          {
+            "name": "nystroem",
+            "rms": 0.055618152506639616,
+            "mean": 0.01041104769350154,
+            "maxabs": 0.46343639377187174,
+            "train_s": 2.168818712234497
+          }
+        ],
+        "best": "nystroem",
+        "gate": {
+          "rms_target": 0.1,
+          "max_target": 0.5,
+          "passed": true
+        }
+      },
+      "candidates": [
+        {
+          "name": "mlp",
+          "rms": 0.14313843961911812,
+          "mean": 0.014382073242648508,
+          "maxabs": 1.005279135399178,
+          "train_s": 86.24556922912598,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 1.4313843961911812,
+          "maxabs_limit_ratio": 2.010558270798356,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        },
+        {
+          "name": "rbf_local",
+          "rms": 0.05837053130958798,
+          "mean": 0.009533575259531135,
+          "maxabs": 0.4955073946165385,
+          "train_s": 1.0619263648986816,
+          "independent_gate_from_stored_metrics": true,
+          "rms_limit_ratio": 0.5837053130958797,
+          "maxabs_limit_ratio": 0.991014789233077,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        },
+        {
+          "name": "nystroem",
+          "rms": 0.055618152506639616,
+          "mean": 0.01041104769350154,
+          "maxabs": 0.46343639377187174,
+          "train_s": 2.168818712234497,
+          "independent_gate_from_stored_metrics": true,
+          "rms_limit_ratio": 0.5561815250663962,
+          "maxabs_limit_ratio": 0.9268727875437435,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        }
+      ],
+      "best_from_stored_rms": "nystroem",
+      "stored_best_matches": true,
+      "gate_recomputed": true,
+      "stored_gate_matches": true,
+      "input_manifest": {
+        "entries": 8258,
+        "point_entries": 8256,
+        "other_entries": [
+          {
+            "path": "d3/training/focused_cpl/manifest.json",
+            "bytes": 539058,
+            "sha256": "dc9e110a6e9a34da419ff6e5cff56a9ffce6b71d0e15e99eb0477a4e7140a1a2"
+          },
+          {
+            "path": "d3/training/focused_cpl/sample.npy",
+            "bytes": 1936512,
+            "sha256": "51111339601e9451f851941d13a897c4d92342c605aeb35f2b4818047fee7884"
+          }
+        ],
+        "duplicate_paths": [],
+        "train_count": 8000,
+        "valid_count": 256,
+        "train_first": 0,
+        "train_last": 7999,
+        "missing_within_train_range": [],
+        "validation_indices_exact_30000_to_30255": true,
+        "counts_match_gate": true,
+        "canonical_sha256": "02f1f10b95fe454b5d61afe089388bb3e0cc1d56ae8282ec4d0abcb2f40cbb1c",
+        "sidecar_expected_canonical_sha256": "02f1f10b95fe454b5d61afe089388bb3e0cc1d56ae8282ec4d0abcb2f40cbb1c",
+        "canonical_hash_matches": true,
+        "pool_bytes_verified": false
+      },
+      "true_array": {
+        "bytes": 2176,
+        "sha256": "e7e3b71b5e7af540e00911c8d5bf6dcd9ce0a61bb6cd7b558d47f337e459aa82",
+        "shape": [
+          256
+        ],
+        "dtype": "float64",
+        "finite_count": 256,
+        "min": -509.18188325945675,
+        "mean": -503.3199577081847,
+        "max": -500.76594086343914,
+        "std_ddof0": 1.6271386465439008,
+        "scope": "Supplied true logL array inspected; likelihood values not regenerated"
+      },
+      "sidecar_checks": {
+        "original_sha256_matches": true,
+        "original_bytes_matches": true,
+        "gate_outcome_matches": true,
+        "unresolved_fields": [
+          "run_id",
+          "environment_manifest_sha256",
+          "source_identity"
+        ],
+        "chain_timestamp_checks": {
+          "started_at_utc": {
+            "sidecar_value": "2026-12-23T04:40:29Z",
+            "matching_clock_time_chain_lines": [
+              "[chain 04:40:29] cpl emulator train at 8000"
+            ],
+            "clock_time_matched": true,
+            "full_date_not_present_in_chain_log": true,
+            "scope": "Clock time and model/event independently matched; calendar date and host mtime not independently observed."
+          },
+          "completed_at_utc": {
+            "sidecar_value": "2026-12-23T04:42:14Z",
+            "matching_clock_time_chain_lines": [
+              "[chain 04:42:14] cpl GATE PASS at 8000"
+            ],
+            "clock_time_matched": true,
+            "full_date_not_present_in_chain_log": true,
+            "scope": "Clock time and model/event independently matched; calendar date and host mtime not independently observed."
+          }
+        }
+      },
+      "generator_accounting": {
+        "first_run_exact_prefix": true,
+        "first_run_prefix_bytes": 77140,
+        "rerun_requested_tranches": [
+          4256,
+          4000
+        ],
+        "requested_total": 8256,
+        "failure_point_indices": [],
+        "recorded_failures": 0,
+        "successful_points_if_logged_requests_completed": 8256,
+        "matches_manifest_point_count": true
+      }
+    },
+    {
+      "model": "fwE",
+      "gate_file_sha256": "c608ecf0e17bd61774b9a8c72df8b6304903be2f3a5b8a04bea9c15d98a3428c",
+      "sidecar_sha256": "87d0ef61c32362ce158a87558f1e08dc043416c895132f3cc848a2457fc4d0ca",
+      "gate_record": {
+        "model": "fwE",
+        "n_train": 29999,
+        "n_valid": 256,
+        "n_pca": 15,
+        "candidates": [
+          {
+            "name": "mlp",
+            "rms": 0.40997516921302396,
+            "mean": -0.08043155223621135,
+            "maxabs": 4.693620549543539,
+            "train_s": 478.06358647346497
+          },
+          {
+            "name": "rbf_local",
+            "rms": 0.09900949114634423,
+            "mean": 0.005741527059337503,
+            "maxabs": 0.9153115182474494,
+            "train_s": 1.048813819885254
+          },
+          {
+            "name": "nystroem",
+            "rms": 0.08490256806741117,
+            "mean": -0.006187918090300837,
+            "maxabs": 0.9892474620108942,
+            "train_s": 3.1966190338134766
+          }
+        ],
+        "best": "nystroem",
+        "gate": {
+          "rms_target": 0.1,
+          "max_target": 0.5,
+          "passed": false
+        }
+      },
+      "candidates": [
+        {
+          "name": "mlp",
+          "rms": 0.40997516921302396,
+          "mean": -0.08043155223621135,
+          "maxabs": 4.693620549543539,
+          "train_s": 478.06358647346497,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 4.09975169213024,
+          "maxabs_limit_ratio": 9.387241099087078,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        },
+        {
+          "name": "rbf_local",
+          "rms": 0.09900949114634423,
+          "mean": 0.005741527059337503,
+          "maxabs": 0.9153115182474494,
+          "train_s": 1.048813819885254,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 0.9900949114634423,
+          "maxabs_limit_ratio": 1.8306230364948988,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        },
+        {
+          "name": "nystroem",
+          "rms": 0.08490256806741117,
+          "mean": -0.006187918090300837,
+          "maxabs": 0.9892474620108942,
+          "train_s": 3.1966190338134766,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 0.8490256806741117,
+          "maxabs_limit_ratio": 1.9784949240217884,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        }
+      ],
+      "best_from_stored_rms": "nystroem",
+      "stored_best_matches": true,
+      "gate_recomputed": false,
+      "stored_gate_matches": true,
+      "input_manifest": {
+        "entries": 30257,
+        "point_entries": 30255,
+        "other_entries": [
+          {
+            "path": "d3/training/focused_fwE/manifest.json",
+            "bytes": 1970632,
+            "sha256": "c2b90728d56772f7f30e2199e435c798b5ff67bb36200ee759b57d1945b01310"
+          },
+          {
+            "path": "d3/training/focused_fwE/sample.npy",
+            "bytes": 2420608,
+            "sha256": "e2fe79b3ee8a3d23ed14c0dbcc8ca6b377b8c7dc02159135e61fc8848735c7af"
+          }
+        ],
+        "duplicate_paths": [],
+        "train_count": 29999,
+        "valid_count": 256,
+        "train_first": 0,
+        "train_last": 29999,
+        "missing_within_train_range": [
+          28457
+        ],
+        "validation_indices_exact_30000_to_30255": true,
+        "counts_match_gate": true,
+        "canonical_sha256": "4a28ae511b324d6560f032ffcb78372af744aceb61b6b1c79fca6313968a10e5",
+        "sidecar_expected_canonical_sha256": "4a28ae511b324d6560f032ffcb78372af744aceb61b6b1c79fca6313968a10e5",
+        "canonical_hash_matches": true,
+        "pool_bytes_verified": false
+      },
+      "true_array": {
+        "bytes": 2176,
+        "sha256": "b574042cc27719abddeb8d68cb89bed8cb1f1a0fd47410e63c6307a1db1d1320",
+        "shape": [
+          256
+        ],
+        "dtype": "float64",
+        "finite_count": 256,
+        "min": -594.1672099552613,
+        "mean": -506.7408513007337,
+        "max": -501.27019724408876,
+        "std_ddof0": 7.443005604015214,
+        "scope": "Supplied true logL array inspected; likelihood values not regenerated"
+      },
+      "sidecar_checks": {
+        "original_sha256_matches": true,
+        "original_bytes_matches": true,
+        "gate_outcome_matches": true,
+        "unresolved_fields": [
+          "run_id",
+          "environment_manifest_sha256",
+          "source_identity"
+        ],
+        "chain_timestamp_checks": {
+          "started_at_utc": {
+            "sidecar_value": "2026-12-24T04:51:00Z",
+            "matching_clock_time_chain_lines": [
+              "[chain 04:51:00] fwE emulator train at 30000"
+            ],
+            "clock_time_matched": true,
+            "full_date_not_present_in_chain_log": true,
+            "scope": "Clock time and model/event independently matched; calendar date and host mtime not independently observed."
+          },
+          "completed_at_utc": {
+            "sidecar_value": "2026-12-24T04:59:45Z",
+            "matching_clock_time_chain_lines": [
+              "[chain 04:59:45] fwE gate not passed at 30000"
+            ],
+            "clock_time_matched": true,
+            "full_date_not_present_in_chain_log": true,
+            "scope": "Clock time and model/event independently matched; calendar date and host mtime not independently observed."
+          }
+        }
+      },
+      "generator_accounting": {
+        "first_run_exact_prefix": true,
+        "first_run_prefix_bytes": 34160,
+        "rerun_requested_tranches": [
+          4256,
+          4000,
+          6000,
+          8000,
+          8000
+        ],
+        "requested_total": 30256,
+        "failure_point_indices": [
+          28457
+        ],
+        "recorded_failures": 1,
+        "successful_points_if_logged_requests_completed": 30255,
+        "matches_manifest_point_count": true
+      }
+    },
+    {
+      "model": "fwM",
+      "gate_file_sha256": "812d637e4aa23fea210561780aada366759535be97e02bc0b4eee962277ab839",
+      "sidecar_sha256": "b34e1b7dc021300d35cd52db68e9d62e5c128a03c9f1dc34b9aed60523b2fd91",
+      "gate_record": {
+        "model": "fwM",
+        "n_train": 30000,
+        "n_valid": 256,
+        "n_pca": 20,
+        "candidates": [
+          {
+            "name": "mlp",
+            "rms": 2.7659115922525728,
+            "mean": -0.5771873724768417,
+            "maxabs": 32.799860344553394,
+            "train_s": 50.70735836029053
+          },
+          {
+            "name": "rbf_local",
+            "rms": 0.39024123337485667,
+            "mean": 0.017722210529055538,
+            "maxabs": 2.9683793858378067,
+            "train_s": 1.0535216331481934
+          },
+          {
+            "name": "nystroem",
+            "rms": 0.32048381992386976,
+            "mean": 0.01739620225653815,
+            "maxabs": 4.067218198205865,
+            "train_s": 3.182644844055176
+          }
+        ],
+        "best": "nystroem",
+        "gate": {
+          "rms_target": 0.1,
+          "max_target": 0.5,
+          "passed": false
+        }
+      },
+      "candidates": [
+        {
+          "name": "mlp",
+          "rms": 2.7659115922525728,
+          "mean": -0.5771873724768417,
+          "maxabs": 32.799860344553394,
+          "train_s": 50.70735836029053,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 27.659115922525725,
+          "maxabs_limit_ratio": 65.59972068910679,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        },
+        {
+          "name": "rbf_local",
+          "rms": 0.39024123337485667,
+          "mean": 0.017722210529055538,
+          "maxabs": 2.9683793858378067,
+          "train_s": 1.0535216331481934,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 3.9024123337485666,
+          "maxabs_limit_ratio": 5.936758771675613,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        },
+        {
+          "name": "nystroem",
+          "rms": 0.32048381992386976,
+          "mean": 0.01739620225653815,
+          "maxabs": 4.067218198205865,
+          "train_s": 3.182644844055176,
+          "independent_gate_from_stored_metrics": false,
+          "rms_limit_ratio": 3.2048381992386976,
+          "maxabs_limit_ratio": 8.13443639641173,
+          "scope": "Threshold arithmetic from stored metrics; residual metrics not independently regenerated"
+        }
+      ],
+      "best_from_stored_rms": "nystroem",
+      "stored_best_matches": true,
+      "gate_recomputed": false,
+      "stored_gate_matches": true,
+      "input_manifest": {
+        "entries": 30258,
+        "point_entries": 30256,
+        "other_entries": [
+          {
+            "path": "d3/training/focused_fwM/manifest.json",
+            "bytes": 1970715,
+            "sha256": "4ccdba9c6bc9fde129028ac3813866efbfa5f0b502f94b1126f316ce36cefb30"
+          },
+          {
+            "path": "d3/training/focused_fwM/sample.npy",
+            "bytes": 2420608,
+            "sha256": "c2afe2515ab6d4a76a7839c67b45e3f96ec795f83c3fe8c051045717515c1ca4"
+          }
+        ],
+        "duplicate_paths": [],
+        "train_count": 30000,
+        "valid_count": 256,
+        "train_first": 0,
+        "train_last": 29999,
+        "missing_within_train_range": [],
+        "validation_indices_exact_30000_to_30255": true,
+        "counts_match_gate": true,
+        "canonical_sha256": "7cca42ac8d9a9ee503fc56ebd80cb8a5e125ed44b6eff5149a9ce377cda3444c",
+        "sidecar_expected_canonical_sha256": "7cca42ac8d9a9ee503fc56ebd80cb8a5e125ed44b6eff5149a9ce377cda3444c",
+        "canonical_hash_matches": true,
+        "pool_bytes_verified": false
+      },
+      "true_array": {
+        "bytes": 2176,
+        "sha256": "b52ba841bb3d39f85a2167d738041be0a928695e95e727f53cda46caf807f59f",
+        "shape": [
+          256
+        ],
+        "dtype": "float64",
+        "finite_count": 256,
+        "min": -756.918658478439,
+        "mean": -522.0973875018411,
+        "max": -501.3019470744984,
+        "std_ddof0": 35.58071627831424,
+        "scope": "Supplied true logL array inspected; likelihood values not regenerated"
+      },
+      "sidecar_checks": {
+        "original_sha256_matches": true,
+        "original_bytes_matches": true,
+        "gate_outcome_matches": true,
+        "unresolved_fields": [
+          "run_id",
+          "environment_manifest_sha256",
+          "source_identity"
+        ],
+        "chain_timestamp_checks": {
+          "started_at_utc": {
+            "sidecar_value": "2026-12-25T05:01:21Z",
+            "matching_clock_time_chain_lines": [
+              "[chain 05:01:21] fwM emulator train at 30000"
+            ],
+            "clock_time_matched": true,
+            "full_date_not_present_in_chain_log": true,
+            "scope": "Clock time and model/event independently matched; calendar date and host mtime not independently observed."
+          },
+          "completed_at_utc": {
+            "sidecar_value": "2026-12-25T05:02:59Z",
+            "matching_clock_time_chain_lines": [
+              "[chain 05:02:59] fwM gate not passed at 30000"
+            ],
+            "clock_time_matched": true,
+            "full_date_not_present_in_chain_log": true,
+            "scope": "Clock time and model/event independently matched; calendar date and host mtime not independently observed."
+          }
+        }
+      },
+      "generator_accounting": {
+        "first_run_exact_prefix": true,
+        "first_run_prefix_bytes": 4270,
+        "rerun_requested_tranches": [
+          4256,
+          4000,
+          6000,
+          8000,
+          8000
+        ],
+        "requested_total": 30256,
+        "failure_point_indices": [],
+        "recorded_failures": 0,
+        "successful_points_if_logged_requests_completed": 30256,
+        "matches_manifest_point_count": true
+      }
+    }
+  ],
+  "plik_arithmetic": {
+    "reported_full_sum": -1436.550914750644,
+    "computed_sum": -1436.550914750644,
+    "difference": 0.0,
+    "reported_offset": -935.8744516492594,
+    "computed_offset": -935.8744516492594,
+    "offset_difference": 0.0,
+    "scope": "Arithmetic from supplied block values; no likelihood reevaluation"
+  },
+  "lcdm_arithmetic": {
+    "reported_spread": 0.417,
+    "reported_errors": [
+      0.169,
+      0.236
+    ],
+    "combined_standard_error": 0.29027056344038743,
+    "spread_in_combined_standard_errors": 1.4365907278284484,
+    "assumption": "Independent errors; published rounded inputs; original samples not provided"
+  },
+  "registry_checks": {
+    "before_sha256": "b2bd7480b7cc511ff4a46ef7731dba91f9424c778e3a62d3c52ec4781ac44a57",
+    "after_sha256": "5f96417eb9abf0248edc279110743c17bde13f6f2d1dae892697d279c1c8aa6a",
+    "entries_before": 12,
+    "entries_after": 12,
+    "changes": [
+      {
+        "index": 2,
+        "model": "cpl",
+        "stage": "stageB_gate",
+        "kind": "emulator_gate",
+        "changed_fields": [
+          "accepted_source_identities",
+          "expected_acceptance_spec_sha256",
+          "expected_configuration_sha256",
+          "expected_input_manifest_sha256",
+          "expected_model_revision",
+          "expected_producer",
+          "expected_source_note",
+          "legacy"
+        ],
+        "cross_reference_checks": {
+          "model_revision": true,
+          "configuration_sha256": true,
+          "acceptance_spec_sha256": true,
+          "input_manifest_sha256": true,
+          "artifact_sha": true,
+          "sidecar_sha": true
+        }
+      },
+      {
+        "index": 3,
+        "model": "fwe",
+        "stage": "stageB_gate",
+        "kind": "emulator_gate",
+        "changed_fields": [
+          "accepted_source_identities",
+          "expected_acceptance_spec_sha256",
+          "expected_configuration_sha256",
+          "expected_input_manifest_sha256",
+          "expected_model_revision",
+          "expected_producer",
+          "expected_source_note",
+          "legacy"
+        ],
+        "cross_reference_checks": {
+          "model_revision": true,
+          "configuration_sha256": true,
+          "acceptance_spec_sha256": true,
+          "input_manifest_sha256": true,
+          "artifact_sha": true,
+          "sidecar_sha": true
+        }
+      },
+      {
+        "index": 4,
+        "model": "fwm",
+        "stage": "stageB_gate",
+        "kind": "emulator_gate",
+        "changed_fields": [
+          "accepted_source_identities",
+          "expected_acceptance_spec_sha256",
+          "expected_configuration_sha256",
+          "expected_input_manifest_sha256",
+          "expected_model_revision",
+          "expected_producer",
+          "expected_source_note",
+          "legacy"
+        ],
+        "cross_reference_checks": {
+          "model_revision": true,
+          "configuration_sha256": true,
+          "acceptance_spec_sha256": true,
+          "input_manifest_sha256": true,
+          "artifact_sha": true,
+          "sidecar_sha": true
+        }
+      },
+      {
+        "index": 6,
+        "model": "fwm",
+        "stage": "stageB_gate",
+        "kind": "emulator_gate",
+        "changed_fields": [
+          "accepted_source_identities",
+          "expected_acceptance_spec_sha256",
+          "expected_configuration_sha256",
+          "expected_input_manifest_sha256",
+          "expected_model_revision",
+          "expected_producer",
+          "expected_source_note",
+          "legacy"
+        ],
+        "cross_reference_checks": {
+          "model_revision": true,
+          "configuration_sha256": true,
+          "acceptance_spec_sha256": true,
+          "input_manifest_sha256": true,
+          "artifact_sha": true,
+          "sidecar_sha": true
+        }
+      }
+    ],
+    "provided_diff_hunks_exactly_reproduced": true,
+    "fwm_stageB_gate_entries": 2,
+    "duplicate_fwm_entries_equal": true,
+    "scope": "Cross-references and diff reproduced; missing artifact_envelope/spec/source manifests prevent full transition replay"
+  },
+  "accounting_comparison": {
+    "rows": [
+      {
+        "model": "cpl",
+        "publisher": {
+          "generator": 8000,
+          "scout_side": 285,
+          "total": 8285
+        },
+        "generator_requests": 8256,
+        "generator_successes": 8256,
+        "generator_failures": 0,
+        "conditional_total_successes_plus_reported_scout": 8541,
+        "conditional_total_attempts_plus_reported_scout": 8541
+      },
+      {
+        "model": "fwE",
+        "publisher": {
+          "generator": 30255,
+          "scout_side": 337,
+          "total": 30592
+        },
+        "generator_requests": 30256,
+        "generator_successes": 30255,
+        "generator_failures": 1,
+        "conditional_total_successes_plus_reported_scout": 30592,
+        "conditional_total_attempts_plus_reported_scout": 30593
+      },
+      {
+        "model": "fwM",
+        "publisher": {
+          "generator": 30256,
+          "scout_side": 0,
+          "total": 30256
+        },
+        "generator_requests": 30256,
+        "generator_successes": 30256,
+        "generator_failures": 0,
+        "conditional_total_successes_plus_reported_scout": 30256,
+        "conditional_total_attempts_plus_reported_scout": 30256
+      }
+    ],
+    "publisher_total": 69133,
+    "reported_subtotals_sum": 69133,
+    "generator_successes_sum": 68767,
+    "generator_requests_sum": 68768,
+    "conditional_total_successes_plus_reported_scout": 69389,
+    "conditional_total_attempts_plus_reported_scout": 69390,
+    "scout_subtotals_independently_closed": false,
+    "disposition": "DISAGREE with 8000 CPL generation and 69133 as full evaluation accounting; conditional replacements need a scoped call ledger"
+  },
+  "generated_files": [
+    {
+      "path": "transition/registry-diff.txt",
+      "generated_label_present": true
+    },
+    {
+      "path": "transition/run-record-diff.txt",
+      "generated_label_present": true
+    },
+    {
+      "path": "checkpoints/completed-stageC-inventory.txt",
+      "generated_label_present": true
+    }
+  ],
+  "first_run_file_count": 14,
+  "checkpoint_inventory": {
+    "reported_files": 3,
+    "reported_bytes": [
+      539224533,
+      536700315,
+      536718941
+    ],
+    "sum_reported_bytes": 1612643789,
+    "binaries_available": false,
+    "binaries_hash_verified": false
+  },
+  "remaining_inputs": [
+    "per-point predicted likelihood/residual arrays (never persisted)",
+    "persisted CPL fitted emulator with full hash and exact validation inputs",
+    "failed FW-E/FW-M fitted states (never persisted)",
+    "likelihood data/configuration and exact historical runtime identity",
+    "artifact_envelope.py, atomic_write.py, transition-matching d3_status.py, acceptance spec and source/environment manifests",
+    "full before/after run-record files for independent diff reproduction",
+    "original pre-repair CPL/FW-E scout bytes and cached stencil values for old-vs-new Hessian replay"
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "registered": 20,
+  "calc_probes_run": 19,
+  "calc_probes_pass": 19,
+  "calc_probes_fail": 0,
+  "blocked": [
+    "S6"
+  ],
+  "acceptance": "PARTIAL: scoped CALC probes only; not a full 20-fixture gate/render acceptance",
+  "production_gate": "NOT RUN: validate_data.py is outside the hash-pinned frozen package",
+  "fixtures": [
+    {
+      "fixture_id": "O1",
+      "injected_location": "ledger/document copied first record",
+      "expected_failure": "increased as-coded count plus identifier-collision; documents count mismatch",
+      "observed": [
+        {
+          "collection": "claims_ledger",
+          "count_before": 73,
+          "count_after": 74,
+          "findings": [
+            {
+              "code": "identifier-collision",
+              "location": "claims_ledger",
+              "identifier": "L-01",
+              "indices": [
+                0,
+                73
+              ]
+            }
+          ],
+          "document_count_findings": []
+        },
+        {
+          "collection": "predictions_ledger",
+          "count_before": 31,
+          "count_after": 32,
+          "findings": [
+            {
+              "code": "identifier-collision",
+              "location": "predictions_ledger",
+              "identifier": "P-01",
+              "indices": [
+                0,
+                31
+              ]
+            }
+          ],
+          "document_count_findings": []
+        },
+        {
+          "collection": "documents",
+          "count_before": 98,
+          "count_after": 99,
+          "findings": [
+            {
+              "code": "identifier-collision",
+              "location": "documents",
+              "identifier": "claude-v75-report",
+              "indices": [
+                0,
+                98
+              ]
+            }
+          ],
+          "document_count_findings": [
+            {
+              "code": "document-count-mismatch",
+              "expected": 98,
+              "observed": 99
+            }
+          ]
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "O2",
+      "injected_location": "claims_ledger[0].status",
+      "expected_failure": "Other bucket and glossary-coverage",
+      "observed": {
+        "bucket": "Other (see register text)",
+        "findings": [
+          {
+            "code": "glossary-coverage",
+            "location": "claims_ledger[0]",
+            "id": "L-01",
+            "detail": "no listed glossary status term found"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "O3",
+      "injected_location": "document_counts.total deleted",
+      "expected_failure": "missing-data naming total; A3 null, not zero",
+      "observed": {
+        "A3": null,
+        "errors": [
+          {
+            "metric": "A3",
+            "code": "missing-data",
+            "error_type": "KeyError",
+            "detail": "'total'"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "O4",
+      "injected_location": "claims_ledger[0].status",
+      "expected_failure": "retained in A1 with explicit nonoperative inclusion",
+      "observed": {
+        "A1": 73,
+        "findings": [
+          {
+            "code": "nonoperative-inclusion",
+            "location": "claims_ledger[0]",
+            "id": "L-01",
+            "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "O5",
+      "injected_location": "actual freeze-time rendered dashboard versus frozen data",
+      "expected_failure": "different revisions and exact values on every lag",
+      "observed": [
+        {
+          "metric": "A5",
+          "expected": 271,
+          "observed": "270",
+          "disposition": "revision-lag",
+          "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+          "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+          "rendered_location": "data-stat=ai_files[0]"
+        },
+        {
+          "metric": "B3",
+          "expected": 51,
+          "observed": 43,
+          "disposition": "revision-lag",
+          "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+          "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+          "rendered_location": "research-prose"
+        },
+        {
+          "metric": "B4",
+          "expected": 779,
+          "observed": 679,
+          "disposition": "revision-lag",
+          "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+          "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+          "rendered_location": "research-prose"
+        },
+        {
+          "metric": "B6",
+          "expected": 262,
+          "observed": 240,
+          "disposition": "revision-lag",
+          "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+          "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+          "rendered_location": "research-prose"
+        },
+        {
+          "metric": "B8",
+          "expected": 137,
+          "observed": 118,
+          "disposition": "revision-lag",
+          "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+          "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+          "rendered_location": "research-prose"
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC; observed frozen-history lag, not a live site mutation"
+    },
+    {
+      "fixture_id": "S1",
+      "injected_location": "claims_ledger[1].id",
+      "expected_failure": "collision with both indices",
+      "observed": [
+        {
+          "code": "identifier-collision",
+          "location": "claims_ledger",
+          "identifier": "L-01",
+          "indices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S2",
+      "injected_location": "new claims entry with identical non-ID payload",
+      "expected_failure": "both records counted and provenance duplicate flagged",
+      "observed": {
+        "A1": 74,
+        "findings": [
+          {
+            "code": "duplicate-event",
+            "location": "claims_ledger",
+            "records": [
+              [
+                0,
+                "L-01"
+              ],
+              [
+                73,
+                "DUP-EVENT-NEW-ID"
+              ]
+            ],
+            "detail": "identical non-ID payloads retain their separate as-coded contributions"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S3",
+      "injected_location": "claims_ledger[0].status deleted",
+      "expected_failure": "upstream status access KeyError and named missing field",
+      "observed": {
+        "errors": [
+          {
+            "metric": "B1",
+            "code": "missing-data",
+            "error_type": "KeyError",
+            "detail": "'status'"
+          }
+        ],
+        "findings": [
+          {
+            "code": "missing-field",
+            "location": "claims_ledger[0].status",
+            "detail": "frozen list-comprehension raises KeyError"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S4",
+      "injected_location": "synthetic predictions_ledger[0].status_history",
+      "expected_failure": "unrecorded CONFIRMED → REGISTERED transition",
+      "observed": [
+        {
+          "code": "unrecorded-status-transition",
+          "location": "predictions_ledger[0]",
+          "detail": "CONFIRMED → REGISTERED without correction source"
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC; registered illustrative transition only; glossary supplies no general complete transition matrix"
+    },
+    {
+      "fixture_id": "S5",
+      "injected_location": "predictions_ledger[0].status",
+      "expected_failure": "glossary coverage discrepancy plus Other bucket",
+      "observed": {
+        "bucket": "Other (see register text)",
+        "findings": [
+          {
+            "code": "glossary-coverage",
+            "location": "predictions_ledger[0]",
+            "id": "P-01",
+            "detail": "no listed glossary status term found"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S6",
+      "injected_location": "B9 corrected result file replaced by defective original",
+      "expected_failure": "changed lnZ plus rejected exact hash/provenance",
+      "observed": null,
+      "test_pass": null,
+      "scope": "BLOCKED: neither exact frozen corrected nor defective MF-1 result bytes supplied; no fabricated substitute"
+    },
+    {
+      "fixture_id": "S7",
+      "injected_location": "versions[0].status",
+      "expected_failure": "withdrawn tally remains included as coded, explicitly flagged",
+      "observed": {
+        "B4": 779,
+        "findings": [
+          {
+            "code": "nonoperative-inclusion",
+            "location": "versions[0]",
+            "id": "v75",
+            "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S8",
+      "injected_location": "claims_ledger emptied",
+      "expected_failure": "A1 zero, empty bucket text, explicit empty-dataset",
+      "observed": {
+        "A1": 0,
+        "bucket_display": "",
+        "findings": [
+          {
+            "code": "empty-dataset",
+            "location": "claims_ledger",
+            "detail": "as-coded total is zero"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S9",
+      "injected_location": "numeric status, string bucket, float total variants",
+      "expected_failure": "document exact coerce/crash behavior plus explicit type errors",
+      "observed": [
+        {
+          "injection": "numeric status",
+          "as_coded": {
+            "index": 0,
+            "id": "L-01",
+            "bucket": "Other (see register text)",
+            "matching_rules": [],
+            "input_type": "int",
+            "coercion": true
+          },
+          "findings": [
+            {
+              "code": "type-error",
+              "location": "claims_ledger[0].status",
+              "detail": "bucket_counts coerces with str rather than crashing"
+            }
+          ]
+        },
+        {
+          "injection": "string partly count",
+          "errors": [
+            {
+              "metric": "B4-B8",
+              "code": "calculation-error",
+              "error_type": "TypeError",
+              "detail": "unsupported operand type(s) for +=: 'int' and 'str'"
+            },
+            {
+              "metric": "corrected-tallies",
+              "code": "calculation-error",
+              "error_type": "TypeError",
+              "detail": "unsupported operand type(s) for +=: 'int' and 'str'"
+            }
+          ],
+          "findings": [
+            {
+              "code": "type-error",
+              "location": "versions[0].tally.partly",
+              "detail": "integer count required; got str"
+            }
+          ]
+        },
+        {
+          "injection": "float total",
+          "B4": 779.0,
+          "findings": [
+            {
+              "code": "type-error",
+              "location": "versions[0].tally.total",
+              "detail": "integer count required; got float"
+            }
+          ]
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC executed; production validate_data.py integer-guard behavior NOT RUN (file not in frozen package)"
+    },
+    {
+      "fixture_id": "S10",
+      "injected_location": "old cached render copy with claims 72",
+      "expected_failure": "revision lag includes source and rendered identities",
+      "observed": [
+        {
+          "metric": "A1",
+          "expected": 73,
+          "observed": "72",
+          "disposition": "revision-lag",
+          "source_revision": "current-input-fixture",
+          "rendered_revision": "older-cached-render-fixture",
+          "rendered_location": "data-stat=claims[0]"
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    },
+    {
+      "fixture_id": "S11",
+      "injected_location": "two simulated host render copies",
+      "expected_failure": "separate host identities and values, no averaging",
+      "observed": [
+        {
+          "metric": "claims",
+          "host_a": {
+            "identity": "fixture-host-A:revision-1",
+            "value": [
+              "73"
+            ]
+          },
+          "host_b": {
+            "identity": "fixture-host-B:revision-2",
+            "value": [
+              "72"
+            ]
+          },
+          "disposition": "cross-host-mismatch"
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC simulation on copied HTML; no claim of actual production divergence"
+    },
+    {
+      "fixture_id": "S12",
+      "injected_location": "derived HOLDS share denominator 779 instead of ledger length 73",
+      "expected_failure": "wrong-denominator expected 73 observed 779",
+      "observed": [
+        {
+          "code": "wrong-denominator",
+          "expected": 73,
+          "observed": 779
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC derived-ratio probe; the dashboard itself contains no percentage metric"
+    },
+    {
+      "fixture_id": "S13",
+      "injected_location": "last digit of a synthetic 3-dp rendered value",
+      "expected_failure": "last-digit mismatch with exact displayed strings",
+      "observed": {
+        "rounding": [
+          {
+            "code": "rounding-mismatch",
+            "expected": "1.234",
+            "observed": "1.235",
+            "precision": 3,
+            "rule": "Python float formatting as frozen generator"
+          }
+        ],
+        "comparison": [
+          {
+            "metric": "A1",
+            "expected": "1.234",
+            "observed": "1.235",
+            "disposition": "post-generation-alteration",
+            "source_revision": "rounding-fixture",
+            "rendered_revision": "rounding-fixture",
+            "rendered_location": "data-stat=claims[0]"
+          }
+        ]
+      },
+      "test_pass": true,
+      "scope": "CALC formatting fixture at 3 dp; production external lnZ values still unavailable"
+    },
+    {
+      "fixture_id": "S14",
+      "injected_location": "new data-stat=unregistered_metric rendered value",
+      "expected_failure": "unprovenanced-metric with displayed value 42",
+      "observed": [
+        {
+          "metric": "unregistered_metric",
+          "expected": null,
+          "observed": [
+            "42"
+          ],
+          "disposition": "unprovenanced-metric",
+          "source_revision": "same-revision",
+          "rendered_revision": "same-revision"
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC data-stat surface probe; unrestricted numeric prose sweep remains unimplemented"
+    },
+    {
+      "fixture_id": "S15",
+      "injected_location": "post-build claims stat 73 → 74, identical known source revision",
+      "expected_failure": "post-generation-alteration, expected 73 observed 74",
+      "observed": [
+        {
+          "metric": "A1",
+          "expected": 73,
+          "observed": "74",
+          "disposition": "post-generation-alteration",
+          "source_revision": "same-revision-fixture",
+          "rendered_revision": "same-revision-fixture",
+          "rendered_location": "data-stat=claims[0]"
+        }
+      ],
+      "test_pass": true,
+      "scope": "CALC; synthetic copied-input mutation"
+    }
+  ]
+}

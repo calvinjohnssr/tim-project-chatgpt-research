@@ -1,0 +1,1025 @@
+{
+  "scope": "Numerical algebra on preserved scout matrices, point-manifest counts and log consistency. Not fresh likelihood, gate residual, pool byte, or model reproduction.",
+  "runtime": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5"
+  },
+  "pack_manifest_sha256": "5c5573f9782bb7261fdc6ce6a7e1ebc9e89c4080da80a1886fb40d6bcef98641",
+  "source_scout_sha256": "bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4",
+  "source_scout_md5_for_publisher_comparison_only": "1b265e4921f76715e812db8c281859a5",
+  "diagnostic_tolerance_note": "A relative Frobenius replay threshold of 1e-8 is a numerical audit diagnostic only, not a change to any scientific acceptance gate. Exact deltas are retained and no bitwise equality is claimed.",
+  "scouts": {
+    "cpl": {
+      "source_file": "scouts/scout_cpl.json",
+      "sha256": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "dimension": 8,
+      "parameter_names": [
+        "omega_b",
+        "omega_cdm",
+        "H0",
+        "ln10As",
+        "n_s",
+        "tau_reio",
+        "w0",
+        "wa"
+      ],
+      "hessian_symmetry_max_abs": 0.0,
+      "hessian_eigenvalues": [
+        0.8811491341084664,
+        78.16465471572653,
+        4269.761036467523,
+        6820.1271683821205,
+        127244.32819409335,
+        1198193.7497336688,
+        15840936.700024977,
+        199470655.80934948
+      ],
+      "hessian_negative_eigenvalue_count": 0,
+      "hessian_positive_definite": true,
+      "hessian_condition_2": 226375590.83204144,
+      "covariance_symmetry_max_abs": 0.0,
+      "covariance_eigenvalues": [
+        5.013268723741794e-09,
+        6.312758008504807e-08,
+        8.345895646649756e-07,
+        7.858896456773199e-06,
+        0.00014662483195845662,
+        0.00023420514437661673,
+        0.012793506267462442,
+        1.1348816692573565
+      ],
+      "covariance_positive_definite": true,
+      "covariance_cholesky_without_jitter": true,
+      "covariance_cholesky_with_generator_jitter_1e_minus_14": true,
+      "stored_raw_covariance_eigenvalues": [
+        5.013268724353355e-09,
+        6.312758010357821e-08,
+        8.34589564666292e-07,
+        7.858896456773151e-06,
+        0.00014662483195846388,
+        0.00023420514437661786,
+        0.012793506267462475,
+        1.1348816692573558
+      ],
+      "replayed_raw_covariance_eigenvalues": [
+        5.01326872600335e-09,
+        6.312758014850987e-08,
+        8.345895646415546e-07,
+        7.858896456696283e-06,
+        0.00014662483195859635,
+        0.00023420514437602112,
+        0.012793506267468453,
+        1.1348816692536816
+      ],
+      "raw_covariance_eigenvalue_deltas_replay_minus_stored": [
+        1.6499953658330005e-18,
+        4.493165678049241e-17,
+        -2.4737385466325028e-17,
+        -7.686823996332776e-17,
+        1.324624004234165e-16,
+        -5.967448757360216e-16,
+        5.977857098216077e-15,
+        -3.674172077694493e-12
+      ],
+      "upper_clipping_cap": 900.0,
+      "eigvals_clipped_publisher": false,
+      "eigvals_clipped_recomputed": false,
+      "eigvals_floored_publisher": false,
+      "eigvals_floored_recomputed": false,
+      "covariance_replay_bitwise_equal": false,
+      "covariance_replay_max_abs_delta": 3.6561864646955655e-12,
+      "covariance_replay_relative_frobenius_delta": 3.2382988382406023e-12,
+      "covariance_replay_diagnostic_pass": true,
+      "w0wa_block_eigenvalues": [
+        79.2111459134594,
+        102998.60662876152
+      ],
+      "w0wa_cross_ratio": 0.993576336021241,
+      "marginal_sigmas": {
+        "omega_b": 0.00013017628784671383,
+        "omega_cdm": 0.0011624584233005718,
+        "H0": 1.0632741558895564,
+        "ln10As": 0.011092346682595185,
+        "n_s": 0.003720505342839374,
+        "tau_reio": 0.005698500361676595,
+        "w0": 0.032666088166539146,
+        "wa": 0.12757366402402284
+      },
+      "logL_map": -500.63941264447715,
+      "chi2_map": 1001.2788252889543,
+      "chi2_minus_negative_twice_logL": 0.0,
+      "n_cache_evals_recorded": 726,
+      "n_new_evals_recorded": 128,
+      "recorded_eval_counter_limitation": "The stored counters are observed; no full scout cache or complete multi-phase call ledger is included, so they are not independently re-counted here."
+    },
+    "fwE": {
+      "source_file": "scouts/scout_fwE.json",
+      "sha256": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "dimension": 10,
+      "parameter_names": [
+        "omega_b",
+        "omega_cdm",
+        "H0",
+        "ln10As",
+        "n_s",
+        "tau_reio",
+        "w0",
+        "wa",
+        "eps_ex",
+        "a_c"
+      ],
+      "hessian_symmetry_max_abs": 0.0,
+      "hessian_eigenvalues": [
+        -0.7319556441869854,
+        7.652427383222637,
+        218.957507123091,
+        1364.898730813603,
+        3443.7694260228664,
+        116645.4238143425,
+        1088012.5969511287,
+        14721894.13099689,
+        179899577.5940668,
+        1617419129.347452
+      ],
+      "hessian_negative_eigenvalue_count": 1,
+      "hessian_positive_definite": false,
+      "hessian_condition_2": 2209722191.330998,
+      "covariance_symmetry_max_abs": 0.0,
+      "covariance_eigenvalues": [
+        6.182689334230807e-10,
+        5.558656693088592e-09,
+        6.792604167300612e-08,
+        9.191070054955826e-07,
+        8.572989554921798e-06,
+        0.00029037948721097697,
+        0.0007326550881619537,
+        0.004567096205784776,
+        0.1306774896645077,
+        1.3662025824705917
+      ],
+      "covariance_positive_definite": true,
+      "covariance_cholesky_without_jitter": true,
+      "covariance_cholesky_with_generator_jitter_1e_minus_14": true,
+      "stored_raw_covariance_eigenvalues": [
+        -1.3662025824705903,
+        6.182689334230885e-10,
+        5.558656694949549e-09,
+        6.792604171987238e-08,
+        9.191070054993307e-07,
+        8.572989554921266e-06,
+        0.0002903794872109775,
+        0.0007326550881619506,
+        0.004567096205784778,
+        0.13067748966450754
+      ],
+      "replayed_raw_covariance_eigenvalues": [
+        -1.366202582396002,
+        6.182689334231411e-10,
+        5.558656712873827e-09,
+        6.792604178228933e-08,
+        9.191070054769457e-07,
+        8.57298955461048e-06,
+        0.0002903794872089994,
+        0.0007326550881919706,
+        0.004567096205800925,
+        0.13067748966502418
+      ],
+      "raw_covariance_eigenvalue_deltas_replay_minus_stored": [
+        7.458833550799682e-11,
+        5.2629366473686386e-23,
+        1.79242784366269e-17,
+        6.241695791066293e-17,
+        -2.2384963213563022e-17,
+        -3.1078655274296985e-16,
+        -1.978126863699803e-15,
+        3.001993185286489e-14,
+        1.614680611439212e-14,
+        5.166422845093166e-13
+      ],
+      "upper_clipping_cap": 900.0,
+      "eigvals_clipped_publisher": false,
+      "eigvals_clipped_recomputed": false,
+      "eigvals_floored_publisher": true,
+      "eigvals_floored_recomputed": true,
+      "covariance_replay_bitwise_equal": false,
+      "covariance_replay_max_abs_delta": 7.459499684614457e-11,
+      "covariance_replay_relative_frobenius_delta": 5.461092178753176e-11,
+      "covariance_replay_diagnostic_pass": true,
+      "w0wa_block_eigenvalues": [
+        245.43595364605517,
+        119949.07931506206
+      ],
+      "w0wa_cross_ratio": 0.9839865563808524,
+      "marginal_sigmas": {
+        "omega_b": 0.00023989940803463905,
+        "omega_cdm": 0.0026113696621624274,
+        "H0": 1.1611452966041704,
+        "ln10As": 0.015808644755968715,
+        "n_s": 0.006821682665063773,
+        "tau_reio": 0.008783986876384623,
+        "w0": 0.0522573943667638,
+        "wa": 0.10062567547489394,
+        "eps_ex": 2.4866709843767888e-05,
+        "a_c": 0.3754790580159907
+      },
+      "logL_map": -501.1673701299568,
+      "chi2_map": 1002.3347402599136,
+      "chi2_minus_negative_twice_logL": 0.0,
+      "n_cache_evals_recorded": 2698,
+      "n_new_evals_recorded": 181,
+      "recorded_eval_counter_limitation": "The stored counters are observed; no full scout cache or complete multi-phase call ledger is included, so they are not independently re-counted here."
+    },
+    "fwM": {
+      "source_file": "scouts/scout_fwM.json",
+      "sha256": "48dc4795a04cb7887392876ab838f7df23a9259ced1808abb9589b2c877f9f68",
+      "dimension": 10,
+      "parameter_names": [
+        "omega_b",
+        "omega_cdm",
+        "H0",
+        "ln10As",
+        "n_s",
+        "tau_reio",
+        "w0",
+        "wa",
+        "eps_ex",
+        "a_c"
+      ],
+      "hessian_symmetry_max_abs": 0.0,
+      "hessian_eigenvalues": [
+        -6270.882002315098,
+        -338.444912664462,
+        -0.07120226221889175,
+        1157.2247601864121,
+        4169.798473201645,
+        21257.57851801657,
+        120214.67454700194,
+        1131233.335349504,
+        14678019.05587338,
+        189073020.68861848
+      ],
+      "hessian_negative_eigenvalue_count": 3,
+      "hessian_positive_definite": false,
+      "hessian_condition_2": 2655435600.5060053,
+      "covariance_symmetry_max_abs": 0.0,
+      "covariance_eigenvalues": [
+        5.288961957403459e-09,
+        6.812908666140525e-08,
+        8.83990922266682e-07,
+        8.318452000496136e-06,
+        4.704204663593429e-05,
+        0.00015946720088387312,
+        0.0002398197434307245,
+        0.0008641363669430358,
+        0.0029546905938864832,
+        14.04449768119707
+      ],
+      "covariance_positive_definite": true,
+      "covariance_cholesky_without_jitter": true,
+      "covariance_cholesky_with_generator_jitter_1e_minus_14": true,
+      "stored_raw_covariance_eigenvalues": [
+        -14.044497681197063,
+        -0.002954690593886553,
+        -0.00015946720088387114,
+        5.2889618747652355e-09,
+        6.81290840793564e-08,
+        8.839909220828025e-07,
+        8.318452000496167e-06,
+        4.704204663592218e-05,
+        0.00023981974343072275,
+        0.000864136366943042
+      ],
+      "replayed_raw_covariance_eigenvalues": [
+        -14.044497680497749,
+        -0.0029546905938964444,
+        -0.00015946720088541973,
+        5.288962007784401e-09,
+        6.812908811361397e-08,
+        8.839909231302649e-07,
+        8.318451999368375e-06,
+        4.70420466343138e-05,
+        0.00023981974342945656,
+        0.0008641363669396248
+      ],
+      "raw_covariance_eigenvalue_deltas_replay_minus_stored": [
+        6.993143841782512e-10,
+        -9.891393260019754e-15,
+        -1.5485930680153581e-15,
+        1.330191657675586e-16,
+        4.0342575738474054e-15,
+        1.0474624360357044e-15,
+        -1.1277921820171052e-15,
+        -1.6083800415643557e-15,
+        -1.2661855071371964e-15,
+        -3.417188407239813e-15
+      ],
+      "upper_clipping_cap": 900.0,
+      "eigvals_clipped_publisher": false,
+      "eigvals_clipped_recomputed": false,
+      "eigvals_floored_publisher": true,
+      "eigvals_floored_recomputed": true,
+      "covariance_replay_bitwise_equal": false,
+      "covariance_replay_max_abs_delta": 6.986748957160671e-10,
+      "covariance_replay_relative_frobenius_delta": 4.979328645856182e-11,
+      "covariance_replay_diagnostic_pass": true,
+      "w0wa_block_eigenvalues": [
+        -4498.446844716353,
+        149115.3750414407
+      ],
+      "w0wa_cross_ratio": 1.2156617148169007,
+      "marginal_sigmas": {
+        "omega_b": 0.0003145692535478577,
+        "omega_cdm": 0.004597447010671394,
+        "H0": 3.745874310907881,
+        "ln10As": 0.013988771627933936,
+        "n_s": 0.011059709082744567,
+        "tau_reio": 0.008323736569303564,
+        "w0": 0.026183369171173913,
+        "wa": 0.06277922228548695,
+        "eps_ex": 0.04517152691481649,
+        "a_c": 0.10060800422692161
+      },
+      "logL_map": -500.87013740595717,
+      "chi2_map": 1001.7402748119143,
+      "chi2_minus_negative_twice_logL": 0.0,
+      "n_cache_evals_recorded": 1971,
+      "n_new_evals_recorded": 0,
+      "recorded_eval_counter_limitation": "The stored counters are observed; no full scout cache or complete multi-phase call ledger is included, so they are not independently re-counted here."
+    }
+  },
+  "generation": {
+    "cpl": {
+      "source_file": "logs/gen_cpl.log",
+      "sha256": "7b61f9269e9eb167a0de17d653a59e1448a14f83f321b9dbdd080033d75c0b59",
+      "tranches": [
+        {
+          "points_to_compute": 4256,
+          "target_training": 4000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 4000,
+          "target_training": 8000,
+          "validation": 256
+        }
+      ],
+      "recorded_failure_point_indices": [],
+      "completion_records": [
+        [
+          4000,
+          0,
+          0
+        ],
+        [
+          8000,
+          0,
+          0
+        ]
+      ],
+      "publisher_generation_count": 8000,
+      "logged_points_to_compute_sum": 8256,
+      "logged_successes_after_recorded_failures": 8256,
+      "successes_minus_publisher_generation": 256,
+      "publisher_scout_side_count_not_independently_verified": 285,
+      "publisher_total": 8285,
+      "conditional_success_total_retaining_publisher_scout_count": 8541,
+      "conditional_attempt_total_retaining_publisher_scout_count": 8541
+    },
+    "fwE": {
+      "source_file": "logs/gen_fwE.log",
+      "sha256": "fffc3584d8fcd76e2f216d1302a9fb7c7477c51882e57a3138e50dc851aecc77",
+      "tranches": [
+        {
+          "points_to_compute": 4256,
+          "target_training": 4000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 4000,
+          "target_training": 8000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 6000,
+          "target_training": 14000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 8000,
+          "target_training": 22000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 8000,
+          "target_training": 30000,
+          "validation": 256
+        }
+      ],
+      "recorded_failure_point_indices": [
+        28457
+      ],
+      "completion_records": [
+        [
+          4000,
+          0,
+          0
+        ],
+        [
+          8000,
+          0,
+          0
+        ],
+        [
+          14000,
+          0,
+          0
+        ],
+        [
+          22000,
+          0,
+          0
+        ],
+        [
+          30000,
+          1,
+          1
+        ]
+      ],
+      "publisher_generation_count": 30255,
+      "logged_points_to_compute_sum": 30256,
+      "logged_successes_after_recorded_failures": 30255,
+      "successes_minus_publisher_generation": 0,
+      "publisher_scout_side_count_not_independently_verified": 337,
+      "publisher_total": 30592,
+      "conditional_success_total_retaining_publisher_scout_count": 30592,
+      "conditional_attempt_total_retaining_publisher_scout_count": 30593
+    },
+    "fwM": {
+      "source_file": "logs/gen_fwM.log",
+      "sha256": "27046ab1dccebe119310d6fbfd4ae66b8c5763eb180d41a34e60ebf07d248725",
+      "tranches": [
+        {
+          "points_to_compute": 4256,
+          "target_training": 4000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 4000,
+          "target_training": 8000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 6000,
+          "target_training": 14000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 8000,
+          "target_training": 22000,
+          "validation": 256
+        },
+        {
+          "points_to_compute": 8000,
+          "target_training": 30000,
+          "validation": 256
+        }
+      ],
+      "recorded_failure_point_indices": [],
+      "completion_records": [
+        [
+          4000,
+          0,
+          0
+        ],
+        [
+          8000,
+          0,
+          0
+        ],
+        [
+          14000,
+          0,
+          0
+        ],
+        [
+          22000,
+          0,
+          0
+        ],
+        [
+          30000,
+          0,
+          0
+        ]
+      ],
+      "publisher_generation_count": 30256,
+      "logged_points_to_compute_sum": 30256,
+      "logged_successes_after_recorded_failures": 30256,
+      "successes_minus_publisher_generation": 0,
+      "publisher_scout_side_count_not_independently_verified": 0,
+      "publisher_total": 30256,
+      "conditional_success_total_retaining_publisher_scout_count": 30256,
+      "conditional_attempt_total_retaining_publisher_scout_count": 30256
+    }
+  },
+  "input_manifests": {
+    "cpl": {
+      "source_file": "transition/emu_cpl-input-manifest.json",
+      "sha256": "1c8b372b51f081ec4600ae0717e3be693b710385c99bb6bf0776f6afe3e9d47e",
+      "publisher_total_entries": 8258,
+      "observed_total_entries": 8258,
+      "observed_point_entries": 8256,
+      "unique_point_indices": 8256,
+      "observed_nonpoint_entries": [
+        {
+          "path": "d3/training/focused_cpl/manifest.json",
+          "bytes": 539058,
+          "sha256": "dc9e110a6e9a34da419ff6e5cff56a9ffce6b71d0e15e99eb0477a4e7140a1a2"
+        },
+        {
+          "path": "d3/training/focused_cpl/sample.npy",
+          "bytes": 1936512,
+          "sha256": "51111339601e9451f851941d13a897c4d92342c605aeb35f2b4818047fee7884"
+        }
+      ],
+      "gate_n_train": 8000,
+      "manifest_train_count": 8000,
+      "gate_n_valid": 256,
+      "manifest_valid_count": 256,
+      "missing_training_point_indices": [],
+      "validation_index_min": 30000,
+      "validation_index_max": 30255,
+      "validation_indices_exact_expected_30000_to_30255": true,
+      "limitation": "Counts and identities are independently enumerated from the preserved manifest. The named point bytes are absent and their hashes cannot be rechecked here."
+    },
+    "fwE": {
+      "source_file": "transition/emu_fwE-input-manifest.json",
+      "sha256": "d13b60c3e78196f4cef4e45d19bfee3bdd43b29914960ec61a16a90d168041b0",
+      "publisher_total_entries": 30257,
+      "observed_total_entries": 30257,
+      "observed_point_entries": 30255,
+      "unique_point_indices": 30255,
+      "observed_nonpoint_entries": [
+        {
+          "path": "d3/training/focused_fwE/manifest.json",
+          "bytes": 1970632,
+          "sha256": "c2b90728d56772f7f30e2199e435c798b5ff67bb36200ee759b57d1945b01310"
+        },
+        {
+          "path": "d3/training/focused_fwE/sample.npy",
+          "bytes": 2420608,
+          "sha256": "e2fe79b3ee8a3d23ed14c0dbcc8ca6b377b8c7dc02159135e61fc8848735c7af"
+        }
+      ],
+      "gate_n_train": 29999,
+      "manifest_train_count": 29999,
+      "gate_n_valid": 256,
+      "manifest_valid_count": 256,
+      "missing_training_point_indices": [
+        28457
+      ],
+      "validation_index_min": 30000,
+      "validation_index_max": 30255,
+      "validation_indices_exact_expected_30000_to_30255": true,
+      "limitation": "Counts and identities are independently enumerated from the preserved manifest. The named point bytes are absent and their hashes cannot be rechecked here."
+    },
+    "fwM": {
+      "source_file": "transition/emu_fwM-input-manifest.json",
+      "sha256": "2bd5b18b7c8eabe5650a287a730a67927c90b75c4ad891f1e2660bbd159d9b72",
+      "publisher_total_entries": 30258,
+      "observed_total_entries": 30258,
+      "observed_point_entries": 30256,
+      "unique_point_indices": 30256,
+      "observed_nonpoint_entries": [
+        {
+          "path": "d3/training/focused_fwM/manifest.json",
+          "bytes": 1970715,
+          "sha256": "4ccdba9c6bc9fde129028ac3813866efbfa5f0b502f94b1126f316ce36cefb30"
+        },
+        {
+          "path": "d3/training/focused_fwM/sample.npy",
+          "bytes": 2420608,
+          "sha256": "c2afe2515ab6d4a76a7839c67b45e3f96ec795f83c3fe8c051045717515c1ca4"
+        }
+      ],
+      "gate_n_train": 30000,
+      "manifest_train_count": 30000,
+      "gate_n_valid": 256,
+      "manifest_valid_count": 256,
+      "missing_training_point_indices": [],
+      "validation_index_min": 30000,
+      "validation_index_max": 30255,
+      "validation_indices_exact_expected_30000_to_30255": true,
+      "limitation": "Counts and identities are independently enumerated from the preserved manifest. The named point bytes are absent and their hashes cannot be rechecked here."
+    }
+  },
+  "first_run": {
+    "cpl": {
+      "first_run_sha256": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "final_sha256": "c804ab7fed84d4585c61dbd582b6546d425eba22f185e7bef675747fcfed3940",
+      "byte_identical": true,
+      "changed_keys": [],
+      "changes": {},
+      "hessian_identical": true,
+      "first_run_covariance_eigenvalues": [
+        5.013268723741794e-09,
+        6.312758008504807e-08,
+        8.345895646649756e-07,
+        7.858896456773199e-06,
+        0.00014662483195845662,
+        0.00023420514437661673,
+        0.012793506267462442,
+        1.1348816692573565
+      ],
+      "first_run_cholesky_with_jitter": true,
+      "first_run_log_final_sigma": "[1.93505524e-04 2.25877274e-03 1.66320615e+00 1.42806525e-02\n 6.00114699e-03 7.90006990e-03 1.28259263e-02 3.35098435e-02]"
+    },
+    "fwE": {
+      "first_run_sha256": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "final_sha256": "845fbb644e05fed58b3688ae18044160c5f8b7b62541fb80f0f517b372bb9925",
+      "byte_identical": true,
+      "changed_keys": [],
+      "changes": {},
+      "hessian_identical": true,
+      "first_run_covariance_eigenvalues": [
+        6.182689334230807e-10,
+        5.558656693088592e-09,
+        6.792604167300612e-08,
+        9.191070054955826e-07,
+        8.572989554921798e-06,
+        0.00029037948721097697,
+        0.0007326550881619537,
+        0.004567096205784776,
+        0.1306774896645077,
+        1.3662025824705917
+      ],
+      "first_run_cholesky_with_jitter": true,
+      "first_run_log_final_sigma": "[5.75742510e-05            nan            nan 1.45699433e-02\n            nan 6.90743147e-03            nan            nan\n            nan            nan]"
+    },
+    "fwM": {
+      "first_run_sha256": "df82eefd21971d8b5bfab05fd64a695c2d411ae9d54acd16274b2736c08daac5",
+      "final_sha256": "48dc4795a04cb7887392876ab838f7df23a9259ced1808abb9589b2c877f9f68",
+      "byte_identical": false,
+      "changed_keys": [
+        "cov",
+        "eigvals_floored",
+        "n_new_evals",
+        "theta_map"
+      ],
+      "changes": {
+        "cov": {
+          "first_run": [
+            [
+              -6.405251561052932e-08,
+              1.216044437356652e-06,
+              -0.0010532603518656038,
+              6.13311115065485e-07,
+              -2.812741208373592e-06,
+              -1.1185681305197e-06,
+              6.886183791077002e-06,
+              1.768002552964089e-05,
+              -7.408700636828866e-06,
+              2.7841479725504838e-05
+            ],
+            [
+              1.216044437356652e-06,
+              -1.885444063790021e-05,
+              0.016591501000038915,
+              -6.0063628155127185e-06,
+              4.3944242338533604e-05,
+              1.844903412894779e-05,
+              -0.00010806014005529857,
+              -0.0002765981624211575,
+              0.0001151411632280332,
+              -0.00042962791243787447
+            ],
+            [
+              -0.0010532603518656038,
+              0.016591501000038915,
+              -14.031573893877423,
+              0.005056117184275139,
+              -0.03857698145247171,
+              -0.016442464438879735,
+              0.09166270858282495,
+              0.23115606937507532,
+              -0.09252180743327044,
+              0.3299637626235061
+            ],
+            [
+              6.13311115065485e-07,
+              -6.0063628155127185e-06,
+              0.005056117184275139,
+              0.00019195891609032558,
+              1.715354963471909e-05,
+              0.00010107099008560781,
+              -3.2496664854308715e-05,
+              -8.004029490630252e-05,
+              2.5682650699399394e-05,
+              -9.862632797859506e-05
+            ],
+            [
+              -2.812741208373592e-06,
+              4.3944242338533604e-05,
+              -0.03857698145247171,
+              1.715354963471909e-05,
+              -9.386065038857846e-05,
+              -4.070675621848043e-05,
+              0.000251314293712536,
+              0.0006434724939467363,
+              -0.0002679467837196588,
+              0.0009994859296524603
+            ],
+            [
+              -1.1185681305197e-06,
+              1.844903412894779e-05,
+              -0.016442464438879735,
+              0.00010107099008560781,
+              -4.070675621848043e-05,
+              2.9486337011986553e-05,
+              0.00010731682087853099,
+              0.0002762758819567715,
+              -0.00011859172543884667,
+              0.0004415955535324727
+            ],
+            [
+              6.886183791077002e-06,
+              -0.00010806014005529857,
+              0.09166270858282495,
+              -3.2496664854308715e-05,
+              0.000251314293712536,
+              0.00010731682087853099,
+              -0.0006049866260120376,
+              -0.0014154555661088932,
+              0.0006169981051118696,
+              -0.002284642814241282
+            ],
+            [
+              1.768002552964089e-05,
+              -0.0002765981624211575,
+              0.23115606937507532,
+              -8.004029490630252e-05,
+              0.0006434724939467363,
+              0.0002762758819567715,
+              -0.0014154555661088932,
+              -0.003908443272735863,
+              0.00154581120490188,
+              -0.005507100458571077
+            ],
+            [
+              -7.408700636828866e-06,
+              0.0001151411632280332,
+              -0.09252180743327044,
+              2.5682650699399394e-05,
+              -0.0002679467837196588,
+              -0.00011859172543884667,
+              0.0006169981051118696,
+              0.00154581120490188,
+              -0.0008363923104409597,
+              0.0004678566082840132
+            ],
+            [
+              2.7841479725504838e-05,
+              -0.00042962791243787447,
+              0.3299637626235061,
+              -9.862632797859506e-05,
+              0.0009994859296524603,
+              0.0004415955535324727,
+              -0.002284642814241282,
+              -0.005507100458571077,
+              0.0004678566082840132,
+              -0.009636514996812577
+            ]
+          ],
+          "final": [
+            [
+              9.895381527765636e-08,
+              -1.335314003629606e-06,
+              0.0010533344511263181,
+              -1.274436678813246e-07,
+              3.1190346330617774e-06,
+              1.4278799187416817e-06,
+              -6.728072641081795e-06,
+              -1.760772303825733e-05,
+              3.988455799788371e-06,
+              -2.5693993634067542e-05
+            ],
+            [
+              -1.335314003629606e-06,
+              2.1136519015931336e-05,
+              -0.01659241912587702,
+              5.716128582874241e-06,
+              -4.903503265497234e-05,
+              -2.141035734954141e-05,
+              0.00010748172891819255,
+              0.00027650517813162704,
+              -7.154404786300565e-05,
+              0.0004021798453705528
+            ],
+            [
+              0.0010533344511263181,
+              -0.01659241912587702,
+              14.031574353119593,
+              -0.005055431391888443,
+              0.03857910904507604,
+              0.016443839974615876,
+              -0.09166429390732507,
+              -0.23115721505601755,
+              0.09249867781342543,
+              -0.3299491217429665
+            ],
+            [
+              -1.274436678813246e-07,
+              5.716128582874241e-06,
+              -0.005055431391888443,
+              0.00019568573165848946,
+              -1.0101909176337112e-05,
+              8.952969011803648e-05,
+              3.2963957220176064e-05,
+              8.590855442615091e-05,
+              -5.271912408446225e-05,
+              0.00012036820730478511
+            ],
+            [
+              3.1190346330617774e-06,
+              -4.903503265497234e-05,
+              0.03857910904507604,
+              -1.0101909176337112e-05,
+              0.0001223171649949427,
+              5.1966363338675915e-05,
+              -0.0002500141701396673,
+              -0.0006422866994525232,
+              0.00016598975045164152,
+              -0.000934749497773726
+            ],
+            [
+              1.4278799187416817e-06,
+              -2.141035734954141e-05,
+              0.016443839974615876,
+              8.952969011803648e-05,
+              5.1966363338675915e-05,
+              6.928459047516146e-05,
+              -0.00010641295328943883,
+              -0.0002731157482712852,
+              5.5845638053083545e-05,
+              -0.0003996892849800739
+            ],
+            [
+              -6.728072641081795e-06,
+              0.00010748172891819255,
+              -0.09166429390732507,
+              3.2963957220176064e-05,
+              -0.0002500141701396673,
+              -0.00010641295328943883,
+              0.0006855688211539804,
+              0.0014667079001001782,
+              -0.0004830225293326973,
+              0.0021967165747959153
+            ],
+            [
+              -1.760772303825733e-05,
+              0.00027650517813162704,
+              -0.23115721505601755,
+              8.590855442615091e-05,
+              -0.0006422866994525232,
+              -0.0002731157482712852,
+              0.0014667079001001782,
+              0.0039412307507705815,
+              -0.001454003362664569,
+              0.005447123164791379
+            ],
+            [
+              3.988455799788371e-06,
+              -7.154404786300565e-05,
+              0.09249867781342543,
+              -5.271912408446225e-05,
+              0.00016598975045164152,
+              5.5845638053083545e-05,
+              -0.0004830225293326973,
+              -0.001454003362664569,
+              0.0020404668438159905,
+              -0.0012322415363270039
+            ],
+            [
+              -2.5693993634067542e-05,
+              0.0004021798453705528,
+              -0.3299491217429665,
+              0.00012036820730478511,
+              -0.000934749497773726,
+              -0.0003996892849800739,
+              0.0021967165747959153,
+              0.005447123164791379,
+              -0.0012322415363270039,
+              0.010121970514524277
+            ]
+          ]
+        },
+        "eigvals_floored": {
+          "first_run": null,
+          "final": true
+        },
+        "n_new_evals": {
+          "first_run": 592,
+          "final": 0
+        },
+        "theta_map": {
+          "first_run": [
+            0.022414000850545818,
+            0.11950110052905524,
+            67.33817533426067,
+            3.0447262238482593,
+            0.9663789795508286,
+            0.05577821349981852,
+            -0.8629429678352704,
+            -0.22464100989582025,
+            0.09077171015002686,
+            0.7080447357880906
+          ],
+          "final": [
+            0.022414,
+            0.1195011,
+            67.33817533,
+            3.04472622,
+            0.96637898,
+            0.05577821,
+            -0.86294297,
+            -0.22464101,
+            0.09077171,
+            0.70804474
+          ]
+        }
+      },
+      "hessian_identical": true,
+      "first_run_covariance_eigenvalues": [
+        -14.044497681197084,
+        -0.002954690593886574,
+        -0.00015946720088387198,
+        5.288961890521149e-09,
+        6.812908456623737e-08,
+        8.839909221190702e-07,
+        8.318452000496182e-06,
+        4.7042046635925754e-05,
+        0.0002398197434307223,
+        0.0008641363669430398
+      ],
+      "first_run_cholesky_with_jitter": false,
+      "first_run_log_final_sigma": "[       nan        nan        nan 0.01385492        nan 0.00543013\n        nan        nan        nan        nan]"
+    }
+  },
+  "evaluation_accounting": {
+    "publisher_total": 69133,
+    "publisher_generation_total": 68511,
+    "publisher_scout_side_total_unverified": 622,
+    "log_generation_requests_total": 68768,
+    "log_generation_successes_total": 68767,
+    "conditional_success_total_retaining_publisher_scout_counts": 69389,
+    "conditional_attempt_total_retaining_publisher_scout_counts": 69390,
+    "conclusion": "CPL generation has 256 more logged computations than the report states. FW-E generation excludes one recorded failed attempt. The full total needs a consistently scoped call ledger before independent acceptance; conditional totals do not establish the scout counters."
+  },
+  "first_run_file_count": 14,
+  "first_run_log_prefix_checks": {
+    "chain.log.first-run": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 33098,
+      "current_bytes": 35149
+    },
+    "emu_cpl.log": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 81530,
+      "current_bytes": 84011
+    },
+    "emu_fwE.log": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 35280,
+      "current_bytes": 41490
+    },
+    "emu_fwM.log": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 4935,
+      "current_bytes": 11150
+    },
+    "gen_cpl.log": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 77140,
+      "current_bytes": 80294
+    },
+    "gen_fwE.log": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 34160,
+      "current_bytes": 45455
+    },
+    "gen_fwM.log": {
+      "is_exact_prefix_of_current_log": true,
+      "first_bytes": 4270,
+      "current_bytes": 15266
+    }
+  },
+  "rerun_log_is_exact_chain_suffix": true,
+  "notes": [
+    "Both FW variants have exactly ten named sampled coordinates; CPL has eight.",
+    "The stored CPL Hessian is positive definite. FW-E and FW-M remain indefinite before covariance reflection. Repair makes the covariance usable for ellipsoid draws, not the Hessian itself positive definite.",
+    "The provided first-run CPL/FW-E scout JSON bytes already equal the repaired final scouts. They do not preserve the broken original matrices quoted in the investigation notes.",
+    "FW-M old/final Hessians match exactly; its recovery changes covariance reflection and metadata. A blanket claim that every model was adaptively re-Hessianed needs narrowing to the documented CPL/FW-E work.",
+    "No validation prediction residuals were regenerated, so RMS/max gate metrics are not independently reproduced by this audit."
+  ]
+}

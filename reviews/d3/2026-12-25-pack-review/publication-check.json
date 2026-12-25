@@ -1,0 +1,186 @@
+{
+  "utc": "2026-12-25T22:54:27.103459+00:00",
+  "commit": "598ba788bb72b911e32d40fc9690b2380d6cf24f",
+  "results": [
+    {
+      "path": "ai/README.md",
+      "expected_git_blob": "8fbe04a0b1e157a603f7f551fa9bec38754e64f1",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/README.md",
+        "status": 200,
+        "bytes": 173527,
+        "sha256": "cfd5643b892ebe9ff2306aa7c0f606694e49a99f61291b09b139f73c5ca76ee5",
+        "git_blob": "8fbe04a0b1e157a603f7f551fa9bec38754e64f1",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/ai/README.md",
+        "status": 200,
+        "bytes": 173527,
+        "sha256": "cfd5643b892ebe9ff2306aa7c0f606694e49a99f61291b09b139f73c5ca76ee5",
+        "git_blob": "8fbe04a0b1e157a603f7f551fa9bec38754e64f1",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "ai/manifest.json",
+      "expected_git_blob": "8f784dd0391c0c35eb1e18e9287847727bebb8e8",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/manifest.json",
+        "status": 200,
+        "bytes": 295546,
+        "sha256": "b6dd7ec6a8aa4349df0d445dd430496777b3abacb69f137f4f6439c00a52cd6d",
+        "git_blob": "8f784dd0391c0c35eb1e18e9287847727bebb8e8",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/ai/manifest.json",
+        "status": 200,
+        "bytes": 295546,
+        "sha256": "b6dd7ec6a8aa4349df0d445dd430496777b3abacb69f137f4f6439c00a52cd6d",
+        "git_blob": "8f784dd0391c0c35eb1e18e9287847727bebb8e8",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "ai/runs/d3/results/rerun-report-2026-12-25.md",
+      "expected_git_blob": "6c458c04d67b00020304e964337088d7849cac75",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/results/rerun-report-2026-12-25.md",
+        "status": 200,
+        "bytes": 14405,
+        "sha256": "c4ba49985a1de8d44f75195aec24506581a061ed028102e800a6900c301180ef",
+        "git_blob": "6c458c04d67b00020304e964337088d7849cac75",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/ai/runs/d3/results/rerun-report-2026-12-25.md",
+        "status": 200,
+        "bytes": 14405,
+        "sha256": "c4ba49985a1de8d44f75195aec24506581a061ed028102e800a6900c301180ef",
+        "git_blob": "6c458c04d67b00020304e964337088d7849cac75",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "ai/runs/d3/results/rerun-review-2026-12-25.md",
+      "expected_git_blob": "cd0695cb62d363e2fe274aae7fb41c46f7b56306",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/results/rerun-review-2026-12-25.md",
+        "status": 200,
+        "bytes": 7776,
+        "sha256": "7e77bb5a262891c0ae794f232725b82f4763203a2ded8f811f63f007b0876f75",
+        "git_blob": "cd0695cb62d363e2fe274aae7fb41c46f7b56306",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/ai/runs/d3/results/rerun-review-2026-12-25.md",
+        "status": 200,
+        "bytes": 7776,
+        "sha256": "7e77bb5a262891c0ae794f232725b82f4763203a2ded8f811f63f007b0876f75",
+        "git_blob": "cd0695cb62d363e2fe274aae7fb41c46f7b56306",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "ai/runs/d3/results/stageC-lcdm-results.md",
+      "expected_git_blob": "fedd29242071e6bc7dd86be0d968ad8b66ee3a21",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/ai/runs/d3/results/stageC-lcdm-results.md",
+        "status": 200,
+        "bytes": 10115,
+        "sha256": "3ffd63a2c0a868d4ea97eb9f80d6d9d5bd964abf881f55abaa31d4300817e93b",
+        "git_blob": "fedd29242071e6bc7dd86be0d968ad8b66ee3a21",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/ai/runs/d3/results/stageC-lcdm-results.md",
+        "status": 200,
+        "bytes": 10115,
+        "sha256": "3ffd63a2c0a868d4ea97eb9f80d6d9d5bd964abf881f55abaa31d4300817e93b",
+        "git_blob": "fedd29242071e6bc7dd86be0d968ad8b66ee3a21",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "code/d3/SCOUT-PUBLICATION-NOTE.txt",
+      "expected_git_blob": "98d0367ef28ed1e054e9273c07cc7ed37c5c9f7f",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/code/d3/SCOUT-PUBLICATION-NOTE.txt",
+        "status": 200,
+        "bytes": 2008,
+        "sha256": "cd3e1cf1267d6e9b6b96c01077204ad1d28f4b8b4f6e53d65c6c0c10f043a657",
+        "git_blob": "98d0367ef28ed1e054e9273c07cc7ed37c5c9f7f",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/code/d3/SCOUT-PUBLICATION-NOTE.txt",
+        "status": 200,
+        "bytes": 2008,
+        "sha256": "cd3e1cf1267d6e9b6b96c01077204ad1d28f4b8b4f6e53d65c6c0c10f043a657",
+        "git_blob": "98d0367ef28ed1e054e9273c07cc7ed37c5c9f7f",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "code/d3/scout.py",
+      "expected_git_blob": "c9a237eddd944d8dcb40f97a2c07b3d678f794ef",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/code/d3/scout.py",
+        "status": 200,
+        "bytes": 7768,
+        "sha256": "bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4",
+        "git_blob": "c9a237eddd944d8dcb40f97a2c07b3d678f794ef",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/code/d3/scout.py",
+        "status": 200,
+        "bytes": 7768,
+        "sha256": "bb9aabb0c9b1c20e95d0b69cb4076a08ba0087c52a5234f85ead18fe9397b8b4",
+        "git_blob": "c9a237eddd944d8dcb40f97a2c07b3d678f794ef",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "code/d3/theory_routes.py",
+      "expected_git_blob": "09fd5ce2c3a45fe60a4358fb9699a0ed4614f28a",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/code/d3/theory_routes.py",
+        "status": 200,
+        "bytes": 5278,
+        "sha256": "dbdfb3aa648015479c76eb1c84e45398e172ed7ac4dccbe1e98cf7a1f36aa1be",
+        "git_blob": "09fd5ce2c3a45fe60a4358fb9699a0ed4614f28a",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/code/d3/theory_routes.py",
+        "status": 200,
+        "bytes": 5278,
+        "sha256": "dbdfb3aa648015479c76eb1c84e45398e172ed7ac4dccbe1e98cf7a1f36aa1be",
+        "git_blob": "09fd5ce2c3a45fe60a4358fb9699a0ed4614f28a",
+        "matches_expected": true
+      }
+    },
+    {
+      "path": "data.json",
+      "expected_git_blob": "0cb8b5da9f5abe3779e0296e7e43776995f75922",
+      "pinned": {
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/598ba788bb72b911e32d40fc9690b2380d6cf24f/data.json",
+        "status": 200,
+        "bytes": 258414,
+        "sha256": "d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "git_blob": "0cb8b5da9f5abe3779e0296e7e43776995f75922",
+        "matches_expected": true
+      },
+      "github-pages": {
+        "url": "https://calvinjohnssr.github.io/tim-project/data.json",
+        "status": 200,
+        "bytes": 258414,
+        "sha256": "d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "git_blob": "0cb8b5da9f5abe3779e0296e7e43776995f75922",
+        "matches_expected": true
+      }
+    }
+  ]
+}

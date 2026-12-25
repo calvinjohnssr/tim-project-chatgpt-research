@@ -1,0 +1,27 @@
+{
+  "python": "3.12.16",
+  "runs": [
+    {
+      "command": [
+        "python",
+        "negative_fixtures.py"
+      ],
+      "started_at_utc": "2026-12-25T22:56:57.559897+00:00",
+      "exit_code": 0,
+      "source_sha256": "7f63f3d44646b031901161b64a9555b7b90a1f7ff083ed96e87565a05e23962c",
+      "stdout_sha256": "0a8f0aaa50fe62f294a1ef1b7aeaca6e1136b0590fd7ed921ad9b0850a0d4575",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "implementation_b.py"
+      ],
+      "started_at_utc": "2026-12-25T22:56:57.729276+00:00",
+      "exit_code": 0,
+      "source_sha256": "93a76f71239f42f3f538c8f8360fba06f93ba529e494097b87d8cf84f8682854",
+      "stdout_sha256": "e8cc82b40abe3f98c158961b1db803dc70a9dd8749e65b0aa391dd090db364b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

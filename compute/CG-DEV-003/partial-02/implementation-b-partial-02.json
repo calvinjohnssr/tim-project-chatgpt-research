@@ -1,0 +1,2506 @@
+{
+  "metrics": {
+    "A1": 73,
+    "A2": 31,
+    "A3": 98,
+    "A4": {
+      "tim": 34,
+      "Muse": 64
+    },
+    "A5": 271,
+    "A6": 84,
+    "A7": "2026-12-20",
+    "A8": {
+      "state": "RUNNING",
+      "stage": "Stage C — ΛCDM base running"
+    },
+    "B1": {
+      "counts": {
+        "HOLDS": 23,
+        "OPEN": 2,
+        "FAILS": 32,
+        "INPUT": 4,
+        "PARTLY": 9,
+        "NO STATEMENT": 1,
+        "CLOSED": 2
+      },
+      "display": "HOLDS: 23 · OPEN: 2 · FAILS: 32 · INPUT: 4 · PARTLY: 9 · NO STATEMENT: 1 · CLOSED: 2",
+      "records": [
+        {
+          "index": 0,
+          "id": "L-01",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 1,
+          "id": "L-02",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 2,
+          "id": "L-03",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 3,
+          "id": "L-04",
+          "bucket": "OPEN",
+          "matching_rules": [
+            "OPEN"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 4,
+          "id": "L-05",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 5,
+          "id": "L-06",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 6,
+          "id": "L-07",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 7,
+          "id": "L-08",
+          "bucket": "INPUT",
+          "matching_rules": [
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 8,
+          "id": "L-09",
+          "bucket": "INPUT",
+          "matching_rules": [
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 9,
+          "id": "L-10",
+          "bucket": "INPUT",
+          "matching_rules": [
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 10,
+          "id": "L-11",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 11,
+          "id": "L-12",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 12,
+          "id": "L-13",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 13,
+          "id": "L-14",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 14,
+          "id": "L-15",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 15,
+          "id": "L-16",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 16,
+          "id": "L-17",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 17,
+          "id": "L-18",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 18,
+          "id": "L-19",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 19,
+          "id": "L-20",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 20,
+          "id": "L-21",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 21,
+          "id": "L-22",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 22,
+          "id": "L-23",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 23,
+          "id": "L-24",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 24,
+          "id": "L-25",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT",
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 25,
+          "id": "L-26",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 26,
+          "id": "L-27",
+          "bucket": "INPUT",
+          "matching_rules": [
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 27,
+          "id": "L-28",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 28,
+          "id": "L-29",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 29,
+          "id": "L-30",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 30,
+          "id": "L-31",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 31,
+          "id": "L-32",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 32,
+          "id": "L-33",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 33,
+          "id": "L-34",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "OPEN"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 34,
+          "id": "L-35",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY",
+            "OPEN"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 35,
+          "id": "L-36",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 36,
+          "id": "L-37",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 37,
+          "id": "L-38",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 38,
+          "id": "L-39",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 39,
+          "id": "L-40",
+          "bucket": "OPEN",
+          "matching_rules": [
+            "OPEN",
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 40,
+          "id": "L-41",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 41,
+          "id": "L-42",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 42,
+          "id": "L-43",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 43,
+          "id": "L-44",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 44,
+          "id": "L-45",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 45,
+          "id": "L-46",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 46,
+          "id": "L-47",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 47,
+          "id": "L-48",
+          "bucket": "NO STATEMENT",
+          "matching_rules": [
+            "NO STATEMENT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 48,
+          "id": "L-49",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 49,
+          "id": "L-50",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 50,
+          "id": "L-51",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 51,
+          "id": "L-52",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 52,
+          "id": "L-53",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 53,
+          "id": "L-54",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 54,
+          "id": "L-55",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 55,
+          "id": "L-56",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 56,
+          "id": "L-57",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 57,
+          "id": "L-58",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 58,
+          "id": "L-59",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 59,
+          "id": "L-60",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 60,
+          "id": "L-61",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 61,
+          "id": "L-62",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 62,
+          "id": "L-63",
+          "bucket": "FAILS",
+          "matching_rules": [
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 63,
+          "id": "L-64",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 64,
+          "id": "L-65",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 65,
+          "id": "L-66",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 66,
+          "id": "L-67",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY",
+            "INPUT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 67,
+          "id": "L-68",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 68,
+          "id": "L-69",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY",
+            "FAILS"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 69,
+          "id": "L-70",
+          "bucket": "PARTLY",
+          "matching_rules": [
+            "PARTLY"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 70,
+          "id": "L-71",
+          "bucket": "HOLDS",
+          "matching_rules": [
+            "HOLDS",
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 71,
+          "id": "L-72",
+          "bucket": "CLOSED",
+          "matching_rules": [
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 72,
+          "id": "L-73",
+          "bucket": "CLOSED",
+          "matching_rules": [
+            "CLOSED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        }
+      ]
+    },
+    "B2": {
+      "counts": {
+        "REGISTERED, UNSCORED": 13,
+        "CONSISTENT (scored)": 8,
+        "CONTRADICTED / FAILED / MOOT": 6,
+        "Other (see register text)": 1,
+        "CONFIRMED": 2,
+        "COMPUTED": 1
+      },
+      "display": "REGISTERED, UNSCORED: 13 · CONSISTENT (scored): 8 · CONTRADICTED / FAILED / MOOT: 6 · Other (see register text): 1 · CONFIRMED: 2 · COMPUTED: 1",
+      "records": [
+        {
+          "index": 0,
+          "id": "P-01",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 1,
+          "id": "P-02",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 2,
+          "id": "P-03",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 3,
+          "id": "P-04",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)",
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 4,
+          "id": "P-05",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 5,
+          "id": "P-06",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 6,
+          "id": "P-07",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 7,
+          "id": "P-08",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 8,
+          "id": "P-09",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 9,
+          "id": "P-10",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 10,
+          "id": "P-11",
+          "bucket": "CONTRADICTED / FAILED / MOOT",
+          "matching_rules": [
+            "CONTRADICTED / FAILED / MOOT",
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 11,
+          "id": "P-12",
+          "bucket": "CONTRADICTED / FAILED / MOOT",
+          "matching_rules": [
+            "CONTRADICTED / FAILED / MOOT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 12,
+          "id": "P-13",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 13,
+          "id": "P-14",
+          "bucket": "CONTRADICTED / FAILED / MOOT",
+          "matching_rules": [
+            "CONTRADICTED / FAILED / MOOT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 14,
+          "id": "P-15",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 15,
+          "id": "P-16",
+          "bucket": "Other (see register text)",
+          "matching_rules": [],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 16,
+          "id": "P-17",
+          "bucket": "CONTRADICTED / FAILED / MOOT",
+          "matching_rules": [
+            "CONTRADICTED / FAILED / MOOT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 17,
+          "id": "P-18",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 18,
+          "id": "P-19",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 19,
+          "id": "P-20",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 20,
+          "id": "P-21",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 21,
+          "id": "P-22",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 22,
+          "id": "P-23",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 23,
+          "id": "P-24",
+          "bucket": "CONSISTENT (scored)",
+          "matching_rules": [
+            "CONSISTENT (scored)",
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 24,
+          "id": "P-25",
+          "bucket": "CONFIRMED",
+          "matching_rules": [
+            "CONFIRMED",
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 25,
+          "id": "P-26",
+          "bucket": "COMPUTED",
+          "matching_rules": [
+            "COMPUTED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 26,
+          "id": "D3-P1",
+          "bucket": "CONFIRMED",
+          "matching_rules": [
+            "CONFIRMED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 27,
+          "id": "D3-P2",
+          "bucket": "CONTRADICTED / FAILED / MOOT",
+          "matching_rules": [
+            "CONTRADICTED / FAILED / MOOT"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 28,
+          "id": "D3-P3",
+          "bucket": "CONTRADICTED / FAILED / MOOT",
+          "matching_rules": [
+            "CONTRADICTED / FAILED / MOOT",
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 29,
+          "id": "D3-P4",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        },
+        {
+          "index": 30,
+          "id": "D3-P5",
+          "bucket": "REGISTERED, UNSCORED",
+          "matching_rules": [
+            "REGISTERED, UNSCORED"
+          ],
+          "input_type": "str",
+          "coercion": false
+        }
+      ]
+    },
+    "B3": 51,
+    "B4": 779,
+    "B5": 0,
+    "B6": 262,
+    "B7": 0,
+    "B8": 137,
+    "B11": {
+      "ΛCDM (reference)": "−6.11",
+      "CPL": "— (reference)",
+      "FW-E": "+0.22 (tie)",
+      "FW-M": "+0.21 (tie)",
+      "MF-1 (corrected)": "−7.64 ± 0.22"
+    },
+    "C1": [
+      {
+        "label": "DES Y6 (survey)",
+        "low": 0.777,
+        "high": 0.801,
+        "rendered": "0.789 ± 0.012"
+      },
+      {
+        "label": "KiDS-Legacy (survey)",
+        "low": 0.7959999999999999,
+        "high": 0.834,
+        "rendered": "0.815 ± 0.019"
+      },
+      {
+        "label": "HSC Y3 (survey)",
+        "low": 0.787,
+        "high": 0.8230000000000001,
+        "rendered": "0.805 ± 0.018"
+      },
+      {
+        "label": "Planck (survey)",
+        "low": 0.819,
+        "high": 0.845,
+        "rendered": "0.832 ± 0.013"
+      }
+    ],
+    "C2": [
+      {
+        "label": "ΛCDM (D2 fiducial)",
+        "value": 0.8415,
+        "rendered": "0.8415"
+      },
+      {
+        "label": "CPL (D2 fiducial)",
+        "value": 0.8218,
+        "rendered": "0.8218"
+      },
+      {
+        "label": "FW-E (project integrator)",
+        "value": 0.7975,
+        "rendered": "0.7975"
+      },
+      {
+        "label": "FW-E (CLASS fork)",
+        "value": 0.8153,
+        "rendered": "0.8153"
+      },
+      {
+        "label": "FW-M (D2 fiducial)",
+        "value": 0.8092,
+        "rendered": "0.8092"
+      },
+      {
+        "label": "MF-1 (stack fit)",
+        "value": 0.8,
+        "rendered": "0.800"
+      },
+      {
+        "label": "MF-1 (fiducial, P3-corrected)",
+        "value": 0.74,
+        "rendered": "0.740"
+      }
+    ],
+    "C3": [
+      [
+        "CPL",
+        "Stage B — not yet gated",
+        "Scout (MAP search) run in the Dec 18 chain; the scout code faults found then were fixed the same day",
+        "No Stage C checkpoint — the chain reaches CPL after ΛCDM Stage C, in chain order",
+        "None yet",
+        "None open"
+      ],
+      [
+        "FW-E",
+        "Stage B — not yet gated",
+        "Scout run in the Dec 18 chain; focused training begins when the chain reaches FW-E",
+        "No Stage C checkpoint yet",
+        "None yet",
+        "None open"
+      ],
+      [
+        "FW-M",
+        "Stage B — not yet gated (route OPEN)",
+        "Fork-extension gates PASSED: ε→0 recovery rel. RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 (fork) vs 0.8192 (D2 integrator), +0.45%",
+        "No Stage C checkpoint yet",
+        "None yet",
+        "None open"
+      ],
+      [
+        "MF-1",
+        "Stage B — not yet gated",
+        "Scout run in the Dec 18 chain; focused training begins when the chain reaches MF-1",
+        "No Stage C checkpoint yet",
+        "None yet",
+        "None open"
+      ]
+    ],
+    "C4": "1 of 5 models gated",
+    "C5": "Independent reproductions on record: ChatGPT-side CG-003 reproduced the D2 background digit-exact; the P3 check corrected MF-1's σ₈ (0.789 → 0.722); V-001 caught defects in both directions. Open: ASSIGN-2026-0001 (BPL-EFT growth reproduction), P6 posterior check.",
+    "B9": {
+      "status": "BLOCKED_MISSING_FROZEN_INPUT",
+      "value": null,
+      "required": [
+        "growth-run/results/stage5_lcdm_base.json",
+        "growth-run/results/stage5_cpl_base.json",
+        "growth-run/results/stage5_fwE_base.json",
+        "growth-run/results/stage5_fwM_base.json",
+        "own-model/results/stage5_mf_base_corrected.json"
+      ]
+    },
+    "B10": {
+      "status": "BLOCKED_MISSING_FROZEN_INPUT",
+      "value": null,
+      "required": [
+        "same five exact frozen B9 result files"
+      ]
+    },
+    "B12": {
+      "status": "BLOCKED_MISSING_FROZEN_INPUT",
+      "value": null,
+      "required": [
+        "d3/checkpoints/stageC_lcdm_base.save (frozen byte size and original mtime required)"
+      ]
+    },
+    "B13": {
+      "status": "BLOCKED_MISSING_FROZEN_INPUT",
+      "value": null,
+      "required": [
+        "d3/results/emu_lcdm.json"
+      ]
+    }
+  },
+  "historical_tallies": {
+    "values": {
+      "total": 779,
+      "holds": 0,
+      "partly": 262,
+      "fails": 0,
+      "cant": 137
+    },
+    "used": [
+      "v75",
+      "v103",
+      "sm",
+      "v110",
+      "v112",
+      "v113",
+      "v114",
+      "v115",
+      "v116",
+      "v124",
+      "v195",
+      "v213",
+      "v219s",
+      "neonsc",
+      "neon1",
+      "neon2",
+      "v3",
+      "v231",
+      "revspec",
+      "checklist",
+      "cdt-eft",
+      "cdt-eft-rerun",
+      "boltzmann-v2",
+      "bpl-v41",
+      "v232-v234",
+      "run-sparc",
+      "ngc2841-examination",
+      "ngc2841-missing-variable",
+      "ngc2841-fifth-force-fix",
+      "udo-eft-v243"
+    ],
+    "omitted": [
+      "v93",
+      "unif",
+      "repair",
+      "v4",
+      "h2h",
+      "d2",
+      "mf1",
+      "hydro",
+      "d3",
+      "audit-reply",
+      "audit-combined",
+      "open-questions",
+      "bpl-v31",
+      "comms-protocol",
+      "infrastructure-expansion-2026-12-19",
+      "coordination-2026-12-19",
+      "c1-substrate-move-2026-12-19",
+      "coordination-round3-2026-12-19",
+      "coordination-round4-2026-12-19",
+      "coordination-round5-2026-12-19",
+      "coordination-round6-2026-12-19"
+    ]
+  },
+  "source_key_tallies": {
+    "values": {
+      "total": 779,
+      "hold": 219,
+      "partly": 262,
+      "dont": 159,
+      "cant": 137,
+      "not_run": 1,
+      "split": 1
+    },
+    "used": [
+      "v75",
+      "v103",
+      "sm",
+      "v110",
+      "v112",
+      "v113",
+      "v114",
+      "v115",
+      "v116",
+      "v124",
+      "v195",
+      "v213",
+      "v219s",
+      "neonsc",
+      "neon1",
+      "neon2",
+      "v3",
+      "v231",
+      "revspec",
+      "checklist",
+      "cdt-eft",
+      "cdt-eft-rerun",
+      "boltzmann-v2",
+      "bpl-v41",
+      "v232-v234",
+      "run-sparc",
+      "ngc2841-examination",
+      "ngc2841-missing-variable",
+      "ngc2841-fifth-force-fix",
+      "udo-eft-v243"
+    ],
+    "omitted": [
+      "v93",
+      "unif",
+      "repair",
+      "v4",
+      "h2h",
+      "d2",
+      "mf1",
+      "hydro",
+      "d3",
+      "audit-reply",
+      "audit-combined",
+      "open-questions",
+      "bpl-v31",
+      "comms-protocol",
+      "infrastructure-expansion-2026-12-19",
+      "coordination-2026-12-19",
+      "c1-substrate-move-2026-12-19",
+      "coordination-round3-2026-12-19",
+      "coordination-round4-2026-12-19",
+      "coordination-round5-2026-12-19",
+      "coordination-round6-2026-12-19"
+    ]
+  },
+  "errors": [],
+  "assignment": "CG-DEV-003",
+  "implementation": "B",
+  "status": "PARTIAL_NOT_READY_FOR_EXCHANGE",
+  "runtime": {
+    "python": "3.12.16",
+    "implementation": "CPython"
+  },
+  "independence": "No Implementation A source or results read. Corrected-production tally values were disclosed before B; not fully blinded on those four metrics.",
+  "frozen_inputs": [
+    {
+      "path": "metric-definitions.md",
+      "bytes": 12542,
+      "sha256": "98183e55298fa694441e0c74d67994a688eff6fbd1f8d733bd4c5a84de6ac443",
+      "expected_sha256": "98183e55298fa694441e0c74d67994a688eff6fbd1f8d733bd4c5a84de6ac443",
+      "match": true
+    },
+    {
+      "path": "negative-fixtures.md",
+      "bytes": 8942,
+      "sha256": "6f44fdbeaebe50d530788a3d3d6bbffe84d28010b375da4c7522f7072df558dd",
+      "expected_sha256": "6f44fdbeaebe50d530788a3d3d6bbffe84d28010b375da4c7522f7072df558dd",
+      "match": true
+    },
+    {
+      "path": "registers/approvals-register.md",
+      "bytes": 11739,
+      "sha256": "04343f68c4d84411e847db5e5390701d49fb279330a0e39d5e7d924a31368919",
+      "expected_sha256": "04343f68c4d84411e847db5e5390701d49fb279330a0e39d5e7d924a31368919",
+      "match": true
+    },
+    {
+      "path": "registers/challenge-register.md",
+      "bytes": 50519,
+      "sha256": "7597ab6efa04ada05d9dc552c646e982c3e95a994ef67915ec0d3efc8578b0b2",
+      "expected_sha256": "7597ab6efa04ada05d9dc552c646e982c3e95a994ef67915ec0d3efc8578b0b2",
+      "match": true
+    },
+    {
+      "path": "registers/claim-register.md",
+      "bytes": 22648,
+      "sha256": "320f2879da1f6ac17bfdea15758fc3f2a23cc6a5410fa2f7725c9eca47fd63c8",
+      "expected_sha256": "320f2879da1f6ac17bfdea15758fc3f2a23cc6a5410fa2f7725c9eca47fd63c8",
+      "match": true
+    },
+    {
+      "path": "registers/corrections-register.md",
+      "bytes": 19061,
+      "sha256": "3f1817eade11e2afe07bcbd1a501968e41fff9d4efcdac2c2a720382ac62396c",
+      "expected_sha256": "3f1817eade11e2afe07bcbd1a501968e41fff9d4efcdac2c2a720382ac62396c",
+      "match": true
+    },
+    {
+      "path": "registers/decision-history.md",
+      "bytes": 30781,
+      "sha256": "aaedceac2a488e61ab67beec7babb3a972b7a902bda84963ed562d7d9b462b13",
+      "expected_sha256": "aaedceac2a488e61ab67beec7babb3a972b7a902bda84963ed562d7d9b462b13",
+      "match": true
+    },
+    {
+      "path": "registers/dependency-map.md",
+      "bytes": 8657,
+      "sha256": "09b72c0df9438e454fc1b12702f4333f58002b81d4550463fe303936eb7444b1",
+      "expected_sha256": "09b72c0df9438e454fc1b12702f4333f58002b81d4550463fe303936eb7444b1",
+      "match": true
+    },
+    {
+      "path": "registers/design-change-register.md",
+      "bytes": 79800,
+      "sha256": "9d3493d5476d9d5c311357b6c80f4322db36a1603920c5f67af26e311924e646",
+      "expected_sha256": "9d3493d5476d9d5c311357b6c80f4322db36a1603920c5f67af26e311924e646",
+      "match": true
+    },
+    {
+      "path": "registers/methodology-register.md",
+      "bytes": 21925,
+      "sha256": "14532e8560cae81a02717f9a079e14c70e3c6da1c446f85361d95bfc7af1b12b",
+      "expected_sha256": "14532e8560cae81a02717f9a079e14c70e3c6da1c446f85361d95bfc7af1b12b",
+      "match": true
+    },
+    {
+      "path": "registers/model-version-register.md",
+      "bytes": 13506,
+      "sha256": "65cc2b762cfc994baca46c781231d1d1eef082fb085a832079617c09145db09e",
+      "expected_sha256": "65cc2b762cfc994baca46c781231d1d1eef082fb085a832079617c09145db09e",
+      "match": true
+    },
+    {
+      "path": "registers/prediction-register.md",
+      "bytes": 20620,
+      "sha256": "a31fa277e6443b662d9775d6b0d60afb40c06571b9ee69a3d95b6ffcb2b100e2",
+      "expected_sha256": "a31fa277e6443b662d9775d6b0d60afb40c06571b9ee69a3d95b6ffcb2b100e2",
+      "match": true
+    },
+    {
+      "path": "registers/status-glossary.md",
+      "bytes": 12548,
+      "sha256": "4f14cf314ca2decf12dfa0b5187022683f57e5c9373d9423a6d1a1f11aeb5b3d",
+      "expected_sha256": "4f14cf314ca2decf12dfa0b5187022683f57e5c9373d9423a6d1a1f11aeb5b3d",
+      "match": true
+    },
+    {
+      "path": "site/data.json",
+      "bytes": 239571,
+      "sha256": "7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+      "expected_sha256": "7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+      "match": true
+    },
+    {
+      "path": "site-tools/build.py",
+      "bytes": 16203,
+      "sha256": "a6c91ebb8051b678e20a548a41a19147a66ab73bb0f9898fcb9dd5d1c9bda96e",
+      "expected_sha256": "a6c91ebb8051b678e20a548a41a19147a66ab73bb0f9898fcb9dd5d1c9bda96e",
+      "match": true
+    },
+    {
+      "path": "site-tools/sprint_gen.py",
+      "bytes": 83943,
+      "sha256": "bd270713c5ad96ddda2ff6e4e509e501b9445c0cc751662e1d6cdae483853277",
+      "expected_sha256": "bd270713c5ad96ddda2ff6e4e509e501b9445c0cc751662e1d6cdae483853277",
+      "match": true
+    }
+  ],
+  "baseline_findings": [
+    {
+      "code": "glossary-coverage",
+      "location": "predictions_ledger[11]",
+      "id": "P-12",
+      "detail": "no listed glossary status term found"
+    },
+    {
+      "code": "glossary-coverage",
+      "location": "predictions_ledger[13]",
+      "id": "P-14",
+      "detail": "no listed glossary status term found"
+    },
+    {
+      "code": "unclassified-bucket",
+      "location": "predictions_ledger[15]",
+      "id": "P-16",
+      "detail": "Other (see register text)"
+    },
+    {
+      "code": "glossary-coverage",
+      "location": "predictions_ledger[15]",
+      "id": "P-16",
+      "detail": "no listed glossary status term found"
+    },
+    {
+      "code": "glossary-coverage",
+      "location": "predictions_ledger[25]",
+      "id": "P-26",
+      "detail": "no listed glossary status term found"
+    },
+    {
+      "code": "glossary-coverage",
+      "location": "predictions_ledger[27]",
+      "id": "D3-P2",
+      "detail": "no listed glossary status term found"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[2]",
+      "id": "tim-v75-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[3]",
+      "id": "claude-v93-prelim",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[4]",
+      "id": "tim-v93-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[20]",
+      "id": "tim-v103-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[21]",
+      "id": "tim-v110-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[22]",
+      "id": "tim-v112-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[23]",
+      "id": "tim-v113-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[24]",
+      "id": "tim-v114-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[25]",
+      "id": "tim-v115-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[26]",
+      "id": "tim-v116-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[36]",
+      "id": "claude-v213-parallel",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[39]",
+      "id": "claude-v231-parallel",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[47]",
+      "id": "tim-v124-paper",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[48]",
+      "id": "tim-v195-handbook",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[49]",
+      "id": "tim-v213-handbook",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[50]",
+      "id": "tim-v219-abstract",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[67]",
+      "id": "claude-cdt-eft-report",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    },
+    {
+      "code": "nonoperative-inclusion",
+      "location": "documents[79]",
+      "id": "tim-standing-revised",
+      "detail": "included by array-length/as-coded tally rules; no status exclusion exists"
+    }
+  ],
+  "constant_extraction": {
+    "source_sha256": "bd270713c5ad96ddda2ff6e4e509e501b9445c0cc751662e1d6cdae483853277",
+    "method": "restricted AST literal extraction, no generator execution"
+  },
+  "source_definition_findings": [
+    {
+      "metric": "A4",
+      "definition_document_field": "document_counts.claude",
+      "frozen_code_field": "document_counts.Muse",
+      "value": 64,
+      "disposition": "Code/data use Muse; previous B partial null was incorrect. The frozen definition table misnames the input key."
+    },
+    {
+      "metric": "B5",
+      "historical_key": "holds",
+      "source_key": "hold",
+      "historical": 0,
+      "source_key_value": 219
+    },
+    {
+      "metric": "B7",
+      "historical_key": "fails",
+      "source_key": "dont",
+      "historical": 0,
+      "source_key_value": 159
+    },
+    {
+      "metric": "bucket input type",
+      "historical_behavior": "str(status).upper()",
+      "prior_B_behavior": "throws on non-string",
+      "disposition": "Corrected B to reproduce coercion and report type anomaly separately."
+    }
+  ],
+  "diagnostic_scope": "Record diagnostics use explicit status prefixes and limited glossary-term coverage. They do not constitute a complete semantic status-history adjudication. Historical/superseded documents may intentionally remain in an archive count.",
+  "rendered_captures": {
+    "historical_dashboard": {
+      "capture": {
+        "name": "historical_dashboard",
+        "url": "https://raw.githubusercontent.com/calvinjohnssr/tim-project/5f2edf1127b5fdc15916c465944e7254ccedd615/dashboard.html",
+        "path": "rendered/historical/dashboard.html",
+        "revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "http_status": 200,
+        "headers": {
+          "content-type": "text/plain; charset=utf-8",
+          "etag": "\"80c3af43ed3dce5bd59b59c0ebdfa8b3d1f671af2310947783e1e3ad6bfe78a9\"",
+          "date": "Fri, 25 Dec 2026 22:54:03 GMT"
+        },
+        "bytes": 33501,
+        "sha256": "11cdae42d94515652f79ab2efbd829945ed756b74c5f14b95f3791fe56323a6e",
+        "retrieved_at_utc": "2026-12-25T22:54:03.838479+00:00",
+        "success": true
+      },
+      "values": {
+        "stats": {
+          "claims": [
+            "73"
+          ],
+          "predictions": [
+            "31"
+          ],
+          "generated": [
+            "2026-12-20"
+          ],
+          "documents": [
+            "98"
+          ],
+          "ai_files": [
+            "270"
+          ],
+          "code_files": [
+            "84"
+          ]
+        },
+        "tallies": {
+          "B3": 43,
+          "B4": 679,
+          "B5": 0,
+          "B6": 240,
+          "B7": 0,
+          "B8": 118
+        },
+        "tables": [
+          [
+            [
+              "Model",
+              "Stage now",
+              "Last gate result",
+              "Last verified update",
+              "Next dependency"
+            ],
+            [
+              "ΛCDM",
+              "Stage C — sampling",
+              "Emulator gate PASSED (held-out RMS 0.0364)",
+              "Dec 19, 2026 — checkpoint read from disk",
+              "Stage C completion → Stage D evidence"
+            ],
+            [
+              "CPL",
+              "Stage B — ungated",
+              "—",
+              "Dec 19, 2026",
+              "Its emulator gate, next in chain order"
+            ],
+            [
+              "FW-E",
+              "Stage B — ungated",
+              "—",
+              "Dec 19, 2026",
+              "Emulator gate after CPL"
+            ],
+            [
+              "FW-M",
+              "Stage B — ungated",
+              "Fork gates PASSED (fiducial σ₈ 0.8229 vs 0.8192, +0.45%)",
+              "Dec 19, 2026",
+              "Emulator gate after FW-E"
+            ],
+            [
+              "MF-1",
+              "Stage B — ungated",
+              "—",
+              "Dec 19, 2026",
+              "Emulator gate, last in the chain"
+            ]
+          ],
+          [
+            [
+              "Model",
+              "Current stage",
+              "Last successful gate",
+              "Latest verified checkpoint",
+              "Evidence available",
+              "Unresolved failures"
+            ],
+            [
+              "ΛCDM",
+              "Stage C — base sampling RUNNING",
+              "Stage B emulator gate PASSED Dec 18, 2026: rbf_local, held-out RMS 0.0364 (target ≤ 0.1), max |ΔlogL| 0.1132 (target ≤ 0.5); 3,998 train + 255 held-out points",
+              "stageC_lcdm_base.save — 534,791,811 bytes, last written 2026-12-19 23:35 UTC (read from disk at page generation)",
+              "None yet — no Stage C result filed",
+              "None open (Dec 18 code cascade fixed in code; chain under systemd + watchdog)"
+            ],
+            [
+              "CPL",
+              "Stage B — not yet gated",
+              "Scout (MAP search) run in the Dec 18 chain; the scout code faults found then were fixed the same day",
+              "No Stage C checkpoint — the chain reaches CPL after ΛCDM Stage C, in chain order",
+              "None yet",
+              "None open"
+            ],
+            [
+              "FW-E",
+              "Stage B — not yet gated",
+              "Scout run in the Dec 18 chain; focused training begins when the chain reaches FW-E",
+              "No Stage C checkpoint yet",
+              "None yet",
+              "None open"
+            ],
+            [
+              "FW-M",
+              "Stage B — not yet gated (route OPEN)",
+              "Fork-extension gates PASSED: ε→0 recovery rel. RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 (fork) vs 0.8192 (D2 integrator), +0.45%",
+              "No Stage C checkpoint yet",
+              "None yet",
+              "None open"
+            ],
+            [
+              "MF-1",
+              "Stage B — not yet gated",
+              "Scout run in the Dec 18 chain; focused training begins when the chain reaches MF-1",
+              "No Stage C checkpoint yet",
+              "None yet",
+              "None open"
+            ]
+          ],
+          [
+            [
+              "Model",
+              "ln Z (dynesty)",
+              "Δln Z vs ΛCDM",
+              "Δln Z vs CPL",
+              "Reading under the Amendment 2 claim ladder"
+            ],
+            [
+              "ΛCDM (reference)",
+              "-38.343 ± 0.144",
+              "— (reference)",
+              "−6.11",
+              "The baseline. A departure from it is claim 1, nothing more."
+            ],
+            [
+              "CPL",
+              "-32.233 ± 0.166",
+              "+6.11",
+              "— (reference)",
+              "A mechanism-free two-parameter fluid. Parity with CPL is claim 2's territory."
+            ],
+            [
+              "FW-E",
+              "-32.016 ± 0.167",
+              "+6.33",
+              "+0.22 (tie)",
+              "Claim 1 supported on this stack; claim 2 a tie; claim 3 (unique mechanism) — no supporting entry."
+            ],
+            [
+              "FW-M",
+              "-32.028 ± 0.167",
+              "+6.31",
+              "+0.21 (tie)",
+              "Claim 1 supported on this stack; claim 2 a tie; claim 3 — no supporting entry."
+            ],
+            [
+              "MF-1 (corrected)",
+              "-39.873 ± 0.151",
+              "-1.53 ± 0.21",
+              "−7.64 ± 0.22",
+              "The project's own model scores below ΛCDM on this stack (corrected numbers; Rule 20 correction of Dec 18, 2026)."
+            ]
+          ],
+          [
+            [
+              "Value",
+              "S₈",
+              "Anchor (what the number is, exactly)"
+            ],
+            [
+              "DES Y6",
+              "0.789 ± 0.012",
+              "Survey measurement, as filed in the project benchmark (3×2pt)."
+            ],
+            [
+              "KiDS-Legacy",
+              "0.815 ± 0.019",
+              "Survey measurement, as filed in the benchmark."
+            ],
+            [
+              "HSC Y3",
+              "0.805 ± 0.018",
+              "Survey measurement (recalibrated), as filed in the benchmark."
+            ],
+            [
+              "Planck",
+              "0.832 ± 0.013",
+              "CMB measurement, as filed in the benchmark."
+            ],
+            [
+              "ΛCDM",
+              "0.8415",
+              "D2 fiducial point (h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944), project integrator."
+            ],
+            [
+              "CPL",
+              "0.8218",
+              "D2 fiducial point, project integrator (w₀ = −0.850, wₐ = −0.198)."
+            ],
+            [
+              "FW-E",
+              "0.7975 / 0.8153",
+              "D2 fiducial point: project integrator / CLASS fork. Two implementations, both shown — never averaged."
+            ],
+            [
+              "FW-M",
+              "0.8092",
+              "D2 fiducial point, project integrator."
+            ],
+            [
+              "MF-1",
+              "0.800",
+              "MF-1's own Stage-5 stack fit (corrected run)."
+            ],
+            [
+              "MF-1",
+              "0.740",
+              "MF-1 fiducial point (log₁₀n = 6), window-integrated σ₈ — the P3 correction (Dec 18, 2026). The withdrawn proxy value 0.808 is NOT shown."
+            ]
+          ]
+        ],
+        "document_footer": {
+          "total": 98,
+          "tim": 34,
+          "Muse": 64
+        },
+        "sha256": "11cdae42d94515652f79ab2efbd829945ed756b74c5f14b95f3791fe56323a6e"
+      }
+    },
+    "github_dashboard": {
+      "capture": {
+        "name": "github_dashboard",
+        "url": "https://calvinjohnssr.github.io/tim-project/dashboard.html",
+        "path": "rendered/github/dashboard.html",
+        "revision": null,
+        "http_status": 200,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "last-modified": "Fri, 25 Dec 2026 18:38:27 GMT",
+          "etag": "\"6b2eb823-7b77\"",
+          "date": "Fri, 25 Dec 2026 22:54:05 GMT"
+        },
+        "bytes": 31607,
+        "sha256": "0d18274965190c857ebd766e59fcfdc85f24a663602a897ff88da0247b2560a6",
+        "retrieved_at_utc": "2026-12-25T22:54:05.316572+00:00",
+        "success": true
+      },
+      "values": {
+        "stats": {
+          "claims": [
+            "73"
+          ],
+          "predictions": [
+            "31"
+          ],
+          "generated": [
+            "2026-12-25"
+          ],
+          "documents": [
+            "102"
+          ],
+          "ai_files": [
+            "425"
+          ],
+          "code_files": [
+            "87"
+          ]
+        },
+        "tallies": {
+          "B3": 54,
+          "B4": 800,
+          "B5": 225,
+          "B6": 267,
+          "B7": 166,
+          "B8": 140
+        },
+        "tables": [
+          [
+            [
+              "Model",
+              "Stage now",
+              "Last gate result",
+              "Last verified update",
+              "Next dependency"
+            ],
+            [
+              "ΛCDM",
+              "Stage C — sampling",
+              "Emulator gate PASSED (held-out RMS 0.0364)",
+              "Dec 19, 2026 — checkpoint read from disk",
+              "Stage C completion → Stage D evidence"
+            ],
+            [
+              "CPL",
+              "Stage B — ungated",
+              "—",
+              "Dec 19, 2026",
+              "Its emulator gate, next in chain order"
+            ],
+            [
+              "FW-E",
+              "Stage B — ungated",
+              "—",
+              "Dec 19, 2026",
+              "Emulator gate after CPL"
+            ],
+            [
+              "FW-M",
+              "Stage B — ungated",
+              "Fork gates PASSED (fiducial σ₈ 0.8229 vs 0.8192, +0.45%)",
+              "Dec 19, 2026",
+              "Emulator gate after FW-E"
+            ],
+            [
+              "MF-1",
+              "Stage B — ungated",
+              "—",
+              "Dec 19, 2026",
+              "Emulator gate, last in the chain"
+            ]
+          ],
+          [
+            [
+              "Model",
+              "Current stage",
+              "Last successful gate",
+              "Latest verified checkpoint",
+              "Evidence available",
+              "Unresolved failures"
+            ],
+            [
+              "ΛCDM",
+              "Stage C — gated, sampling not yet running",
+              "Stage B emulator gate PASSED Dec 18, 2026: rbf_local, held-out RMS 0.0364 (target ≤ 0.1), max |ΔlogL| 0.1132 (target ≤ 0.5); 3,998 train + 255 held-out points (legacy provenance — transition)",
+              "No Stage C checkpoint",
+              "None yet",
+              "None open (Dec 18 code cascade fixed in code; Stage C complete Dec 21, 2026; its checkpoints were archived when the re-run resolved, Dec 25, 2026)"
+            ],
+            [
+              "CPL",
+              "Stage C — gated, sampling not yet running",
+              "Emulator gate PASSED in the Dec 23–25, 2026 re-run (AWS) at 8,000 points: nystroem RMS 0.0556, max 0.4634 (legacy provenance — transition)",
+              "No Stage C checkpoint — Stage C crashed at launch in the re-run (stageC.py:53, 'Pipeline' object is not callable); no sampling ran",
+              "None yet",
+              "Stage C blocked by the stageC.py callable defect — the one-line fix is identified; applying it is a future-round decision"
+            ],
+            [
+              "FW-E",
+              "Stage B — not yet gated",
+              "Emulator gate FAILED VALIDATION at 30,000 in the Dec 23–25, 2026 re-run (AWS): best nystroem RMS 0.0849 (target met), max 0.9892 (target ≤ 0.5) (legacy provenance — transition)",
+              "No Stage C checkpoint — gate not passed",
+              "None yet",
+              "Emulator accuracy short of the frozen gate on the max criterion at the full 30,000-point design"
+            ],
+            [
+              "FW-M",
+              "Stage B — not yet gated (route OPEN)",
+              "Fork-extension gates PASSED: ε→0 recovery rel. RMS 1.03×10⁻⁴; fiducial σ₈ 0.8229 (fork) vs 0.8192 (D2 integrator), +0.45% (legacy provenance — transition)",
+              "No Stage C checkpoint — gate not passed",
+              "None yet",
+              "Emulator gate FAILED VALIDATION at 30,000 in the Dec 23–25, 2026 re-run (AWS): best RMS 0.3205, max 4.0672 (targets 0.1 / 0.5) (legacy provenance — transition)"
+            ],
+            [
+              "MF-1",
+              "Stage B — not yet gated",
+              "The AWS chain reached MF-1 on Dec 22–23, 2026; its emulator gate did not pass at 30,000 and no gate artefact was filed (run record)",
+              "No Stage C checkpoint — gate not passed",
+              "None yet",
+              "None open"
+            ]
+          ],
+          [
+            [
+              "Model",
+              "ln Z (dynesty)",
+              "Δln Z vs ΛCDM",
+              "Δln Z vs CPL",
+              "Reading under the Amendment 2 claim ladder"
+            ],
+            [
+              "ΛCDM (reference)",
+              "-38.343 ± 0.144",
+              "— (reference)",
+              "−6.11",
+              "The baseline. A departure from it is claim 1, nothing more."
+            ],
+            [
+              "CPL",
+              "-32.233 ± 0.166",
+              "+6.11",
+              "— (reference)",
+              "A mechanism-free two-parameter fluid. Parity with CPL is claim 2's territory."
+            ],
+            [
+              "FW-E",
+              "-32.016 ± 0.167",
+              "+6.33",
+              "+0.22 (tie)",
+              "Claim 1 supported on this stack; claim 2 a tie; claim 3 (unique mechanism) — no supporting entry."
+            ],
+            [
+              "FW-M",
+              "-32.028 ± 0.167",
+              "+6.31",
+              "+0.20 (tie)",
+              "Claim 1 supported on this stack; claim 2 a tie; claim 3 — no supporting entry."
+            ],
+            [
+              "MF-1 (corrected)",
+              "-39.873 ± 0.151",
+              "-1.53 ± 0.21",
+              "−7.64 ± 0.22",
+              "The project's own model scores below ΛCDM on this stack (corrected numbers; Rule 20 correction of Dec 18, 2026)."
+            ]
+          ],
+          [
+            [
+              "Value",
+              "S₈",
+              "Anchor (what the number is, exactly)"
+            ],
+            [
+              "DES Y6",
+              "0.789 ± 0.012",
+              "Survey measurement, as filed in the project benchmark (3×2pt)."
+            ],
+            [
+              "KiDS-Legacy",
+              "0.815 ± 0.019",
+              "Survey measurement, as filed in the benchmark."
+            ],
+            [
+              "HSC Y3",
+              "0.805 ± 0.018",
+              "Survey measurement (recalibrated), as filed in the benchmark."
+            ],
+            [
+              "Planck",
+              "0.832 ± 0.013",
+              "CMB measurement, as filed in the benchmark."
+            ],
+            [
+              "ΛCDM",
+              "0.8415",
+              "D2 fiducial point (h = 0.674, ω_b = 0.02236, ω_A,CMB = 0.11944), project integrator."
+            ],
+            [
+              "CPL",
+              "0.8218",
+              "D2 fiducial point, project integrator (w₀ = −0.850, wₐ = −0.198)."
+            ],
+            [
+              "FW-E",
+              "0.7975 / 0.8153",
+              "D2 fiducial point: project integrator / CLASS fork. Two implementations, both shown — never averaged."
+            ],
+            [
+              "FW-M",
+              "0.8092",
+              "D2 fiducial point, project integrator."
+            ],
+            [
+              "MF-1",
+              "0.800",
+              "MF-1's own Stage-5 stack fit (corrected run)."
+            ],
+            [
+              "MF-1",
+              "0.740",
+              "MF-1 fiducial point (log₁₀n = 6), window-integrated σ₈ — the P3 correction (Dec 18, 2026). The withdrawn proxy value 0.808 is NOT shown."
+            ]
+          ]
+        ],
+        "document_footer": {
+          "total": 102,
+          "tim": 36,
+          "Muse": 66
+        },
+        "sha256": "0d18274965190c857ebd766e59fcfdc85f24a663602a897ff88da0247b2560a6"
+      },
+      "paired_data": {
+        "name": "github_data",
+        "url": "https://calvinjohnssr.github.io/tim-project/data.json",
+        "path": "rendered/github/data.json",
+        "revision": null,
+        "http_status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8",
+          "last-modified": "Fri, 25 Dec 2026 18:38:27 GMT",
+          "etag": "\"6b2eb823-3f16e\"",
+          "date": "Fri, 25 Dec 2026 22:54:04 GMT"
+        },
+        "bytes": 258414,
+        "sha256": "d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "retrieved_at_utc": "2026-12-25T22:54:05.364006+00:00",
+        "success": true
+      },
+      "comparison_scope": "Selected build stamps and source tally-key expectations; current production generator not executed."
+    }
+  },
+  "rendered_comparisons": {
+    "historical_vs_frozen_as_coded": [
+      {
+        "metric": "A1",
+        "expected": 73,
+        "observed": "73",
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "data-stat=claims[0]"
+      },
+      {
+        "metric": "A2",
+        "expected": 31,
+        "observed": "31",
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "data-stat=predictions[0]"
+      },
+      {
+        "metric": "A7",
+        "expected": "2026-12-20",
+        "observed": "2026-12-20",
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "data-stat=generated[0]"
+      },
+      {
+        "metric": "A3",
+        "expected": 98,
+        "observed": "98",
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "data-stat=documents[0]"
+      },
+      {
+        "metric": "A5",
+        "expected": 271,
+        "observed": "270",
+        "disposition": "revision-lag",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "data-stat=ai_files[0]"
+      },
+      {
+        "metric": "A6",
+        "expected": 84,
+        "observed": "84",
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "data-stat=code_files[0]"
+      },
+      {
+        "metric": "B3",
+        "expected": 51,
+        "observed": 43,
+        "disposition": "revision-lag",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B4",
+        "expected": 779,
+        "observed": 679,
+        "disposition": "revision-lag",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B5",
+        "expected": 0,
+        "observed": 0,
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B6",
+        "expected": 262,
+        "observed": 240,
+        "disposition": "revision-lag",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B7",
+        "expected": 0,
+        "observed": 0,
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B8",
+        "expected": 137,
+        "observed": 118,
+        "disposition": "revision-lag",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "A4.tim",
+        "expected": 34,
+        "observed": 34,
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "footer"
+      },
+      {
+        "metric": "A4.Muse",
+        "expected": 64,
+        "observed": 64,
+        "disposition": "MATCH",
+        "source_revision": "frozen-data:7e65e7396e53ee3a15ac977bf49956d34ae3973f6202cf17448f1970cbc16175",
+        "rendered_revision": "5f2edf1127b5fdc15916c465944e7254ccedd615",
+        "rendered_location": "footer"
+      }
+    ],
+    "github_dashboard_vs_paired_data": [
+      {
+        "metric": "A1",
+        "expected": 73,
+        "observed": "73",
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "data-stat=claims[0]"
+      },
+      {
+        "metric": "A2",
+        "expected": 31,
+        "observed": "31",
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "data-stat=predictions[0]"
+      },
+      {
+        "metric": "A7",
+        "expected": "2026-12-25",
+        "observed": "2026-12-25",
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "data-stat=generated[0]"
+      },
+      {
+        "metric": "A3",
+        "expected": 102,
+        "observed": "102",
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "data-stat=documents[0]"
+      },
+      {
+        "metric": "A5",
+        "expected": 425,
+        "observed": "425",
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "data-stat=ai_files[0]"
+      },
+      {
+        "metric": "A6",
+        "expected": 87,
+        "observed": "87",
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "data-stat=code_files[0]"
+      },
+      {
+        "metric": "B3",
+        "expected": 54,
+        "observed": 54,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B4",
+        "expected": 800,
+        "observed": 800,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B5",
+        "expected": 225,
+        "observed": 225,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B6",
+        "expected": 267,
+        "observed": 267,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B7",
+        "expected": 166,
+        "observed": 166,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "B8",
+        "expected": 140,
+        "observed": 140,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "research-prose"
+      },
+      {
+        "metric": "A4.tim",
+        "expected": 36,
+        "observed": 36,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "footer"
+      },
+      {
+        "metric": "A4.Muse",
+        "expected": 66,
+        "observed": 66,
+        "disposition": "MATCH",
+        "source_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_revision": "paired-live-data:d4c2388a1595ebeb758974257440b3f1b3064eb5f35eec7684c3f63d75c5d0e8",
+        "rendered_location": "footer"
+      }
+    ]
+  },
+  "retrieval_errors": [
+    {
+      "name": "cloudflare_dashboard",
+      "url": "https://tim-project.pages.dev/dashboard.html",
+      "path": "rendered/cloudflare/dashboard.html",
+      "revision": null,
+      "success": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "cloudflare_data",
+      "url": "https://tim-project.pages.dev/data.json",
+      "path": "rendered/cloudflare/data.json",
+      "revision": null,
+      "success": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "unresolved": [
+    "Seven external historical D2/D3 artifacts and supplemental provenance document unavailable.",
+    "B9/B10/B12/B13 not numerically reproduced.",
+    "Full rendered metric sweep and complete 20-fixture acceptance pending; this milestone covers specified parser fields only.",
+    "No Implementation A comparison before a complete B filing is committed."
+  ],
+  "negative_fixture_evidence": {
+    "registered": 20,
+    "calc_probes_run": 19,
+    "calc_probes_pass": 19,
+    "calc_probes_fail": 0,
+    "blocked": [
+      "S6"
+    ],
+    "acceptance": "PARTIAL: scoped CALC probes only; not a full 20-fixture gate/render acceptance",
+    "production_gate": "NOT RUN: validate_data.py is outside the hash-pinned frozen package",
+    "file_sha256": "42137696cc66cc74d18c18daacc8e52a8ec76ec986a1b6499749598ac924e2be",
+    "path": "results/negative-fixtures-partial-02.json"
+  }
+}
