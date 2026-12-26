@@ -43,6 +43,8 @@ jobs:
           test "$actual" = "$GITHUB_SHA" || { echo "Stale workflow event; refusing computation and publication"; exit 1; }
       - name: Run offline observational acquisition fixtures
         run: python3 -m unittest discover -s data -p test_acquire.py -v
+      - name: Run synthetic correlated BAO known-answer fixtures
+        run: python3 compute/test_bao_profile.py
       - name: Exercise isolated publication rejection
         if: hashFiles('compute/results/control-cobaya-001.json') != ''
         run: |
