@@ -47,6 +47,8 @@ jobs:
         run: python3 compute/test_bao_profile.py
       - name: Run synthetic row-keyed BAO prediction fixtures
         run: python3 compute/bao_row_dispatch.py
+      - name: Run synthetic BAO profile gradient fixtures
+        run: python3 compute/test_bao_gradient.py
       - name: Exercise isolated publication rejection
         if: hashFiles('compute/results/control-cobaya-001.json') != ''
         run: |
